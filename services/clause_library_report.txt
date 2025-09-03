@@ -1,0 +1,238 @@
+
+================================================================================
+CLAUSE LIBRARY ANALYSIS REPORT
+Generated: 2025-07-26 02:42:35
+================================================================================
+
+📊 OVERVIEW
+================================================================================
+• Total JSON Files: 22
+• Total Clauses: 773
+• Average Clauses per File: 35.1 (if files > 0)
+
+📋 ARTICLES BREAKDOWN
+================================================================================
+• 8: 176 clauses
+• Schedule 1: 81 clauses
+• 11: 73 clauses
+• 4: 54 clauses
+• 5: 54 clauses
+• 3: 54 clauses
+• 6: 40 clauses
+• 10: 38 clauses
+• 7: 32 clauses
+• 1: 28 clauses
+• 9: 23 clauses
+• Intro: 20 clauses
+• 17: 20 clauses
+• A: 17 clauses
+• 14: 14 clauses
+• [MISSING DATA]: 12 clauses
+• 12: 11 clauses
+• 15: 9 clauses
+• 16: 6 clauses
+• 13: 5 clauses
+• 18: 3 clauses
+• 2: 3 clauses
+
+📂 CATEGORIES BREAKDOWN
+================================================================================
+• Seller's Warranties: 166 clauses
+• Definitions: 126 clauses
+• Management Services: 115 clauses
+• Payments: 40 clauses
+• Liability: 27 clauses
+• Adjustments: 22 clauses
+• General Provisions: 22 clauses
+• Interpretation: 17 clauses
+• Reporting Accountants: 16 clauses
+• Escrow Agreement: 15 clauses
+• Confidentiality: 14 clauses
+• Warranties: 14 clauses
+• General: 12 clauses
+• Limitation of Liability: 12 clauses
+• Closing: 11 clauses
+• Claims: 11 clauses
+• Indemnity: 10 clauses
+• Recitals: 9 clauses
+• Parties: 8 clauses
+• Consideration: 8 clauses
+• Dispute: 7 clauses
+• Guarantee: 6 clauses
+• Default & Enforcement: 6 clauses
+• Preamble: 6 clauses
+• Background: 6 clauses
+• Restrictions: 6 clauses
+• Fees: 5 clauses
+• Jurisdiction: 4 clauses
+• Tax Audits: 4 clauses
+• Payment: 4 clauses
+• Change of Ownership: 4 clauses
+• Governing Law: 3 clauses
+• Fiscal Unity: 3 clauses
+• Notices: 3 clauses
+• Recovery: 3 clauses
+• Assignment: 3 clauses
+• Records Retention: 2 clauses
+• Amendments: 2 clauses
+• Tax Returns: 2 clauses
+• Earn-Out Amounts: 2 clauses
+• Earn-Out Statements: 2 clauses
+• Sale & Purchase: 2 clauses
+• Formalities: 1 clauses
+• Parties and Identifiers: 1 clauses
+• Costs: 1 clauses
+• Due Date: 1 clauses
+• Tax Benefits: 1 clauses
+• Tax Claims: 1 clauses
+• Default & Termination: 1 clauses
+• Operational: 1 clauses
+• Settlement & Payment: 1 clauses
+• Currency Conversion: 1 clauses
+• References: 1 clauses
+• Warranties & IP Rights: 1 clauses
+• Administrative: 1 clauses
+
+🌍 JURISDICTIONS
+================================================================================
+• Netherlands: 395 clauses
+• : 369 clauses
+• Relevant Jurisdiction: 5 clauses
+• Belgium: 2 clauses
+• USA: 2 clauses
+
+⚖️ MANDATORY VS OPTIONAL
+================================================================================
+• Mandatory: 771 clauses
+• Optional: 2 clauses
+
+⚠️ RISK LEVELS
+================================================================================
+• Risk Level 3: 591 clauses
+• Risk Level 2: 88 clauses
+• Risk Level 4: 62 clauses
+• Risk Level 1: 16 clauses
+• Risk Level 5: 15 clauses
+• Risk Level 0: 1 clauses
+
+📝 SAMPLE CLAUSES
+================================================================================
+
+Sample 1:
+• File: article_15.json
+• Clause ID: MB-Tekelec-Guarantee-15.1
+• Article: 15
+• Clause: 15.1
+• Category: Guarantee
+• Text: "With reference to Clause 15.2, each of the Seller Shareholders and the Individual Shareholders hereby:"
+
+
+Sample 2:
+• File: article_15.json
+• Clause ID: MB-Tekelec-Guarantee-15.1.1
+• Article: 15
+• Clause: 15.1.1
+• Category: Guarantee
+• Text: "as a separate and independent obligation, unconditionally and irrevocably guarantees to the Purchaser the due and timely performance and observance by the Seller and the Seller's assigns of all their...
+
+
+Sample 3:
+• File: article_15.json
+• Clause ID: MB-Tekelec-Guarantee-15.1.2
+• Article: 15
+• Clause: 15.1.2
+• Category: Guarantee
+• Text: "shall indemnify, defend and hold harmless the Purchaser against all Losses which any of same may suffer through or arising from any breach by the Seller and the Seller's assigns of the Guaranteed Obl...
+
+
+Sample 4:
+• File: article_15.json
+• Clause ID: MB-Tekelec-Liability-15.2.1
+• Article: 15
+• Clause: 15.2.1
+• Category: Liability
+• Text: "Each of the Seller Shareholders shall be severally liable in proportion to its direct or indirect equity interest in the Seller as at the date hereof for the due and timely performance and observance...
+
+
+Sample 5:
+• File: article_15.json
+• Clause ID: MB-Tekelec-Liability-15.2.2
+• Article: 15
+• Clause: 15.2.2
+• Category: Liability
+• Text: "Each of the Individual Shareholders shall be jointly liable, as a co-principal debtor (hoofdelijk aansprakelijk), with the respective Seller Shareholder in which such Individual Shareholder holds any...
+
+
+Sample 6:
+• File: article_15.json
+• Clause ID: MB-Tekelec-Default-15.3.1
+• Article: 15
+• Clause: 15.3.1
+• Category: Default & Enforcement
+• Text: "Subject to Clause 15.2, if and whenever a default occurs for any reason whatsoever in the performance of any of the Guaranteed Obligations, the Seller Shareholders and the Individual Shareholders sha...
+
+
+Sample 7:
+• File: article_15.json
+• Clause ID: MB-Tekelec-Default-15.3.2
+• Article: 15
+• Clause: 15.3.2
+• Category: Default & Enforcement
+• Text: "Subject to Clause 15.2, as a separate and independent obligation, the Seller Shareholders and the Individual Shareholders agree that any of the Guaranteed Obligations (including any moneys payable) w...
+
+
+Sample 8:
+• File: article_15.json
+• Clause ID: MB-Tekelec-Default-15.3.3
+• Article: 15
+• Clause: 15.3.3
+• Category: Default & Enforcement
+• Text: "The liability of the Seller Shareholders under this Clause 15 shall not be released or diminished by any variation of the Guaranteed Obligations or any forbearance, neglect or delay in seeking perfor...
+
+
+Sample 9:
+• File: article_15.json
+• Clause ID: MB-Nooren-MSA.15
+• Article: 15
+• Clause: 15
+• Category: Management Services
+• Text: All necessary notices, demands and requests shall be in writing and shall be deemed given when delivered in person or mailed by registered or certified airmail, postage prepaid and return of receipt r...
+
+
+Sample 10:
+• File: article_1.json
+• Clause ID: MB-Tekelec-Interp-1.0
+• Article: 1
+• Clause: 1
+• Category: Interpretation
+• Text: Interpretation General: Unless context requires otherwise, provisions in Clause 1 apply throughout the Agreement.
+
+
+📁 FILES LIST
+================================================================================
+• article_1.json (23,082 bytes)
+• article_10.json (41,954 bytes)
+• article_11.json (72,487 bytes)
+• article_12.json (13,190 bytes)
+• article_13.json (5,389 bytes)
+• article_14.json (13,752 bytes)
+• article_15.json (10,189 bytes)
+• article_16.json (6,971 bytes)
+• article_17.json (20,298 bytes)
+• article_18.json (3,428 bytes)
+• article_2.json (2,858 bytes)
+• article_3.json (45,997 bytes)
+• article_4.json (51,582 bytes)
+• article_5.json (49,606 bytes)
+• article_6.json (40,459 bytes)
+• article_7.json (30,208 bytes)
+• article_8.json (165,040 bytes)
+• article_9.json (23,675 bytes)
+• article_A.json (15,822 bytes)
+• article_Intro.json (17,083 bytes)
+• article_Schedule_1.json (69,049 bytes)
+• article_[MISSING_DATA].json (10,316 bytes)
+
+================================================================================
+END OF REPORT
+================================================================================

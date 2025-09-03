@@ -1,0 +1,35 @@
+# macOS and Python
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env
+.env.*
+*.env
+
+# Virtual envs and local tooling
+venv/
+.envrc
+.venv/
+.python-version
+
+# Notebooks and cache
+.ipynb_checkpoints/
+.cache/
+
+# Build and dist
+build/
+dist/
+
+# Logs and temp
+*.log
+tmp/
+logs/
+
+# Node (if present)
+node_modules/
+npm-debug.log*
+yarn-error.log
+.pnpm-store/

@@ -1,0 +1,991 @@
+[
+  {
+    "clause_id": "MB-Tekelec-Guarantee-15.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "15",
+    "clause": "15.1",
+    "full_text": "\"With reference to Clause 15.2, each of the Seller Shareholders and the Individual Shareholders hereby:\"",
+    "category": "Guarantee",
+    "sub_category": "Introduction",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Guaranteed Obligations"
+    ],
+    "tags": [
+      "Guarantee"
+    ],
+    "definitions_used": [
+      "Clause 15.2"
+    ],
+    "related_clauses": [
+      "Clauses 15.1.1",
+      "15.1.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Introductory statement connecting Clauses 15.1 and 15.2 for guarantees.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Guarantee"
+  },
+  {
+    "clause_id": "MB-Tekelec-Guarantee-15.1.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "15",
+    "clause": "15.1.1",
+    "full_text": "\"as a separate and independent obligation, unconditionally and irrevocably guarantees to the Purchaser the due and timely performance and observance by the Seller and the Seller's assigns of all their obligations, commitments, undertakings, warranties and indemnities under or pursuant to this Agreement (the 'Guaranteed Obligations');\"",
+    "category": "Guarantee",
+    "sub_category": "Guaranteed Obligations",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Guarantee",
+      "obligations"
+    ],
+    "tags": [
+      "Guarantee"
+    ],
+    "definitions_used": [
+      "Guaranteed Obligations"
+    ],
+    "related_clauses": [
+      "Clause 15.1.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Confirms direct, independent, irrevocable guarantee of Seller obligations by Shareholders.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Guarantee"
+  },
+  {
+    "clause_id": "MB-Tekelec-Guarantee-15.1.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "15",
+    "clause": "15.1.2",
+    "full_text": "\"shall indemnify, defend and hold harmless the Purchaser against all Losses which any of same may suffer through or arising from any breach by the Seller and the Seller's assigns of the Guaranteed Obligations.\"",
+    "category": "Guarantee",
+    "sub_category": "Indemnity",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Indemnity",
+      "losses"
+    ],
+    "tags": [
+      "Indemnity"
+    ],
+    "definitions_used": [
+      "Guaranteed Obligations"
+    ],
+    "related_clauses": [
+      "Clause 15.1.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Obliges Shareholders to indemnify and defend Purchaser against losses from breach.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Guarantee"
+  },
+  {
+    "clause_id": "MB-Tekelec-Liability-15.2.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "15",
+    "clause": "15.2.1",
+    "full_text": "\"Each of the Seller Shareholders shall be severally liable in proportion to its direct or indirect equity interest in the Seller as at the date hereof for the due and timely performance and observance by the Seller of the Guaranteed Obligations.\"",
+    "category": "Liability",
+    "sub_category": "Seller Shareholders",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Several liability",
+      "equity share"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [
+      "Seller Shareholders"
+    ],
+    "related_clauses": [
+      "Clause 15.2.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Establishes proportional several liability of Seller Shareholders based on equity interest.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Guarantee"
+  },
+  {
+    "clause_id": "MB-Tekelec-Liability-15.2.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "15",
+    "clause": "15.2.2",
+    "full_text": "\"Each of the Individual Shareholders shall be jointly liable, as a co-principal debtor (hoofdelijk aansprakelijk), with the respective Seller Shareholder in which such Individual Shareholder holds any equity interest as at the date hereof for the due and timely performance and observance by the Seller of the Guaranteed Obligations.\"",
+    "category": "Liability",
+    "sub_category": "Individual Shareholders",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Joint and several liability"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [
+      "Individual Shareholders"
+    ],
+    "related_clauses": [
+      "Clause 15.2.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Imposes joint and several (co-principal) liability on Individual Shareholders alongside Seller Shareholders.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Guarantee"
+  },
+  {
+    "clause_id": "MB-Tekelec-Default-15.3.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "15",
+    "clause": "15.3.1",
+    "full_text": "\"Subject to Clause 15.2, if and whenever a default occurs for any reason whatsoever in the performance of any of the Guaranteed Obligations, the Seller Shareholders and the Individual Shareholders shall forthwith upon demand unconditionally perform (or procure performance of) and satisfy (or procure the satisfaction of) the Guaranteed Obligations in regard to which such default has been made in the manner prescribed by this Agreement and so that the same benefits shall be conferred on the Purchaser as it would have received if the Guaranteed Obligations had been duly performed and satisfied by the Seller.\"",
+    "category": "Default & Enforcement",
+    "sub_category": "Performance upon Default",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Default",
+      "unconditional performance"
+    ],
+    "tags": [
+      "Guarantee"
+    ],
+    "definitions_used": [
+      "Clause 15.2"
+    ],
+    "related_clauses": [
+      "Clauses 15.3.2",
+      "15.3.3"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Guarantees performance or satisfaction of defaulted obligations with equivalent benefit to Purchaser.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Guarantee"
+  },
+  {
+    "clause_id": "MB-Tekelec-Default-15.3.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "15",
+    "clause": "15.3.2",
+    "full_text": "\"Subject to Clause 15.2, as a separate and independent obligation, the Seller Shareholders and the Individual Shareholders agree that any of the Guaranteed Obligations (including any moneys payable) which may not be enforceable against or recoverable from the Seller by reason of any legal limitation, disability or incapacity on or of any of the same or any other fact or circumstances (other than any limitation imposed by this Agreement) shall nevertheless be enforceable against and recoverable from the Seller Shareholders and the Individual Shareholders as though the same had been incurred by the Seller Shareholders or the Individual Shareholders, and the Seller Shareholders or the Individual Shareholders were the sole or principal obligor in respect thereof and shall be performed or paid by the Seller Shareholders and the Individual Shareholders on demand.\"",
+    "category": "Default & Enforcement",
+    "sub_category": "Enforceability",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Enforceability",
+      "principal obligor"
+    ],
+    "tags": [
+      "Guarantee"
+    ],
+    "definitions_used": [
+      "Clause 15.2"
+    ],
+    "related_clauses": [
+      "Clauses 15.3.1",
+      "15.3.3"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Imposes direct enforceability on Shareholders as if they were principal obligors.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Guarantee"
+  },
+  {
+    "clause_id": "MB-Tekelec-Default-15.3.3",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "15",
+    "clause": "15.3.3",
+    "full_text": "\"The liability of the Seller Shareholders under this Clause 15 shall not be released or diminished by any variation of the Guaranteed Obligations or any forbearance, neglect or delay in seeking performance of the Guaranteed Obligations or any granting of time for such performance.\"",
+    "category": "Default & Enforcement",
+    "sub_category": "Non-Waiver",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Non-waiver",
+      "liability protection"
+    ],
+    "tags": [
+      "Guarantee"
+    ],
+    "definitions_used": [
+      "Clause 15.1"
+    ],
+    "related_clauses": [
+      "Clauses 15.3.1",
+      "15.3.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Non-waiver clause preserving Shareholders’ liability despite contract variations or delays.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Guarantee"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.15",
+    "spa_source": "Management Services Agreement",
+    "article": "15",
+    "clause": "15",
+    "full_text": "All necessary notices, demands and requests shall be in writing and shall be deemed given when delivered in person or mailed by registered or certified airmail, postage prepaid and return of receipt requested, [email?] addressed to the Parties at their respective addresses as listed hereunder, or at such other addresses as the Parties may have furnished one another in writing pursuant to this clause 16.",
+    "category": "Management Services",
+    "sub_category": "Notices",
+    "jurisdiction": "",
+    "keywords": [
+      "Notices",
+      "Communications"
+    ],
+    "tags": [
+      "Notices"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Requirements for formal service of notices",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "PSA-Art15-15.1",
+    "spa_source": "Purchase Agreement",
+    "article": "15",
+    "clause": "15.1",
+    "full_text": "At Closing, Seller and Buyer shall execute a mutually acceptable Preliminary Settlement Statement reflecting Purchase Price adjusted per Agreement terms (“Adjusted Purchase Price”). Unresolved adjustments handled in Final Settlement Statement (per Section 6.5). Seller to provide wiring instructions. Closing held at Seller’s office or mutually agreed location on Closing Date.",
+    "category": "Closing",
+    "sub_category": "Settlement Statement",
+    "jurisdiction": "USA",
+    "keywords": [
+      "Closing",
+      "Settlement Statement",
+      "Wiring Instructions"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Purchase Price",
+      "Section 6.5"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Defines documentation and location details for Closing.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Closing"
+  },
+  {
+    "clause_id": "PSA-Art15-15.2(a)",
+    "spa_source": "Purchase Agreement",
+    "article": "15",
+    "clause": "15.2(a)",
+    "full_text": "Seller to execute conveyance document substantially in form of Assignment and Bill of Sale (Exhibit G) in multiple originals at Closing, unless waived by Buyer.",
+    "category": "Closing",
+    "sub_category": "Seller’s Documents",
+    "jurisdiction": "USA",
+    "keywords": [
+      "Assignment and Bill of Sale",
+      "Conveyance"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Exhibit G"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Formal legal conveyance of Properties by Seller.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing"
+  },
+  {
+    "clause_id": "PSA-Art15-15.2(b)",
+    "spa_source": "Purchase Agreement",
+    "article": "15",
+    "clause": "15.2(b)",
+    "full_text": "Seller to provide Certificate per Section 13.1(c) at Closing, unless waived by Buyer.",
+    "category": "Closing",
+    "sub_category": "Seller’s Documents",
+    "jurisdiction": "USA",
+    "keywords": [
+      "Certificate",
+      "Compliance"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Section 13.1(c)"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Certified compliance with conditions precedent for Seller.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing"
+  },
+  {
+    "clause_id": "PSA-Art15-15.2(c)",
+    "spa_source": "Purchase Agreement",
+    "article": "15",
+    "clause": "15.2(c)",
+    "full_text": "Seller to deliver Letter of Transmittal and Stock Certificate conveying [confidential] interest in Altex II Shares to Buyer at Closing, unless waived by Buyer.",
+    "category": "Closing",
+    "sub_category": "Seller’s Documents",
+    "jurisdiction": "USA",
+    "keywords": [
+      "Shares transfer",
+      "Stock Certificate"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Altex II Shares"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Transfer of ownership interest in Altex II shares.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing"
+  },
+  {
+    "clause_id": "PSA-Art15-15.2(d)",
+    "spa_source": "Purchase Agreement",
+    "article": "15",
+    "clause": "15.2(d)",
+    "full_text": "Seller to execute Non-Foreign Affidavit in substantially form of Exhibit H at Closing, unless waived by Buyer.",
+    "category": "Closing",
+    "sub_category": "Seller’s Documents",
+    "jurisdiction": "USA",
+    "keywords": [
+      "Non-Foreign Affidavit"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Exhibit H"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirmation of non-foreign status for tax purposes.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing"
+  },
+  {
+    "clause_id": "PSA-Art15-15.2(e)",
+    "spa_source": "Purchase Agreement",
+    "article": "15",
+    "clause": "15.2(e)",
+    "full_text": "Seller to deliver Participation Agreement and AMI Agreement as set out in Sections 13.1(d) and 13.2 in form agreed with Buyer at Closing, unless waived by Buyer.",
+    "category": "Closing",
+    "sub_category": "Seller’s Documents",
+    "jurisdiction": "",
+    "keywords": [],
+    "tags": [],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "PSA-Art15-15.2(f)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "15",
+    "clause": "15.2(f)",
+    "full_text": "Seller to deliver any other instruments, documents, or certificates necessary to fulfill Seller’s obligations under the Agreement at Closing, unless waived by Buyer.",
+    "category": "Closing",
+    "sub_category": "Seller’s Documents",
+    "jurisdiction": "USA",
+    "keywords": [
+      "closing documents",
+      "certificates"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Properties",
+      "Agreements"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Covers any additional closing documents Seller must provide if requested.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing"
+  },
+  {
+    "clause_id": "PSA-Art15-15.2(g)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "15",
+    "clause": "15.2(g)",
+    "full_text": "Seller to provide documentation acceptable to both Parties relating to obligations assumed by Buyer under Schedules 3.1 at Closing, unless waived by Buyer.",
+    "category": "Closing",
+    "sub_category": "Seller’s Documents",
+    "jurisdiction": "USA",
+    "keywords": [
+      "assumptions",
+      "schedules"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Schedules 3.1"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures proper documentation for liabilities or obligations assumed by Buyer.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing"
+  },
+  {
+    "clause_id": "PSA-Art15-15.3(a)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "15",
+    "clause": "15.3(a)",
+    "full_text": "At Closing, Buyer shall deliver an executed Assignment and Bill of Sale for the Properties, unless waived by Seller.",
+    "category": "Closing",
+    "sub_category": "Buyer’s Documents",
+    "jurisdiction": "USA",
+    "keywords": [
+      "assignment",
+      "bill of sale"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Assignment and Bill of Sale"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Legal conveyance document to acquire the Properties.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing"
+  },
+  {
+    "clause_id": "PSA-Art15-15.3(b)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "15",
+    "clause": "15.3(b)",
+    "full_text": "Buyer shall pay the portion of the Adjusted Purchase Price due at Closing via wire transfer following Seller’s written instructions as reflected in Preliminary Settlement Statement.",
+    "category": "Closing",
+    "sub_category": "Buyer’s Payment",
+    "jurisdiction": "USA",
+    "keywords": [
+      "payment",
+      "wire transfer"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Adjusted Purchase Price"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Details Buyer’s payment procedure and responsibility at Closing.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing"
+  },
+  {
+    "clause_id": "PSA-Art15-15.3(c)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "15",
+    "clause": "15.3(c)",
+    "full_text": "Buyer shall deliver the certificate required under Section 13.2(c), certifying fulfillment of Buyer’s conditions to close, unless waived by Seller.",
+    "category": "Closing",
+    "sub_category": "Buyer’s Documents",
+    "jurisdiction": "USA",
+    "keywords": [
+      "certificate",
+      "compliance"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Section 13.2(c)"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Proof of Buyer’s compliance with closing conditions.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing"
+  },
+  {
+    "clause_id": "PSA-Art15-15.3(d)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "15",
+    "clause": "15.3(d)",
+    "full_text": "Buyer shall deliver the Note relating to the purchase, unless waived by Seller.",
+    "category": "Closing",
+    "sub_category": "Buyer’s Documents",
+    "jurisdiction": "USA",
+    "keywords": [
+      "promissory note",
+      "financing"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Note"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Formalizes Buyer’s financing/payment obligation via promissory note.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing"
+  },
+  {
+    "clause_id": "PSA-Art15-15.3(e)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "15",
+    "clause": "15.3(e)",
+    "full_text": "Buyer shall execute and deliver the Participation Agreement and AMI Agreement pursuant to Sections 13.1(d) and 13.2(d), unless waived by Seller.",
+    "category": "Closing",
+    "sub_category": "Buyer’s Documents",
+    "jurisdiction": "USA",
+    "keywords": [
+      "participation",
+      "AMI"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Participation & AMI Agmts"
+    ],
+    "related_clauses": [
+      "Sections 13.1(d)",
+      "13.2(d)"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Transfer of participation and area of mutual interest agreements at Closing.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing"
+  },
+  {
+    "clause_id": "PSA-Art15-15.3(f)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "15",
+    "clause": "15.3(f)",
+    "full_text": "Buyer shall deliver such other instruments as necessary to fulfill Buyer’s obligations under this Agreement at Closing.",
+    "category": "Closing",
+    "sub_category": "Buyer’s Documents",
+    "jurisdiction": "USA",
+    "keywords": [
+      "closing documents"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Agreements"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Covers additional closing obligations",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "PSA-Art15-15.3(g)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "15",
+    "clause": "15.3(g)",
+    "full_text": "Buyer shall deliver documentation acceptable to Seller and Buyer with respect to obligations to be assumed by Buyer regarding matters set forth on Schedules 3.1, unless waived by Seller.",
+    "category": "Closing",
+    "sub_category": "Buyer’s Documents",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "assumed obligations",
+      "schedules"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Schedules 3.1"
+    ],
+    "related_clauses": [
+      "Section 15.3"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Ensures proper assumption and documentation of liabilities or obligations by Buyer at Closing.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing"
+  },
+  {
+    "clause_id": "PSA-Art15-15.1",
+    "spa_source": "Purchase Agreement",
+    "article": "15",
+    "clause": "15.1",
+    "full_text": "At Closing, Seller and Buyer shall execute a mutually acceptable Preliminary Settlement Statement reflecting Purchase Price adjusted per Agreement terms (“Adjusted Purchase Price”). Unresolved adjustments handled in Final Settlement Statement (per Section 6.5). Seller to provide wiring instructions. Closing held at Seller’s office or mutually agreed location on Closing Date.",
+    "category": "Closing",
+    "sub_category": "Settlement Statement",
+    "jurisdiction": "USA",
+    "keywords": [
+      "Closing",
+      "Settlement Statement",
+      "Wiring Instructions"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Purchase Price",
+      "Section 6.5"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Defines documentation and location details for Closing.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Closing"
+  },
+  {
+    "clause_id": "PSA-Art15-15.2(a)",
+    "spa_source": "Purchase Agreement",
+    "article": "15",
+    "clause": "15.2(a)",
+    "full_text": "Seller to execute conveyance document substantially in form of Assignment and Bill of Sale (Exhibit G) in multiple originals at Closing, unless waived by Buyer.",
+    "category": "Closing",
+    "sub_category": "Seller’s Documents",
+    "jurisdiction": "USA",
+    "keywords": [
+      "Assignment and Bill of Sale",
+      "Conveyance"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Exhibit G"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Formal legal conveyance of Properties by Seller.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing"
+  },
+  {
+    "clause_id": "PSA-Art15-15.2(b)",
+    "spa_source": "Purchase Agreement",
+    "article": "15",
+    "clause": "15.2(b)",
+    "full_text": "Seller to provide Certificate per Section 13.1(c) at Closing, unless waived by Buyer.",
+    "category": "Closing",
+    "sub_category": "Seller’s Documents",
+    "jurisdiction": "USA",
+    "keywords": [
+      "Certificate",
+      "Compliance"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Section 13.1(c)"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Certified compliance with conditions precedent for Seller.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing"
+  },
+  {
+    "clause_id": "PSA-Art15-15.2(c)",
+    "spa_source": "Purchase Agreement",
+    "article": "15",
+    "clause": "15.2(c)",
+    "full_text": "Seller to deliver Letter of Transmittal and Stock Certificate conveying [confidential] interest in Altex II Shares to Buyer at Closing, unless waived by Buyer.",
+    "category": "Closing",
+    "sub_category": "Seller’s Documents",
+    "jurisdiction": "USA",
+    "keywords": [
+      "Shares transfer",
+      "Stock Certificate"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Altex II Shares"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Transfer of ownership interest in Altex II shares.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing"
+  },
+  {
+    "clause_id": "PSA-Art15-15.2(d)",
+    "spa_source": "Purchase Agreement",
+    "article": "15",
+    "clause": "15.2(d)",
+    "full_text": "Seller to execute Non-Foreign Affidavit in substantially form of Exhibit H at Closing, unless waived by Buyer.",
+    "category": "Closing",
+    "sub_category": "Seller’s Documents",
+    "jurisdiction": "USA",
+    "keywords": [
+      "Non-Foreign Affidavit"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Exhibit H"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirmation of non-foreign status for tax purposes.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing"
+  },
+  {
+    "clause_id": "PSA-Art15-15.2(e)",
+    "spa_source": "Purchase Agreement",
+    "article": "15",
+    "clause": "15.2(e)",
+    "full_text": "Seller to deliver Participation Agreement and AMI Agreement as set out in Sections 13.1(d) and 13.2 in form agreed with Buyer at Closing, unless waived by Buyer.",
+    "category": "Closing",
+    "sub_category": "Seller’s Documents",
+    "jurisdiction": "",
+    "keywords": [],
+    "tags": [],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "PSA-Art15-15.2(f)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "15",
+    "clause": "15.2(f)",
+    "full_text": "Seller to deliver any other instruments, documents, or certificates necessary to fulfill Seller’s obligations under the Agreement at Closing, unless waived by Buyer.",
+    "category": "Closing",
+    "sub_category": "Seller’s Documents",
+    "jurisdiction": "USA",
+    "keywords": [
+      "closing documents",
+      "certificates"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Properties",
+      "Agreements"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Covers any additional closing documents Seller must provide if requested.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing"
+  },
+  {
+    "clause_id": "PSA-Art15-15.2(g)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "15",
+    "clause": "15.2(g)",
+    "full_text": "Seller to provide documentation acceptable to both Parties relating to obligations assumed by Buyer under Schedules 3.1 at Closing, unless waived by Buyer.",
+    "category": "Closing",
+    "sub_category": "Seller’s Documents",
+    "jurisdiction": "USA",
+    "keywords": [
+      "assumptions",
+      "schedules"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Schedules 3.1"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures proper documentation for liabilities or obligations assumed by Buyer.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing"
+  },
+  {
+    "clause_id": "PSA-Art15-15.3(a)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "15",
+    "clause": "15.3(a)",
+    "full_text": "At Closing, Buyer shall deliver an executed Assignment and Bill of Sale for the Properties, unless waived by Seller.",
+    "category": "Closing",
+    "sub_category": "Buyer’s Documents",
+    "jurisdiction": "USA",
+    "keywords": [
+      "assignment",
+      "bill of sale"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Assignment and Bill of Sale"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Legal conveyance document to acquire the Properties.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing"
+  },
+  {
+    "clause_id": "PSA-Art15-15.3(b)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "15",
+    "clause": "15.3(b)",
+    "full_text": "Buyer shall pay the portion of the Adjusted Purchase Price due at Closing via wire transfer following Seller’s written instructions as reflected in Preliminary Settlement Statement.",
+    "category": "Closing",
+    "sub_category": "Buyer’s Payment",
+    "jurisdiction": "USA",
+    "keywords": [
+      "payment",
+      "wire transfer"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Adjusted Purchase Price"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Details Buyer’s payment procedure and responsibility at Closing.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing"
+  },
+  {
+    "clause_id": "PSA-Art15-15.3(c)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "15",
+    "clause": "15.3(c)",
+    "full_text": "Buyer shall deliver the certificate required under Section 13.2(c), certifying fulfillment of Buyer’s conditions to close, unless waived by Seller.",
+    "category": "Closing",
+    "sub_category": "Buyer’s Documents",
+    "jurisdiction": "USA",
+    "keywords": [
+      "certificate",
+      "compliance"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Section 13.2(c)"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Proof of Buyer’s compliance with closing conditions.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing"
+  },
+  {
+    "clause_id": "PSA-Art15-15.3(d)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "15",
+    "clause": "15.3(d)",
+    "full_text": "Buyer shall deliver the Note relating to the purchase, unless waived by Seller.",
+    "category": "Closing",
+    "sub_category": "Buyer’s Documents",
+    "jurisdiction": "USA",
+    "keywords": [
+      "promissory note",
+      "financing"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Note"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Formalizes Buyer’s financing/payment obligation via promissory note.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing"
+  },
+  {
+    "clause_id": "PSA-Art15-15.3(e)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "15",
+    "clause": "15.3(e)",
+    "full_text": "Buyer shall execute and deliver the Participation Agreement and AMI Agreement pursuant to Sections 13.1(d) and 13.2(d), unless waived by Seller.",
+    "category": "Closing",
+    "sub_category": "Buyer’s Documents",
+    "jurisdiction": "USA",
+    "keywords": [
+      "participation",
+      "AMI"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Participation & AMI Agmts"
+    ],
+    "related_clauses": [
+      "Sections 13.1(d)",
+      "13.2(d)"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Transfer of participation and area of mutual interest agreements at Closing.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing"
+  },
+  {
+    "clause_id": "PSA-Art15-15.3(f)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "15",
+    "clause": "15.3(f)",
+    "full_text": "Buyer shall deliver such other instruments as necessary to fulfill Buyer’s obligations under this Agreement at Closing.",
+    "category": "Closing",
+    "sub_category": "Buyer’s Documents",
+    "jurisdiction": "USA",
+    "keywords": [
+      "closing documents"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Agreements"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Covers additional closing obligations",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "PSA-Art15-15.3(g)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "15",
+    "clause": "15.3(g)",
+    "full_text": "Buyer shall deliver documentation acceptable to Seller and Buyer with respect to obligations to be assumed by Buyer regarding matters set forth on Schedules 3.1, unless waived by Seller.",
+    "category": "Closing",
+    "sub_category": "Buyer’s Documents",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "assumed obligations",
+      "schedules"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [
+      "Schedules 3.1"
+    ],
+    "related_clauses": [
+      "Section 15.3"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Ensures proper assumption and documentation of liabilities or obligations by Buyer at Closing.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing"
+  }
+]

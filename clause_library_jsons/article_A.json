@@ -1,0 +1,1236 @@
+[
+  {
+    "clause_id": "MB-Nooren-SA.1.4.3",
+    "spa_source": "Schedule A - MSA",
+    "article": "A",
+    "clause": "1.4.3",
+    "full_text": "In the area of knowledge transfer and development Nooren will:",
+    "category": "Management Services",
+    "sub_category": "Knowledge Transfer",
+    "jurisdiction": "",
+    "keywords": [
+      "Knowledge Transfer"
+    ],
+    "tags": [
+      "Knowledge Transfer"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Introductory statement to knowledge transfer services",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-SA.1.4.3(a)",
+    "spa_source": "Schedule A - MSA",
+    "article": "A",
+    "clause": "1.4.3(a)",
+    "full_text": "Provide knowledge transfer, training and guidance on TextPass products, especially related to M-group product;",
+    "category": "Management Services",
+    "sub_category": "Product Training",
+    "jurisdiction": "",
+    "keywords": [
+      "Knowledge Transfer",
+      "TextPass",
+      "M-group"
+    ],
+    "tags": [
+      "Training"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 1.4.3"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Training and guidance on TextPass/M-group products",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-SA.1.4.3(b)",
+    "spa_source": "Schedule A - MSA",
+    "article": "A",
+    "clause": "1.4.3(b)",
+    "full_text": "Provide support on specific maintenance topics related to M-group products;",
+    "category": "Management Services",
+    "sub_category": "Maintenance Support",
+    "jurisdiction": "",
+    "keywords": [
+      "Maintenance",
+      "M-group"
+    ],
+    "tags": [
+      "Technical Support"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 1.4.3"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Support specific to M-group product maintenance",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-SA.1.4.3(c)",
+    "spa_source": "Schedule A - MSA",
+    "article": "A",
+    "clause": "1.4.3(c)",
+    "full_text": "Participate on concept definition and design phase of the USSD Firewall (including handover of USSD Firewall prototype);",
+    "category": "Management Services",
+    "sub_category": "Product Development",
+    "jurisdiction": "",
+    "keywords": [
+      "Concept Design",
+      "USSD Firewall"
+    ],
+    "tags": [
+      "Product Dev"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 1.4.3"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Concept and design participation for USSD Firewall",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-SA.1.4.3(d)",
+    "spa_source": "Schedule A - MSA",
+    "article": "A",
+    "clause": "1.4.3(d)",
+    "full_text": "Perform knowledge transfer (e.g. workshops) on messaging protocol details like SS.7 (all SMS related layers) and USSD, especially related to HLR interaction used in TextPass;",
+    "category": "Management Services",
+    "sub_category": "Protocol Training",
+    "jurisdiction": "",
+    "keywords": [
+      "SS7",
+      "USSD",
+      "HLR",
+      "Protocols"
+    ],
+    "tags": [
+      "Training"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 1.4.3"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Workshops on communication protocols (SS7, USSD)",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-SA.1.4.3(e)",
+    "spa_source": "Schedule A - MSA",
+    "article": "A",
+    "clause": "1.4.3(e)",
+    "full_text": "Perform handover of available SS.7 workshops to designated successor assigned to give next workshops;",
+    "category": "Management Services",
+    "sub_category": "Succession Planning",
+    "jurisdiction": "",
+    "keywords": [
+      "Succession",
+      "Training Handover"
+    ],
+    "tags": [
+      "Training"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 1.4.3"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Transfer of workshop responsibility",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-SA.1.4.3(f)",
+    "spa_source": "Schedule A - MSA",
+    "article": "A",
+    "clause": "1.4.3(f)",
+    "full_text": "Perform handover and guidance on current and pending TextPass related patents;",
+    "category": "Management Services",
+    "sub_category": "IP Handover & Guidance",
+    "jurisdiction": "",
+    "keywords": [
+      "IP Management",
+      "Patent Handover"
+    ],
+    "tags": [
+      "IP Services"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 1.4.3"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Handover and guidance regarding TextPass patents",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-SA.1.5",
+    "spa_source": "Schedule A - MSA",
+    "article": "A",
+    "clause": "1.5",
+    "full_text": "With respect to the services referred to in clause 1.1 and 1.4, Nooren shall report on a regular basis to Mr. Rob Vermeulen or, in the event of the absence of Mr. Vermeulen, to any other person designated by mBalance.",
+    "category": "Management Services",
+    "sub_category": "Reporting",
+    "jurisdiction": "",
+    "keywords": [
+      "Reporting",
+      "Service Monitoring"
+    ],
+    "tags": [
+      "Reporting"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clauses 1.1",
+      "1.4"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Regular reporting requirements for provided services",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.1.6",
+    "spa_source": "Schedule A - MSA",
+    "article": "A",
+    "clause": "1.6",
+    "full_text": "mBalance may request Nooren, in writing, to perform services for mBalance which are in addition to the services described above. Subject to Nooren's acceptance, such acceptance not to be unreasonably withheld, and agreement on reasonable additional fees to be paid to Nooren for such additional services, Nooren shall perform such additional services in accordance with the terms and conditions of this Agreement. The costs of such services shall be included as part of Nooren's total direct expenses pursuant to clause 2 and shall be invoiced to mBalance pursuant to the procedures set forth in clause 3.",
+    "category": "Management Services",
+    "sub_category": "Additional Services",
+    "jurisdiction": "",
+    "keywords": [
+      "Additional Services",
+      "Fees"
+    ],
+    "tags": [
+      "Additional Services"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 1.7"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Procedures for contracting and payment for additional services",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.1.7",
+    "spa_source": "Schedule A - MSA",
+    "article": "A",
+    "clause": "1.7",
+    "full_text": "mBalance shall be under no obligation to obtain a service from Nooren, but may contract independently to obtain any of the services from third parties or may elect not to receive such service at all, provided, however, that mBalance shall not in either case be relieved of its obligation to pay to Nooren the full amount allocated to it for payment pursuant to this Agreement.",
+    "category": "Management Services",
+    "sub_category": "Service Procurement",
+    "jurisdiction": "",
+    "keywords": [
+      "No Obligation",
+      "Payment"
+    ],
+    "tags": [
+      "Service Rights"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 1.6"
+    ],
+    "cross_refs_inline": true,
+    "notes": "No obligation to receive service but payment obligations remain",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.1.8",
+    "spa_source": "Schedule A - MSA",
+    "article": "A",
+    "clause": "1.8",
+    "full_text": "Nooren may after consultation with mBalance engage other firms or persons to assist it in the performance of any of the services described above or to perform all or any part of such services. The costs of securing such services shall be included as part of Nooren's total direct expenses pursuant to clause 2 hereof and shall be invoiced to mBalance pursuant to the procedures set forth in clause 3 hereof.",
+    "category": "Management Services",
+    "sub_category": "Subcontracting",
+    "jurisdiction": "",
+    "keywords": [
+      "Subcontracting",
+      "Expenses"
+    ],
+    "tags": [
+      "Subcontracting"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clauses 1.6-1.7"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Engagement of subcontractors; payment and invoicing obligations",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.1.9",
+    "spa_source": "Schedule A - MSA",
+    "article": "A",
+    "clause": "1.9",
+    "full_text": "Nooren warrants and guarantees that all people hired by Nooren (employees, contractors, otherwise) rendering the services under the Agreement have the necessary education, expertise, experience, permits that are required to perform the duties referred to in the Agreement, and that the employees of Nooren are also otherwise suited.",
+    "category": "Management Services",
+    "sub_category": "Personnel Qualifications",
+    "jurisdiction": "",
+    "keywords": [
+      "Qualifications",
+      "Warranties"
+    ],
+    "tags": [
+      "Personnel"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Personnel educational and professional qualifications and warranties",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-SA.1.10",
+    "spa_source": "Schedule A - MSA",
+    "article": "A",
+    "clause": "1.1",
+    "full_text": "Nooren guarantees that in completion of the Agreement, or in any activities undertaken with that purpose, it shall abide by and comply with any relevant laws applicable in any of the territories involved.",
+    "category": "Management Services",
+    "sub_category": "Legal Compliance",
+    "jurisdiction": "",
+    "keywords": [
+      "Compliance",
+      "Laws"
+    ],
+    "tags": [
+      "Compliance"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Guarantee to comply with applicable laws",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-SA.1.11",
+    "spa_source": "Schedule A - MSA",
+    "article": "A",
+    "clause": "1.11",
+    "full_text": "Nooren shall perform its duties properly, diligently, faithfully and to the best of its knowledge and ability, in a manner which is in accordance with the best interests of mBalance, provided that Nooren shall omit to do anything which Nooren considers to be in conflict with relevant laws applicable in any of the territories involved as well as the lawful interests of mBalance. In the performance of its duties under this Agreement Nooren shall comply with all procedures and policies applicable within mBalance and its group companies.",
+    "category": "Management Services",
+    "sub_category": "Duty of Care",
+    "jurisdiction": "",
+    "keywords": [
+      "Good Faith",
+      "Compliance",
+      "Duty"
+    ],
+    "tags": [
+      "Performance"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Obligation to perform duties diligently and lawfully",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-SA.1.12",
+    "spa_source": "Schedule A - MSA",
+    "article": "A",
+    "clause": "1.12",
+    "full_text": "In principle, Nooren shall perform the services during three (3) days a week, up to 135 days per year. The Parties will jointly determine in good faith availability during the term of this Agreement.",
+    "category": "Management Services",
+    "sub_category": "Service Schedule",
+    "jurisdiction": "",
+    "keywords": [
+      "Availability",
+      "Service Schedule"
+    ],
+    "tags": [
+      "Service Schedule"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Service days and availability",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-SA.2.1",
+    "spa_source": "Schedule A - MSA",
+    "article": "A",
+    "clause": "2.1",
+    "full_text": "A fee is to be paid to Nooren by mBalance in consideration for the management services to be performed (the \"Management Fee\"). Unless and until otherwise agreed, the Management Fee to be paid for the services provided under clause 1 shall be a fixed amount of [***] per day.",
+    "category": "Management Services",
+    "sub_category": "Management Fee",
+    "jurisdiction": "",
+    "keywords": [
+      "Fees",
+      "Management Fee"
+    ],
+    "tags": [
+      "Fees"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Fee structure and amount",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-SA.2.2",
+    "spa_source": "Schedule A - MSA",
+    "article": "A",
+    "clause": "2.2",
+    "full_text": "Nooren shall issue all invoices outlining the work performed, the periods in which the work was performed, and a detailed cost-breakdown for local payments and payments abroad on a per calendar month basis. All travelling by airplane as required under this Agreement shall be based on Tekelec's Travel Policy applicable to executive officers of Tekelec. All fees charged are exclusive of VAT and shall be added thereto, where applicable in accordance with the VAT legislation.",
+    "category": "Management Services",
+    "sub_category": "Invoicing Procedures",
+    "jurisdiction": "",
+    "keywords": [
+      "Invoicing",
+      "Travel Policy",
+      "VAT"
+    ],
+    "tags": [
+      "Invoicing"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 2.1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Invoice details, travel expense policy and VAT handling",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "SIPA-DEF-Affiliate",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Affiliate",
+    "full_text": "“Affiliate” means, with respect to a specified Person, a Person that directly, or indirectly through one or more intermediaries, controls, is controlled by or is under common control with, the specified Person. In addition...if the specified Person is an individual...see full text...“control”...means the possession, direct or indirect, of the power to direct or cause the direction of the management and policies of a Person, whether through the ownership of voting securities, by contract or otherwise.",
+    "category": "Definition",
+    "sub_category": "Relationship",
+    "jurisdiction": "",
+    "keywords": [
+      "affiliate",
+      "control",
+      "person"
+    ],
+    "tags": [
+      "Affiliate"
+    ],
+    "definitions_used": [
+      "Person",
+      "Control"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-BusinessDay",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Business Day",
+    "full_text": "“Business Day” means any day other than Saturday, Sunday or any day on which banking institutions in California, New York or the Cayman Islands are closed either under applicable Law or action of any Governmental Authority.",
+    "category": "Definition",
+    "sub_category": "Date/Timing",
+    "jurisdiction": "",
+    "keywords": [
+      "business day",
+      "finance"
+    ],
+    "tags": [
+      "BusinessDay"
+    ],
+    "definitions_used": [
+      "Law",
+      "Governmental Authority"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-Code",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Code",
+    "full_text": "“Code” means the Internal Revenue Code of 1986, as amended.",
+    "category": "Definition",
+    "sub_category": "Tax",
+    "jurisdiction": "US",
+    "keywords": [
+      "tax code",
+      "IRS",
+      "US"
+    ],
+    "tags": [
+      "Code"
+    ],
+    "definitions_used": [
+      "Taxes"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-Contract",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Contract",
+    "full_text": "“Contract” means any written contract, agreement, lease, license, commitment, understanding, franchise, warranty, guaranty, mortgage, note, bond or other instrument or consensual obligation that is legally binding.",
+    "category": "Definition",
+    "sub_category": "Contract",
+    "jurisdiction": "",
+    "keywords": [
+      "contract",
+      "agreement"
+    ],
+    "tags": [
+      "Contract"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-Encumbrance",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Encumbrance",
+    "full_text": "“Encumbrance” means any charges, mortgages, pledges, security interests, escrows, options, rights of first refusal, indentures, security agreements or other encumbrances, claims, agreements, arrangements or commitments of any kind or character and whether or not relating in any way to credit or the borrowing of money.",
+    "category": "Definition",
+    "sub_category": "Property",
+    "jurisdiction": "",
+    "keywords": [
+      "encumbrance",
+      "security interest"
+    ],
+    "tags": [
+      "Encumbrance"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-GovAuth",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Governmental Authority",
+    "full_text": "“Governmental Authority” means any (a) federal, state, local, municipal, foreign or other government, (b) governmental or quasi-governmental authority ... (c) multinational organization exercising judicial, legislative or regulatory power or (d) body exercising... administrative, executive, judicial, legislative, police, regulatory or taxing authority or power of any nature...",
+    "category": "Definition",
+    "sub_category": "Government",
+    "jurisdiction": "",
+    "keywords": [
+      "government",
+      "agency",
+      "authority"
+    ],
+    "tags": [
+      "GovernmentalAuthority"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-GovAuthorization",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Governmental Authorization",
+    "full_text": "“Governmental Authorization” means any approval, consent, ratification, waiver, license, permit, registration or other authorization issued or granted by any Governmental Authority.",
+    "category": "Definition",
+    "sub_category": "Government",
+    "jurisdiction": "",
+    "keywords": [
+      "authorization",
+      "permit"
+    ],
+    "tags": [
+      "GovAuthorization"
+    ],
+    "definitions_used": [
+      "Governmental Authority"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-Judgment",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Judgment",
+    "full_text": "“Judgment” means any order, injunction, judgment, decree, ruling, assessment or arbitration award of any Governmental Authority or arbitrator.",
+    "category": "Definition",
+    "sub_category": "Legal",
+    "jurisdiction": "",
+    "keywords": [
+      "judgment",
+      "court",
+      "order"
+    ],
+    "tags": [
+      "Judgment"
+    ],
+    "definitions_used": [
+      "Governmental Authority"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-Knowledge",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Knowledge",
+    "full_text": "“Knowledge” means, (a) with respect to the Seller, the actual knowledge, without any obligation of independent investigation, of [named individuals]; and (b) with respect to the Purchaser, the actual knowledge, without any obligation of independent investigation, of [named individual].",
+    "category": "Definition",
+    "sub_category": "Standard of Awareness",
+    "jurisdiction": "",
+    "keywords": [
+      "knowledge",
+      "awareness"
+    ],
+    "tags": [
+      "Knowledge"
+    ],
+    "definitions_used": [
+      "Seller",
+      "Purchaser"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-Law",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Law",
+    "full_text": "“Law” means any federal, state, local, municipal, foreign, international, multinational, or other constitution, Law, statute, treaty, rule, regulation, ordinance or code.",
+    "category": "Definition",
+    "sub_category": "Law",
+    "jurisdiction": "",
+    "keywords": [
+      "law",
+      "statute",
+      "regulatory"
+    ],
+    "tags": [
+      "Law"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-Liability",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Liability",
+    "full_text": "“Liability” means any liability or obligation, whether known or unknown, absolute or contingent, accrued or unaccrued, liquidated or unliquidated, due or to become due.",
+    "category": "Definition",
+    "sub_category": "Liability",
+    "jurisdiction": "",
+    "keywords": [
+      "liability",
+      "obligation"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-Losses",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Losses",
+    "full_text": "“Losses” mean all damages, awards, Judgments, assessments, fines, penalties, charges, costs, expenses and other payments however suffered or characterized, all interest thereon, all reasonable costs and expenses of investigating any claim, lawsuit or arbitration and any appeal therefrom, all reasonable attorneys’, accountants’, investment bankers’, and expert witness’ fees incurred in connection therewith, whether or not such claim, lawsuit or arbitration is ultimately defeated and, subject to Article 5, all amounts paid incident to any compromise or settlement of any such claim, lawsuit or arbitration.",
+    "category": "Definition",
+    "sub_category": "Damages/Losses",
+    "jurisdiction": "",
+    "keywords": [
+      "losses",
+      "damages",
+      "judgments"
+    ],
+    "tags": [
+      "Losses"
+    ],
+    "definitions_used": [
+      "Article 5",
+      "Judgment"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-MAE",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Material Adverse Effect",
+    "full_text": "A violation, circumstance, change, effect or other matter is deemed to have a “Material Adverse Effect” ... if such ... would have a material adverse effect on the ability of such party to perform its obligations under this Agreement or ... consummate the transactions contemplated by this Agreement.",
+    "category": "Definition",
+    "sub_category": "Materiality",
+    "jurisdiction": "",
+    "keywords": [
+      "material adverse effect"
+    ],
+    "tags": [
+      "MAE"
+    ],
+    "definitions_used": [
+      "Purchaser",
+      "Seller",
+      "Company"
+    ],
+    "related_clauses": [
+      "Agreement"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-Person",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Person",
+    "full_text": "“Person” means an individual or an entity, including a corporation, limited liability company, general or limited partnership, trust, association or other business or investment entity, or any Governmental Authority.",
+    "category": "Definition",
+    "sub_category": "Construction",
+    "jurisdiction": "",
+    "keywords": [
+      "person",
+      "entity",
+      "government"
+    ],
+    "tags": [
+      "Person"
+    ],
+    "definitions_used": [
+      "Governmental Authority"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-Proceeding",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Proceeding",
+    "full_text": "“Proceeding” means any action, arbitration, audit, examination, investigation, hearing, litigation or suit (whether civil, criminal, administrative, judicial or investigative, whether formal or informal, and whether public or private) commenced, brought, conducted or heard by or before, or otherwise involving, any Governmental Authority or arbitrator.",
+    "category": "Definition",
+    "sub_category": "Litigation/Process",
+    "jurisdiction": "",
+    "keywords": [
+      "legal action",
+      "hearing",
+      "investigation"
+    ],
+    "tags": [
+      "Proceeding"
+    ],
+    "definitions_used": [
+      "Governmental Authority"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-Taxes",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Taxes",
+    "full_text": "“Taxes” means (a) any federal, state, local, foreign or other tax, charge, fee, duty... including any ... under Section 59A of the Code, ... (b) any interest, fines, penalties or additions... and (c) any Liability for the Taxes of another Person.",
+    "category": "Definition",
+    "sub_category": "Tax",
+    "jurisdiction": "",
+    "keywords": [
+      "taxes",
+      "charges",
+      "withholding"
+    ],
+    "tags": [
+      "Taxes"
+    ],
+    "definitions_used": [
+      "Code",
+      "Person"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-Affiliate",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Affiliate",
+    "full_text": "“Affiliate” means, with respect to a specified Person, a Person that directly, or indirectly through one or more intermediaries, controls, is controlled by or is under common control with, the specified Person. In addition...if the specified Person is an individual...see full text...“control”...means the possession, direct or indirect, of the power to direct or cause the direction of the management and policies of a Person, whether through the ownership of voting securities, by contract or otherwise.",
+    "category": "Definition",
+    "sub_category": "Relationship",
+    "jurisdiction": "",
+    "keywords": [
+      "affiliate",
+      "control",
+      "person"
+    ],
+    "tags": [
+      "Affiliate"
+    ],
+    "definitions_used": [
+      "Person",
+      "Control"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-BusinessDay",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Business Day",
+    "full_text": "“Business Day” means any day other than Saturday, Sunday or any day on which banking institutions in California, New York or the Cayman Islands are closed either under applicable Law or action of any Governmental Authority.",
+    "category": "Definition",
+    "sub_category": "Date/Timing",
+    "jurisdiction": "",
+    "keywords": [
+      "business day",
+      "finance"
+    ],
+    "tags": [
+      "BusinessDay"
+    ],
+    "definitions_used": [
+      "Law",
+      "Governmental Authority"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-Code",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Code",
+    "full_text": "“Code” means the Internal Revenue Code of 1986, as amended.",
+    "category": "Definition",
+    "sub_category": "Tax",
+    "jurisdiction": "US",
+    "keywords": [
+      "tax code",
+      "IRS",
+      "US"
+    ],
+    "tags": [
+      "Code"
+    ],
+    "definitions_used": [
+      "Taxes"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-Contract",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Contract",
+    "full_text": "“Contract” means any written contract, agreement, lease, license, commitment, understanding, franchise, warranty, guaranty, mortgage, note, bond or other instrument or consensual obligation that is legally binding.",
+    "category": "Definition",
+    "sub_category": "Contract",
+    "jurisdiction": "",
+    "keywords": [
+      "contract",
+      "agreement"
+    ],
+    "tags": [
+      "Contract"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-Encumbrance",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Encumbrance",
+    "full_text": "“Encumbrance” means any charges, mortgages, pledges, security interests, escrows, options, rights of first refusal, indentures, security agreements or other encumbrances, claims, agreements, arrangements or commitments of any kind or character and whether or not relating in any way to credit or the borrowing of money.",
+    "category": "Definition",
+    "sub_category": "Property",
+    "jurisdiction": "",
+    "keywords": [
+      "encumbrance",
+      "security interest"
+    ],
+    "tags": [
+      "Encumbrance"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-GovAuth",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Governmental Authority",
+    "full_text": "“Governmental Authority” means any (a) federal, state, local, municipal, foreign or other government, (b) governmental or quasi-governmental authority ... (c) multinational organization exercising judicial, legislative or regulatory power or (d) body exercising... administrative, executive, judicial, legislative, police, regulatory or taxing authority or power of any nature...",
+    "category": "Definition",
+    "sub_category": "Government",
+    "jurisdiction": "",
+    "keywords": [
+      "government",
+      "agency",
+      "authority"
+    ],
+    "tags": [
+      "GovernmentalAuthority"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-GovAuthorization",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Governmental Authorization",
+    "full_text": "“Governmental Authorization” means any approval, consent, ratification, waiver, license, permit, registration or other authorization issued or granted by any Governmental Authority.",
+    "category": "Definition",
+    "sub_category": "Government",
+    "jurisdiction": "",
+    "keywords": [
+      "authorization",
+      "permit"
+    ],
+    "tags": [
+      "GovAuthorization"
+    ],
+    "definitions_used": [
+      "Governmental Authority"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-Judgment",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Judgment",
+    "full_text": "“Judgment” means any order, injunction, judgment, decree, ruling, assessment or arbitration award of any Governmental Authority or arbitrator.",
+    "category": "Definition",
+    "sub_category": "Legal",
+    "jurisdiction": "",
+    "keywords": [
+      "judgment",
+      "court",
+      "order"
+    ],
+    "tags": [
+      "Judgment"
+    ],
+    "definitions_used": [
+      "Governmental Authority"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-Knowledge",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Knowledge",
+    "full_text": "“Knowledge” means, (a) with respect to the Seller, the actual knowledge, without any obligation of independent investigation, of [named individuals]; and (b) with respect to the Purchaser, the actual knowledge, without any obligation of independent investigation, of [named individual].",
+    "category": "Definition",
+    "sub_category": "Standard of Awareness",
+    "jurisdiction": "",
+    "keywords": [
+      "knowledge",
+      "awareness"
+    ],
+    "tags": [
+      "Knowledge"
+    ],
+    "definitions_used": [
+      "Seller",
+      "Purchaser"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-Law",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Law",
+    "full_text": "“Law” means any federal, state, local, municipal, foreign, international, multinational, or other constitution, Law, statute, treaty, rule, regulation, ordinance or code.",
+    "category": "Definition",
+    "sub_category": "Law",
+    "jurisdiction": "",
+    "keywords": [
+      "law",
+      "statute",
+      "regulatory"
+    ],
+    "tags": [
+      "Law"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-Liability",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Liability",
+    "full_text": "“Liability” means any liability or obligation, whether known or unknown, absolute or contingent, accrued or unaccrued, liquidated or unliquidated, due or to become due.",
+    "category": "Definition",
+    "sub_category": "Liability",
+    "jurisdiction": "",
+    "keywords": [
+      "liability",
+      "obligation"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-Losses",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Losses",
+    "full_text": "“Losses” mean all damages, awards, Judgments, assessments, fines, penalties, charges, costs, expenses and other payments however suffered or characterized, all interest thereon, all reasonable costs and expenses of investigating any claim, lawsuit or arbitration and any appeal therefrom, all reasonable attorneys’, accountants’, investment bankers’, and expert witness’ fees incurred in connection therewith, whether or not such claim, lawsuit or arbitration is ultimately defeated and, subject to Article 5, all amounts paid incident to any compromise or settlement of any such claim, lawsuit or arbitration.",
+    "category": "Definition",
+    "sub_category": "Damages/Losses",
+    "jurisdiction": "",
+    "keywords": [
+      "losses",
+      "damages",
+      "judgments"
+    ],
+    "tags": [
+      "Losses"
+    ],
+    "definitions_used": [
+      "Article 5",
+      "Judgment"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-MAE",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Material Adverse Effect",
+    "full_text": "A violation, circumstance, change, effect or other matter is deemed to have a “Material Adverse Effect” ... if such ... would have a material adverse effect on the ability of such party to perform its obligations under this Agreement or ... consummate the transactions contemplated by this Agreement.",
+    "category": "Definition",
+    "sub_category": "Materiality",
+    "jurisdiction": "",
+    "keywords": [
+      "material adverse effect"
+    ],
+    "tags": [
+      "MAE"
+    ],
+    "definitions_used": [
+      "Purchaser",
+      "Seller",
+      "Company"
+    ],
+    "related_clauses": [
+      "Agreement"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-Person",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Person",
+    "full_text": "“Person” means an individual or an entity, including a corporation, limited liability company, general or limited partnership, trust, association or other business or investment entity, or any Governmental Authority.",
+    "category": "Definition",
+    "sub_category": "Construction",
+    "jurisdiction": "",
+    "keywords": [
+      "person",
+      "entity",
+      "government"
+    ],
+    "tags": [
+      "Person"
+    ],
+    "definitions_used": [
+      "Governmental Authority"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-Proceeding",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Proceeding",
+    "full_text": "“Proceeding” means any action, arbitration, audit, examination, investigation, hearing, litigation or suit (whether civil, criminal, administrative, judicial or investigative, whether formal or informal, and whether public or private) commenced, brought, conducted or heard by or before, or otherwise involving, any Governmental Authority or arbitrator.",
+    "category": "Definition",
+    "sub_category": "Litigation/Process",
+    "jurisdiction": "",
+    "keywords": [
+      "legal action",
+      "hearing",
+      "investigation"
+    ],
+    "tags": [
+      "Proceeding"
+    ],
+    "definitions_used": [
+      "Governmental Authority"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  },
+  {
+    "clause_id": "SIPA-DEF-Taxes",
+    "spa_source": "SIPA",
+    "article": "A",
+    "clause": "Taxes",
+    "full_text": "“Taxes” means (a) any federal, state, local, foreign or other tax, charge, fee, duty... including any ... under Section 59A of the Code, ... (b) any interest, fines, penalties or additions... and (c) any Liability for the Taxes of another Person.",
+    "category": "Definition",
+    "sub_category": "Tax",
+    "jurisdiction": "",
+    "keywords": [
+      "taxes",
+      "charges",
+      "withholding"
+    ],
+    "tags": [
+      "Taxes"
+    ],
+    "definitions_used": [
+      "Code",
+      "Person"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Definitions"
+  }
+]

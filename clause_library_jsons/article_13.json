@@ -1,0 +1,1193 @@
+[
+  {
+    "clause_id": "MB-Tekelec-Retention-13.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "13",
+    "clause": "13.1",
+    "full_text": "\"For a period of five (5) years as of the date hereof, or such longer period as may be prescribed by Law, the Seller shall retain all books, records or other information relating to the Group which are not located at the Properties at the date hereof or held by or on behalf of the Seller and, to the extent reasonably required by the Purchaser, the Seller shall allow the Purchaser, upon reasonable notice, access during normal office hours to such books, records or other information, including the right to inspect and make copies (at the Purchaser's expense).\"",
+    "category": "Records Retention",
+    "sub_category": "Seller's Retention",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Records retention",
+      "inspection"
+    ],
+    "tags": [
+      "Retention"
+    ],
+    "definitions_used": [
+      "Group",
+      "Properties"
+    ],
+    "related_clauses": [
+      "Clause 13.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Details Seller’s obligations to retain records and grant access to Purchaser under specified conditions.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Retention of Records"
+  },
+  {
+    "clause_id": "MB-Tekelec-Retention-13.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "13",
+    "clause": "13.2",
+    "full_text": "\"For a period of five (5) years as of the date hereof, or such longer period as may be prescribed by Law, the Purchaser shall retain all books, records and other information relating to the Group which are located at the Properties at the date hereof or which are held by or on behalf of any member of the Purchaser's Group and, to the extent reasonably required by the Seller, the Purchaser shall allow the Seller, upon reasonable notice, access during normal office hours to such books, records or other information, including the right to inspect and make copies (at the Seller's expense).\"",
+    "category": "Records Retention",
+    "sub_category": "Purchaser's Retention",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Records retention",
+      "inspection"
+    ],
+    "tags": [
+      "Retention"
+    ],
+    "definitions_used": [
+      "Group",
+      "Properties"
+    ],
+    "related_clauses": [
+      "Clause 13.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Details Purchaser’s obligations to retain certain records and provide access to Seller.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Retention of Records"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.13.1",
+    "spa_source": "Management Services Agreement",
+    "article": "13",
+    "clause": "13.1",
+    "full_text": "The Agreement shall exclusively be governed by and construed in accordance with the laws of the Netherlands.",
+    "category": "Management Services",
+    "sub_category": "Governing Law",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Governing Law"
+    ],
+    "tags": [
+      "Governing Law"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Governing law clause",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.13.2",
+    "spa_source": "Management Services Agreement",
+    "article": "13",
+    "clause": "13.2",
+    "full_text": "The Agreement constitutes the entire agreement between the Parties with respect to the subject matter hereof and supersedes all proposals, negotiations and other communications between the Parties, whether written or oral, with respect to the subject matter hereof.",
+    "category": "Management Services",
+    "sub_category": "Entire Agreement",
+    "jurisdiction": "",
+    "keywords": [
+      "Entire Agreement"
+    ],
+    "tags": [
+      "Entirety"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Integration clause",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.13.3",
+    "spa_source": "Management Services Agreement",
+    "article": "13",
+    "clause": "13.3",
+    "full_text": "The Parties irrevocably agree that all disputes arising out of or in connection with this Agreement, including validity disputes, shall be referred to arbitration in accordance with the Arbitration Rules of the Netherlands Arbitration Institute (NAI). The tribunal shall have three arbitrators, decide per rules of law, hold arbitration in Amsterdam, and the proceedings shall be in English.",
+    "category": "Management Services",
+    "sub_category": "Arbitration",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Arbitration",
+      "Disputes"
+    ],
+    "tags": [
+      "Dispute Resolution"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Arbitration clause",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "PSA-Art13-13.1",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.1",
+    "full_text": "Conditions Precedent to Seller’s Obligation to Close: Seller must consummate sale provided conditions precedent are satisfied or waived, including Buyer’s representations true at Closing; Buyer’s compliance with obligations; Buyer’s certificate of fulfillment; agreed Participation Agreement; documentation releasing Seller’s obligations on Schedule 3.1; and all Title and Environmental Defects resolved or waived to Seller’s satisfaction.",
+    "category": "Closing Conditions",
+    "sub_category": "Seller Conditions",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "closing conditions",
+      "Seller obligations"
+    ],
+    "tags": [
+      "Conditions"
+    ],
+    "definitions_used": [
+      "Buyer",
+      "Participation Agreement"
+    ],
+    "related_clauses": [
+      "Schedule 3.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Defines Seller’s conditions required before obligation to close arises.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.1(a)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.1(a)",
+    "full_text": "Buyer’s representations and warranties must be true and correct in all material respects at Closing as if made at Closing.",
+    "category": "Closing Conditions",
+    "sub_category": "Buyer Representations",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "representations",
+      "warranties"
+    ],
+    "tags": [
+      "Conditions"
+    ],
+    "definitions_used": [
+      "Buyer"
+    ],
+    "related_clauses": [
+      "13.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Material truthfulness of Buyer’s reps a precondition to Seller’s obligation.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.1(b)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.1(b)",
+    "full_text": "Buyer must have materially complied with all obligations by Closing under Agreement.",
+    "category": "Closing Conditions",
+    "sub_category": "Buyer Compliance",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "compliance",
+      "obligations"
+    ],
+    "tags": [
+      "Conditions"
+    ],
+    "definitions_used": [
+      "Buyer"
+    ],
+    "related_clauses": [
+      "13.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Buyer must meet material obligations pre-Closing.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.1(c)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.1(c)",
+    "full_text": "Buyer must deliver certificate of executive officer dated at Closing certifying fulfillment of Sections 13.1(a) and (b).",
+    "category": "Closing Conditions",
+    "sub_category": "Certificate",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "certificate",
+      "closing"
+    ],
+    "tags": [
+      "Conditions"
+    ],
+    "definitions_used": [
+      "Buyer"
+    ],
+    "related_clauses": [
+      "13.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Formal proof of Buyer’s compliance with representations and obligations.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.1(d)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.1(d)",
+    "full_text": "Seller and Buyer must agree on terms of Participation Agreement granting Seller right to participate on a cost basis in wells drilled by Buyer on Subject Leases, with participation capped at [confidential] of Buyer’s working interest at Closing.",
+    "category": "Closing Conditions",
+    "sub_category": "Participation Agreement",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "participation",
+      "working interest"
+    ],
+    "tags": [
+      "Contractual"
+    ],
+    "definitions_used": [
+      "Participation Agreement"
+    ],
+    "related_clauses": [
+      "Subject Leases"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Ensures Seller retains limited operational participation in certain wells.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.1(e)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.1(e)",
+    "full_text": "Agreement and related documentation releasing Seller from any further obligations with respect to Schedule 3.1 matters and indemnifying Seller on those matters must be agreed by Seller and Buyer.",
+    "category": "Closing Conditions",
+    "sub_category": "Release & Indemnity",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "release",
+      "indemnity",
+      "Schedule 3.1"
+    ],
+    "tags": [
+      "Contractual"
+    ],
+    "definitions_used": [
+      "Schedule 3.1"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Protects Seller from post-Closing liabilities related to specified obligations.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.1(f)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.1(f)",
+    "full_text": "All Title and Environmental Defects must be waived, cured, or resolved to Seller’s satisfaction as a condition to Seller’s closing obligation.",
+    "category": "Closing Conditions",
+    "sub_category": "Defect Resolution",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "title defects",
+      "environmental defects"
+    ],
+    "tags": [
+      "Risk Management"
+    ],
+    "definitions_used": [
+      "Title Defect",
+      "Environmental Defect"
+    ],
+    "related_clauses": [
+      "Sections 5.4 & 5.6"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Ensures Seller’s satisfaction with defect status before closing commitment.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.2",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.2",
+    "full_text": "Conditions Precedent to Buyer’s Obligation to Close: Buyer must consummate purchase only if conditions precedent are satisfied or waived, including Seller’s representations true at Closing; Seller’s material compliance with obligations including 12.1 covenants; Seller’s certificate certifying fulfillment; agreement on binding AMI Agreement to restrict Seller’s competition in specified counties; Altex II Assets free of liens except Exhibit “B-3”; acceptable transfer and unencumbered 25% Shares of Altex II; Buyer’s Board approval; all Title and Environmental Defects waived or resolved to Buyer’s satisfaction; and simultaneous Closing of related PSA with confidential party for similar assets.",
+    "category": "Closing Conditions",
+    "sub_category": "Buyer Conditions",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "conditions precedent",
+      "Board approval",
+      "AMI agreement"
+    ],
+    "tags": [
+      "Conditions"
+    ],
+    "definitions_used": [
+      "Seller Certificates",
+      "AMI Agreement"
+    ],
+    "related_clauses": [
+      "Schedule B-3"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Comprehensive set of conditions protecting Buyer’s right to close only if satisfied.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.2(a)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.2(a)",
+    "full_text": "Seller’s representations and warranties must be true and correct in all material respects at Closing, as if made then.",
+    "category": "Closing Conditions",
+    "sub_category": "Seller Representations",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "representations",
+      "warranties"
+    ],
+    "tags": [
+      "Conditions"
+    ],
+    "definitions_used": [
+      "Seller"
+    ],
+    "related_clauses": [
+      "13.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Material truthfulness of Seller’s reps a precondition to Buyer’s obligation.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.2(b)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.2(b)",
+    "full_text": "Seller must materially comply with all obligations and conditions, including 12.1 covenants, at or prior to Closing.",
+    "category": "Closing Conditions",
+    "sub_category": "Seller Compliance",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "compliance",
+      "obligations"
+    ],
+    "tags": [
+      "Conditions"
+    ],
+    "definitions_used": [
+      "Seller"
+    ],
+    "related_clauses": [
+      "12.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Seller must fulfill covenants and obligations for Buyer to be obligated to close.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.2(c)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.2(c)",
+    "full_text": "Seller must deliver a certificate by all officers dated Closing certifying fulfillment of Sections 13.2(a) and (b) conditions.",
+    "category": "Closing Conditions",
+    "sub_category": "Certificate",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "certificate"
+    ],
+    "tags": [
+      "Conditions"
+    ],
+    "definitions_used": [
+      "Seller"
+    ],
+    "related_clauses": [
+      "13.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Formal proof confirming Seller’s condition fulfillment.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.2(d)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.2(d)",
+    "full_text": "Seller and Buyer must agree on binding letter agreement for an Area of Mutual Interest (AMI) restricting Seller’s ability to compete with Buyer/Altex II in certain Oklahoma counties.",
+    "category": "Closing Conditions",
+    "sub_category": "Restrictive Covenants",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "AMI agreement",
+      "competition restrictions"
+    ],
+    "tags": [
+      "Contractual"
+    ],
+    "definitions_used": [
+      "AMI Agreement"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Limits Seller’s competition in defined geographic area post-closing.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.2(e)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.2(e)",
+    "full_text": "Altex II Assets must be free and clear of all liens and encumbrances except those listed on Exhibit “B-3” as a condition precedent to Buyer’s closing obligation.",
+    "category": "Closing Conditions",
+    "sub_category": "Lien-Free Assets",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "liens",
+      "encumbrances",
+      "Exhibit B-3"
+    ],
+    "tags": [
+      "Title"
+    ],
+    "definitions_used": [
+      "Exhibit B-3"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures Buyer acquisition of unencumbered assets per exhibit.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.2(f)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.2(f)",
+    "full_text": "Documentation transferring on or before Feb 28, 2006 an unencumbered 25% undivided interest in Altex II Shares to Buyer must be acceptable to Buyer.",
+    "category": "Closing Conditions",
+    "sub_category": "Shares Transfer",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "shares transfer",
+      "unencumbered shares"
+    ],
+    "tags": [
+      "Shares"
+    ],
+    "definitions_used": [
+      "Shares"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Protects Buyer’s equity acquisition rights in Altex II.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.2(g)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.2(g)",
+    "full_text": "Board of Directors (or managing body) of Buyer must approve and consent to SPA and transactions as condition precedent to Buyer’s obligation to close.",
+    "category": "Closing Conditions",
+    "sub_category": "Corporate Approval",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "board approval",
+      "corporate consent"
+    ],
+    "tags": [
+      "Corporate"
+    ],
+    "definitions_used": [
+      "Buyer"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures Buyer’s internal corporate approval precedes closing.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.2(h)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.2(h)",
+    "full_text": "All Title and Environmental Defects must be waived, cured or resolved to Buyer’s satisfaction before Buyer is obligated to close.",
+    "category": "Closing Conditions",
+    "sub_category": "Defect Resolution",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "title defects",
+      "environmental defects"
+    ],
+    "tags": [
+      "Risk Management"
+    ],
+    "definitions_used": [
+      "Title Defect",
+      "Environmental Defect"
+    ],
+    "related_clauses": [
+      "Sections 5.4 & 5.6"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Protects Buyer by making satisfaction with defects a closing condition.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.2(i)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.2(i)",
+    "full_text": "Simultaneously with Closing under this Agreement, Buyer must close a related Purchase and Sale Agreement with a confidential party for an undivided interest in the same assets.",
+    "category": "Closing Conditions",
+    "sub_category": "Simultaneous Closing",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "simultaneous closing",
+      "related transactions"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures related transactions close concurrently to preserve interests.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.3(a)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.3(a)",
+    "full_text": "No lawsuits, actions, investigations or proceedings by third parties (other than Parties or their affiliates/officers/directors/employees) that seek to restrain or significantly impact consummation of the transaction shall be pending or threatened as condition precedent for Closing.",
+    "category": "Closing Conditions",
+    "sub_category": "Legal Clearance",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "legal proceedings",
+      "injunction",
+      "restraining orders"
+    ],
+    "tags": [
+      "Risk"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Article 13"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Protects closing from external legal impediments or risks from third-party litigation or investigations.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.3(b)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.3(b)",
+    "full_text": "All material consents and approvals, whether contractual or required by federal, state, local, or tribal law (excluding ministerial post-closing governmental consents), must be obtained and remain effective at Closing.",
+    "category": "Closing Conditions",
+    "sub_category": "Consents & Approvals",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "consents",
+      "approvals",
+      "governmental"
+    ],
+    "tags": [
+      "Conditions"
+    ],
+    "definitions_used": [
+      "Consents"
+    ],
+    "related_clauses": [
+      "Article 13"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Ensures all necessary regulatory and contractual consents are in place and valid at Closing.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.3(c)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.3(c)",
+    "full_text": "No other conditions precedent beyond those stated in the Agreement shall be imposed to the Parties’ obligations to close; specifically excludes changes in commodity pricing or financial condition as basis to not proceed to Closing.",
+    "category": "Closing Conditions",
+    "sub_category": "Limitation on Conditions",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "no additional conditions",
+      "financial condition"
+    ],
+    "tags": [
+      "Conditions"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Article 13"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Removes uncertainty by limiting Closing conditions to those expressly agreed; excludes pricing/financial issues.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.1",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.1",
+    "full_text": "Conditions Precedent to Seller’s Obligation to Close: Seller must consummate sale provided conditions precedent are satisfied or waived, including Buyer’s representations true at Closing; Buyer’s compliance with obligations; Buyer’s certificate of fulfillment; agreed Participation Agreement; documentation releasing Seller’s obligations on Schedule 3.1; and all Title and Environmental Defects resolved or waived to Seller’s satisfaction.",
+    "category": "Closing Conditions",
+    "sub_category": "Seller Conditions",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "closing conditions",
+      "Seller obligations"
+    ],
+    "tags": [
+      "Conditions"
+    ],
+    "definitions_used": [
+      "Buyer",
+      "Participation Agreement"
+    ],
+    "related_clauses": [
+      "Schedule 3.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Defines Seller’s conditions required before obligation to close arises.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.1(a)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.1(a)",
+    "full_text": "Buyer’s representations and warranties must be true and correct in all material respects at Closing as if made at Closing.",
+    "category": "Closing Conditions",
+    "sub_category": "Buyer Representations",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "representations",
+      "warranties"
+    ],
+    "tags": [
+      "Conditions"
+    ],
+    "definitions_used": [
+      "Buyer"
+    ],
+    "related_clauses": [
+      "13.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Material truthfulness of Buyer’s reps a precondition to Seller’s obligation.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.1(b)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.1(b)",
+    "full_text": "Buyer must have materially complied with all obligations by Closing under Agreement.",
+    "category": "Closing Conditions",
+    "sub_category": "Buyer Compliance",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "compliance",
+      "obligations"
+    ],
+    "tags": [
+      "Conditions"
+    ],
+    "definitions_used": [
+      "Buyer"
+    ],
+    "related_clauses": [
+      "13.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Buyer must meet material obligations pre-Closing.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.1(c)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.1(c)",
+    "full_text": "Buyer must deliver certificate of executive officer dated at Closing certifying fulfillment of Sections 13.1(a) and (b).",
+    "category": "Closing Conditions",
+    "sub_category": "Certificate",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "certificate",
+      "closing"
+    ],
+    "tags": [
+      "Conditions"
+    ],
+    "definitions_used": [
+      "Buyer"
+    ],
+    "related_clauses": [
+      "13.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Formal proof of Buyer’s compliance with representations and obligations.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.1(d)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.1(d)",
+    "full_text": "Seller and Buyer must agree on terms of Participation Agreement granting Seller right to participate on a cost basis in wells drilled by Buyer on Subject Leases, with participation capped at [confidential] of Buyer’s working interest at Closing.",
+    "category": "Closing Conditions",
+    "sub_category": "Participation Agreement",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "participation",
+      "working interest"
+    ],
+    "tags": [
+      "Contractual"
+    ],
+    "definitions_used": [
+      "Participation Agreement"
+    ],
+    "related_clauses": [
+      "Subject Leases"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Ensures Seller retains limited operational participation in certain wells.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.1(e)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.1(e)",
+    "full_text": "Agreement and related documentation releasing Seller from any further obligations with respect to Schedule 3.1 matters and indemnifying Seller on those matters must be agreed by Seller and Buyer.",
+    "category": "Closing Conditions",
+    "sub_category": "Release & Indemnity",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "release",
+      "indemnity",
+      "Schedule 3.1"
+    ],
+    "tags": [
+      "Contractual"
+    ],
+    "definitions_used": [
+      "Schedule 3.1"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Protects Seller from post-Closing liabilities related to specified obligations.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.1(f)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.1(f)",
+    "full_text": "All Title and Environmental Defects must be waived, cured, or resolved to Seller’s satisfaction as a condition to Seller’s closing obligation.",
+    "category": "Closing Conditions",
+    "sub_category": "Defect Resolution",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "title defects",
+      "environmental defects"
+    ],
+    "tags": [
+      "Risk Management"
+    ],
+    "definitions_used": [
+      "Title Defect",
+      "Environmental Defect"
+    ],
+    "related_clauses": [
+      "Sections 5.4 & 5.6"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Ensures Seller’s satisfaction with defect status before closing commitment.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.2",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.2",
+    "full_text": "Conditions Precedent to Buyer’s Obligation to Close: Buyer must consummate purchase only if conditions precedent are satisfied or waived, including Seller’s representations true at Closing; Seller’s material compliance with obligations including 12.1 covenants; Seller’s certificate certifying fulfillment; agreement on binding AMI Agreement to restrict Seller’s competition in specified counties; Altex II Assets free of liens except Exhibit “B-3”; acceptable transfer and unencumbered 25% Shares of Altex II; Buyer’s Board approval; all Title and Environmental Defects waived or resolved to Buyer’s satisfaction; and simultaneous Closing of related PSA with confidential party for similar assets.",
+    "category": "Closing Conditions",
+    "sub_category": "Buyer Conditions",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "conditions precedent",
+      "Board approval",
+      "AMI agreement"
+    ],
+    "tags": [
+      "Conditions"
+    ],
+    "definitions_used": [
+      "Seller Certificates",
+      "AMI Agreement"
+    ],
+    "related_clauses": [
+      "Schedule B-3"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Comprehensive set of conditions protecting Buyer’s right to close only if satisfied.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.2(a)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.2(a)",
+    "full_text": "Seller’s representations and warranties must be true and correct in all material respects at Closing, as if made then.",
+    "category": "Closing Conditions",
+    "sub_category": "Seller Representations",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "representations",
+      "warranties"
+    ],
+    "tags": [
+      "Conditions"
+    ],
+    "definitions_used": [
+      "Seller"
+    ],
+    "related_clauses": [
+      "13.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Material truthfulness of Seller’s reps a precondition to Buyer’s obligation.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.2(b)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.2(b)",
+    "full_text": "Seller must materially comply with all obligations and conditions, including 12.1 covenants, at or prior to Closing.",
+    "category": "Closing Conditions",
+    "sub_category": "Seller Compliance",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "compliance",
+      "obligations"
+    ],
+    "tags": [
+      "Conditions"
+    ],
+    "definitions_used": [
+      "Seller"
+    ],
+    "related_clauses": [
+      "12.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Seller must fulfill covenants and obligations for Buyer to be obligated to close.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.2(c)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.2(c)",
+    "full_text": "Seller must deliver a certificate by all officers dated Closing certifying fulfillment of Sections 13.2(a) and (b) conditions.",
+    "category": "Closing Conditions",
+    "sub_category": "Certificate",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "certificate"
+    ],
+    "tags": [
+      "Conditions"
+    ],
+    "definitions_used": [
+      "Seller"
+    ],
+    "related_clauses": [
+      "13.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Formal proof confirming Seller’s condition fulfillment.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.2(d)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.2(d)",
+    "full_text": "Seller and Buyer must agree on binding letter agreement for an Area of Mutual Interest (AMI) restricting Seller’s ability to compete with Buyer/Altex II in certain Oklahoma counties.",
+    "category": "Closing Conditions",
+    "sub_category": "Restrictive Covenants",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "AMI agreement",
+      "competition restrictions"
+    ],
+    "tags": [
+      "Contractual"
+    ],
+    "definitions_used": [
+      "AMI Agreement"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Limits Seller’s competition in defined geographic area post-closing.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.2(e)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.2(e)",
+    "full_text": "Altex II Assets must be free and clear of all liens and encumbrances except those listed on Exhibit “B-3” as a condition precedent to Buyer’s closing obligation.",
+    "category": "Closing Conditions",
+    "sub_category": "Lien-Free Assets",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "liens",
+      "encumbrances",
+      "Exhibit B-3"
+    ],
+    "tags": [
+      "Title"
+    ],
+    "definitions_used": [
+      "Exhibit B-3"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures Buyer acquisition of unencumbered assets per exhibit.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.2(f)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.2(f)",
+    "full_text": "Documentation transferring on or before Feb 28, 2006 an unencumbered 25% undivided interest in Altex II Shares to Buyer must be acceptable to Buyer.",
+    "category": "Closing Conditions",
+    "sub_category": "Shares Transfer",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "shares transfer",
+      "unencumbered shares"
+    ],
+    "tags": [
+      "Shares"
+    ],
+    "definitions_used": [
+      "Shares"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Protects Buyer’s equity acquisition rights in Altex II.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.2(g)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.2(g)",
+    "full_text": "Board of Directors (or managing body) of Buyer must approve and consent to SPA and transactions as condition precedent to Buyer’s obligation to close.",
+    "category": "Closing Conditions",
+    "sub_category": "Corporate Approval",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "board approval",
+      "corporate consent"
+    ],
+    "tags": [
+      "Corporate"
+    ],
+    "definitions_used": [
+      "Buyer"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures Buyer’s internal corporate approval precedes closing.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.2(h)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.2(h)",
+    "full_text": "All Title and Environmental Defects must be waived, cured or resolved to Buyer’s satisfaction before Buyer is obligated to close.",
+    "category": "Closing Conditions",
+    "sub_category": "Defect Resolution",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "title defects",
+      "environmental defects"
+    ],
+    "tags": [
+      "Risk Management"
+    ],
+    "definitions_used": [
+      "Title Defect",
+      "Environmental Defect"
+    ],
+    "related_clauses": [
+      "Sections 5.4 & 5.6"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Protects Buyer by making satisfaction with defects a closing condition.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.2(i)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.2(i)",
+    "full_text": "Simultaneously with Closing under this Agreement, Buyer must close a related Purchase and Sale Agreement with a confidential party for an undivided interest in the same assets.",
+    "category": "Closing Conditions",
+    "sub_category": "Simultaneous Closing",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "simultaneous closing",
+      "related transactions"
+    ],
+    "tags": [
+      "Closing"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures related transactions close concurrently to preserve interests.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.3(a)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.3(a)",
+    "full_text": "No lawsuits, actions, investigations or proceedings by third parties (other than Parties or their affiliates/officers/directors/employees) that seek to restrain or significantly impact consummation of the transaction shall be pending or threatened as condition precedent for Closing.",
+    "category": "Closing Conditions",
+    "sub_category": "Legal Clearance",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "legal proceedings",
+      "injunction",
+      "restraining orders"
+    ],
+    "tags": [
+      "Risk"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Article 13"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Protects closing from external legal impediments or risks from third-party litigation or investigations.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.3(b)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.3(b)",
+    "full_text": "All material consents and approvals, whether contractual or required by federal, state, local, or tribal law (excluding ministerial post-closing governmental consents), must be obtained and remain effective at Closing.",
+    "category": "Closing Conditions",
+    "sub_category": "Consents & Approvals",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "consents",
+      "approvals",
+      "governmental"
+    ],
+    "tags": [
+      "Conditions"
+    ],
+    "definitions_used": [
+      "Consents"
+    ],
+    "related_clauses": [
+      "Article 13"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Ensures all necessary regulatory and contractual consents are in place and valid at Closing.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "PSA-Art13-13.3(c)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "13",
+    "clause": "13.3(c)",
+    "full_text": "No other conditions precedent beyond those stated in the Agreement shall be imposed to the Parties’ obligations to close; specifically excludes changes in commodity pricing or financial condition as basis to not proceed to Closing.",
+    "category": "Closing Conditions",
+    "sub_category": "Limitation on Conditions",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "no additional conditions",
+      "financial condition"
+    ],
+    "tags": [
+      "Conditions"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Article 13"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Removes uncertainty by limiting Closing conditions to those expressly agreed; excludes pricing/financial issues.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Closing Conditions"
+  }
+]

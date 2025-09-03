@@ -1,0 +1,1852 @@
+[
+  {
+    "clause_id": "MB-Tekelec-TaxIndemnity-1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "7",
+    "clause": "Tax Indemnity",
+    "full_text": "\"The provisions of Schedule 7 shall apply in respect of Taxes.\"",
+    "category": "Indemnity",
+    "sub_category": "Tax Indemnity",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Tax",
+      "Tax Indemnity"
+    ],
+    "tags": [
+      "Indemnity"
+    ],
+    "definitions_used": [
+      "Schedule 7"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "References Schedule 7 for detailed Tax Indemnity provisions.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Tax Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-7",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "7",
+    "clause": "7",
+    "full_text": "FEES; COSTS",
+    "category": "Fees",
+    "sub_category": "Section Header",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Fees",
+      "Costs"
+    ],
+    "tags": [
+      "Header"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Section header",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Fees and Costs"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-7.1",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "7",
+    "clause": "7.1",
+    "full_text": "Fees",
+    "category": "Fees",
+    "sub_category": "Fees Overview",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Fees"
+    ],
+    "tags": [
+      "Sub-header"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Subsection header",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Fees and Costs"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-7.1.1",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "7",
+    "clause": "7.1.1",
+    "full_text": "The set up fee for arranging this Escrow Agreement shall be EUR 2.500 (two thousand five hundred euro) and shall be due and payable by the Purchaser upon receipt of an invoice from the Escrow Agent.",
+    "category": "Fees",
+    "sub_category": "Setup Fee",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Set up fee",
+      "EUR 2",
+      "500",
+      "Purchaser"
+    ],
+    "tags": [
+      "Fee Details"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Setup fee payable by Purchaser",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Fees and Costs"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-7.1.2",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "7",
+    "clause": "7.1.2",
+    "full_text": "The fee per release of the Escrow Balance (or any part thereof) (each, a “Release Fee”), shall be EUR 250 (two hundred and fifty euro) and shall be due and payable by such Party which is beneficiary of a release. Each Release Fee shall be paid by means of withholding the applicable amount from the Escrow Balance released by the Escrow Agent.",
+    "category": "Fees",
+    "sub_category": "Release Fee",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Release Fee",
+      "EUR 250",
+      "Beneficiary"
+    ],
+    "tags": [
+      "Fee Details"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Payment and withholding of release fee",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Fees and Costs"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-7.1.3",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "7",
+    "clause": "7.1.3",
+    "full_text": "All fees set out in Clauses 7.1.1 and 7.1.2 are excluding VAT.",
+    "category": "Fees",
+    "sub_category": "VAT Exclusion",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Fees",
+      "VAT"
+    ],
+    "tags": [
+      "Fee Details"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clauses 7.1.1",
+      "7.1.2"
+    ],
+    "cross_refs_inline": true,
+    "notes": "VAT exclusion on fees",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Fees and Costs"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-7.2",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "7",
+    "clause": "7.2",
+    "full_text": "Unless this Agreement provides otherwise, all costs which a Party has incurred or must incur in preparing, concluding or performing this Agreement are for its own account. The Parties shall severally indemnify and hold harmless the Escrow Agent for any reasonable out-of-pocket costs it may incur as a result of the Escrow Agent seeking legal advice pursuant to and in conformity with the provisions of Clause 6.3.",
+    "category": "Costs",
+    "sub_category": "Costs and Indemnification",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Costs",
+      "Indemnity",
+      "Legal Advice"
+    ],
+    "tags": [
+      "Costs"
+    ],
+    "definitions_used": [
+      "Clause 6.3"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Cost liability and indemnity",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Fees and Costs"
+  },
+  {
+    "clause_id": "MB-Tekelec-S7.1",
+    "spa_source": "Schedule 7",
+    "article": "7",
+    "clause": "1",
+    "full_text": "In this Schedule 7:",
+    "category": "Definitions",
+    "sub_category": "Definitions Header",
+    "jurisdiction": "",
+    "keywords": [
+      "Definitions"
+    ],
+    "tags": [
+      "Header"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Section header",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Tax Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-S7.1.1",
+    "spa_source": "Schedule 7",
+    "article": "7",
+    "clause": "1.1",
+    "full_text": "\"Purchaser's Relief\" means any Relief arising to any member of the Group to the extent that it either arises in respect of an event occurring (or deemed to occur), or period commencing, after the Closing Date or was included in the Accounts or the Working Capital Statement as an asset;",
+    "category": "Definitions",
+    "sub_category": "Purchaser's Relief",
+    "jurisdiction": "",
+    "keywords": [
+      "Purchaser's Relief"
+    ],
+    "tags": [
+      "Definitions"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Definition of Purchaser's Relief",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Tax Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-S7.1.2",
+    "spa_source": "Schedule 7",
+    "article": "7",
+    "clause": "1.2",
+    "full_text": "\"Relief\" means, unless the context otherwise requires, any allowance (including amortisation or depreciation), credit, deduction, exemption or set-off in respect of any Tax or relevant to the computation of any income, profits or gains for the purposes of any Tax, or any right to repayment of or saving of Tax and any reference to the use or set-off of Relief shall be construed accordingly;",
+    "category": "Definitions",
+    "sub_category": "Relief",
+    "jurisdiction": "",
+    "keywords": [
+      "Relief"
+    ],
+    "tags": [
+      "Definitions"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Definition of Relief",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Tax Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-S7.1.3",
+    "spa_source": "Schedule 7",
+    "article": "7",
+    "clause": "1.3",
+    "full_text": "\"Tax Liability\" means: (a) a liability of any member of the Group to make or suffer an actual or increased payment of or in respect of Tax; and (b) the use or set-off of any Purchaser's Relief in circumstances where, but for such use or set-off, the relevant member of the Group would have had an actual liability to Tax (the amount of the Tax Liability for these purposes being deemed to be equal to the amount of the actual liability to Tax that is saved by the use or set off of the Purchaser's Relief); and (c) the loss of any Purchaser's Relief that was included in the Accounts or the Working Capital Statement as an asset;",
+    "category": "Definitions",
+    "sub_category": "Tax Liability",
+    "jurisdiction": "",
+    "keywords": [
+      "Tax Liability"
+    ],
+    "tags": [
+      "Definitions"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Definition of Tax Liability",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Tax Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-S7.1.4",
+    "spa_source": "Schedule 7",
+    "article": "7",
+    "clause": "1.4",
+    "full_text": "\"Tax Return\" means any return, declaration, report or information return relating to Taxes, including any schedule or attachments thereto, and including any amendment thereof.",
+    "category": "Definitions",
+    "sub_category": "Tax Return",
+    "jurisdiction": "",
+    "keywords": [
+      "Tax Return"
+    ],
+    "tags": [
+      "Definitions"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Definition of Tax Return",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Tax Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-S7.2",
+    "spa_source": "Schedule 7",
+    "article": "7",
+    "clause": "2",
+    "full_text": "General tax indemnity",
+    "category": "Indemnity",
+    "sub_category": "General Tax Indemnity",
+    "jurisdiction": "",
+    "keywords": [
+      "Tax Indemnity"
+    ],
+    "tags": [
+      "Indemnity"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Header for general tax indemnity section",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Tax Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-S7.2(a)",
+    "spa_source": "Schedule 7",
+    "article": "7",
+    "clause": "2.1(a)",
+    "full_text": "The Seller shall indemnify the Purchaser against any Tax Liability, which arises with respect to the period that ends on or prior to the Closing;",
+    "category": "Indemnity",
+    "sub_category": "Tax Liability",
+    "jurisdiction": "",
+    "keywords": [
+      "Tax Liability",
+      "Indemnity"
+    ],
+    "tags": [
+      "Indemnity"
+    ],
+    "definitions_used": [
+      "Clause 1.3"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Indemnity for tax pre-Closing",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Tax Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-S7.2(b)",
+    "spa_source": "Schedule 7",
+    "article": "7",
+    "clause": "2.1(b)",
+    "full_text": "The Seller shall indemnify the Purchaser against any Tax Liability, which arises with respect to the period that ends on or prior to the Closing Date and which is primarily the liability of another company, for which the relevant member of the Group is liable as a result of such other company failing to discharge such Tax Liability including, but not limited to, any liability pursuant to sections 34 and 35 of the Tax Collection Act 1990 (Invorderingswet 1990);",
+    "category": "Indemnity",
+    "sub_category": "Tax Liability",
+    "jurisdiction": "",
+    "keywords": [
+      "Tax Liability",
+      "Group Liability"
+    ],
+    "tags": [
+      "Indemnity"
+    ],
+    "definitions_used": [
+      "Clause 1.3"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Indemnity for certain corporate tax liabilities",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Tax Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-S7.2(c)",
+    "spa_source": "Schedule 7",
+    "article": "7",
+    "clause": "2.1(c)",
+    "full_text": "The Seller shall indemnify the Purchaser against any Tax Liability, which is primarily the liability of the Seller or an Affiliate of the Seller (excluding any member of the Group), for which the relevant member of the Group is liable pursuant to section 43 of the Tax Collection Act 1990 (Invorderingswet 1990);",
+    "category": "Indemnity",
+    "sub_category": "Tax Liability",
+    "jurisdiction": "",
+    "keywords": [
+      "Tax Liability",
+      "Seller Liability"
+    ],
+    "tags": [
+      "Indemnity"
+    ],
+    "definitions_used": [
+      "Clause 1.3"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Indemnity for Seller or Affiliate tax liabilities",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Tax Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-S7.2(d)",
+    "spa_source": "Schedule 7",
+    "article": "7",
+    "clause": "2.1(d)",
+    "full_text": "The Seller shall indemnify the Purchaser against any obligation pursuant to any agreement in respect of Taxes, which agreement has been entered into by a member of the Group on or prior to the Closing Date (excluding any such obligation owed to another member of the Group) including, but not limited to, tax sharing and tax indemnity arrangements.",
+    "category": "Indemnity",
+    "sub_category": "Tax Obligations",
+    "jurisdiction": "",
+    "keywords": [
+      "Tax Obligations"
+    ],
+    "tags": [
+      "Indemnity"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Indemnity for tax agreements pre-Closing",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Tax Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-S7.3",
+    "spa_source": "Schedule 7",
+    "article": "7",
+    "clause": "2.2",
+    "full_text": "Any payment made pursuant to this Paragraph 2 shall be made by way of adjustment of the Purchase Price.",
+    "category": "Indemnity",
+    "sub_category": "Payment Adjustment",
+    "jurisdiction": "",
+    "keywords": [
+      "Payment",
+      "Purchase Price"
+    ],
+    "tags": [
+      "Indemnity"
+    ],
+    "definitions_used": [
+      "Clause 2"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Payment adjustment mechanism",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Tax Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-S7.13",
+    "spa_source": "Schedule 7",
+    "article": "7",
+    "clause": "3",
+    "full_text": "The due date for payment under Paragraph 2 of this Schedule 7 shall be the date falling ten (10) Business Days prior to: (a) the latest date for payment of the relevant Taxes in order to avoid interest and penalties arising in respect thereof (ignoring for this purpose any application to postpone payment of, appeal against, or amendment of any assessment or other notification of that Taxes); or (b) if a claim relates to the use or set off of any Relief: the earliest possible date on which the Taxes would have been due (ignoring for this purpose any application to postpone payment of, appeal against, or amendment of any assessment or other notification of that Taxes), but for the use or setting off of the Relief concerned; provided that such date is five (5) Business Days after the date of any claim in respect thereof made under Paragraph 2 of this Schedule 7 by the Purchaser against the Seller.",
+    "category": "Due Date",
+    "sub_category": "Tax Payment Due Date",
+    "jurisdiction": "",
+    "keywords": [
+      "Tax Payment Due Dates"
+    ],
+    "tags": [
+      "Due Dates"
+    ],
+    "definitions_used": [
+      "Clause 2"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Due date calculation for payment",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Tax Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-S7.14",
+    "spa_source": "Schedule 7",
+    "article": "7",
+    "clause": "4",
+    "full_text": "The indemnification payment obligation of the Seller pursuant to Paragraph 2.1 of this Schedule 7 shall be reduced by (i) any Tax refund actually enjoyed by the Group or (ii) any reduction of Tax actually owing by the Group over the period ending on or prior to the Closing Date, to the extent that the Tax refund or reduction of Tax is directly connected with the facts on which the Purchaser’s claim pursuant to Paragraph 2.1 of this Schedule 7 is based.",
+    "category": "Tax Benefits",
+    "sub_category": "Indemnity Reduction",
+    "jurisdiction": "",
+    "keywords": [
+      "Tax Refunds",
+      "Tax Reduction"
+    ],
+    "tags": [
+      "Indemnity"
+    ],
+    "definitions_used": [
+      "Clause 2.1"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Reduction of indemnification by tax benefits",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Tax Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-S7.15",
+    "spa_source": "Schedule 7",
+    "article": "7",
+    "clause": "5.1",
+    "full_text": "The Seller shall, at its own cost, prepare (or procure the preparation of) and duly and properly file or procure to be filed with each relevant Tax Authority, (i) all Tax Returns in respect of the Group to the extent that these are required to be filed on or prior to the Closing Date and (ii) all VAT Tax Returns in respect of the members of the Group for periods during which the members of the Group formed part of a fiscal unity (fiscale eenheid) for VAT purposes with the Seller. With respect to VAT Tax Returns of such fiscal unity, the Seller shall send to the Purchaser the relevant parts hereof relating specifically to the Group at least 10 (ten) Business Days prior to the due date of filing and shall accept all reasonable comments of Purchaser.",
+    "category": "Tax Returns",
+    "sub_category": "Seller Responsibilities",
+    "jurisdiction": "",
+    "keywords": [
+      "Tax Returns",
+      "VAT Returns"
+    ],
+    "tags": [
+      "Tax Filing"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Seller’s tax return preparation obligations",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Tax Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-S7.16",
+    "spa_source": "Schedule 7",
+    "article": "7",
+    "clause": "5.2",
+    "full_text": "The Purchaser shall, at its own cost, prepare (or procure the preparation of) and duly and properly file or procure to be filed with each relevant Tax Authority, all Tax Returns in respect of the Group not covered by Paragraph 5.1 of this Schedule 7. To the extent that any such Tax Return relates to a period that starts prior to, and ends after, the Closing Date, the Seller shall have the right to review such Tax Return at least ten (10) Business Days prior to the due date for filing thereof and the Purchaser shall accept all reasonable comments of the Seller. The Seller shall provide the Purchaser such information and render the Purchaser such assistance as may reasonably be requested in order to ensure the proper and timely completion and filing of such Tax Returns.",
+    "category": "Tax Returns",
+    "sub_category": "Purchaser Responsibilities",
+    "jurisdiction": "",
+    "keywords": [
+      "Tax Returns",
+      "Purchaser Duties"
+    ],
+    "tags": [
+      "Tax Filing"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Purchaser’s tax return preparation obligations",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Tax Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-S7.17",
+    "spa_source": "Schedule 7",
+    "article": "7",
+    "clause": "6.1",
+    "full_text": "On the first business day after the Closing Date, Seller shall provide Purchaser with a copy of a letter which was sent to the Dutch Tax Authority informing it that as per the Closing Date the Company and certain other members of the Group no longer form part of a fiscal unity (fiscale eenheid) for Dutch VAT purposes with Seller.",
+    "category": "Fiscal Unity",
+    "sub_category": "Notification",
+    "jurisdiction": "",
+    "keywords": [
+      "Fiscal Unity",
+      "Dutch VAT"
+    ],
+    "tags": [
+      "Notification"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Notification of end of fiscal unity",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Tax Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-S7.18",
+    "spa_source": "Schedule 7",
+    "article": "7",
+    "clause": "6.2",
+    "full_text": "The Seller shall cancel any existing authority held by any employee or agent of or adviser to the Seller to sign Tax Returns on behalf of any member of the Group with effect from the Closing Date.",
+    "category": "Fiscal Unity",
+    "sub_category": "Cancellation of Authority",
+    "jurisdiction": "",
+    "keywords": [
+      "Tax Return Signing Authority"
+    ],
+    "tags": [
+      "Cancellation"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Cancellation of signing authority",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Tax Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-S7.19",
+    "spa_source": "Schedule 7",
+    "article": "7",
+    "clause": "6.3",
+    "full_text": "The Seller shall procure that all Tax sharing arrangements between (i) the Seller’s Group (excluding the Group) and (ii) any member of the Group shall be terminated and settled on or prior to the Closing Date.",
+    "category": "Fiscal Unity",
+    "sub_category": "Tax Sharing Arrangements",
+    "jurisdiction": "",
+    "keywords": [
+      "Tax Sharing",
+      "Fiscal Unity"
+    ],
+    "tags": [
+      "Tax Sharing"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Termination of tax sharing arrangements",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Tax Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-S7.20",
+    "spa_source": "Schedule 7",
+    "article": "7",
+    "clause": "7.1",
+    "full_text": "The Purchaser shall promptly notify the Seller, or as the case may be, the Seller shall promptly notify the Purchaser, in writing and within 10 (ten) Business Days upon receipt of a notice after the Closing Date, of any pending audit investigation, assessment or other material proceedings with respect to Tax matters of the Group for any period or portion thereof ending at or prior to the Closing Date.",
+    "category": "Tax Audits",
+    "sub_category": "Notification of Audits",
+    "jurisdiction": "",
+    "keywords": [
+      "Tax Audits",
+      "Notification"
+    ],
+    "tags": [
+      "Notification"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Obligation to notify pending audits",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Tax Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-S7.21",
+    "spa_source": "Schedule 7",
+    "article": "7",
+    "clause": "7.2",
+    "full_text": "The Seller shall control the conduct of any such audits or other proceedings relating to VAT matters of a member of the Group if and to the extent they relate to periods during which the relevant member of the Group formed part of a fiscal unity (fiscale eenheid) for VAT purposes with the Seller. The Seller shall consult the Purchaser, acting reasonably, and shall take into account any comments of the Purchaser, if and to the extent any such audit or other proceeding could possibly result in adverse Tax consequences for the Purchaser or the Purchaser's Group.",
+    "category": "Tax Audits",
+    "sub_category": "Seller Control",
+    "jurisdiction": "",
+    "keywords": [
+      "VAT Audits",
+      "Fiscal Unity"
+    ],
+    "tags": [
+      "Control"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Seller’s control over VAT-related audits",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Tax Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-S7.22",
+    "spa_source": "Schedule 7",
+    "article": "7",
+    "clause": "7.3",
+    "full_text": "The Purchaser shall control the conduct of any audits or other proceedings relating to Tax matters of the Group not covered by Paragraph 7.1 of this Schedule 7. The Purchaser shall consult the Seller, acting reasonably, and shall take into account any comments of the Seller, if and to the extent any such audit or other proceeding could possibly result in adverse Tax consequences for the Seller.",
+    "category": "Tax Audits",
+    "sub_category": "Purchaser Control",
+    "jurisdiction": "",
+    "keywords": [
+      "Tax Audits",
+      "Purchaser Control"
+    ],
+    "tags": [
+      "Control"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Purchaser’s control over remaining audits",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Tax Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-S7.23",
+    "spa_source": "Schedule 7",
+    "article": "7",
+    "clause": "7.4",
+    "full_text": "The Seller and the Purchaser shall provide each other such information and render such assistance as may reasonably be requested in order to ensure the proper and adequate defence of any such audit or other proceeding as mentioned in this Schedule 7.",
+    "category": "Tax Audits",
+    "sub_category": "Cooperation",
+    "jurisdiction": "",
+    "keywords": [
+      "Cooperation",
+      "Audit Defence"
+    ],
+    "tags": [
+      "Cooperation"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Mutual cooperation for audit defence",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Tax Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-S7.24",
+    "spa_source": "Schedule 7",
+    "article": "7",
+    "clause": "8",
+    "full_text": "This Schedule 7 governs the procedure for all Tax Liability claims and, in case of a conflict between this schedule and the remainder of the Agreement, this schedule takes precedence. Notwithstanding the foregoing, the limitations set out in Clause 10.1.2, 10.4, 10.5.1 and 10.7 of this Agreement with respect to any claim by the Purchaser under this Agreement shall mutatis mutandis apply with respect to the indemnification provided in Paragraph 2.1 of this Schedule 7.",
+    "category": "Tax Claims",
+    "sub_category": "Governing Procedure",
+    "jurisdiction": "",
+    "keywords": [
+      "Tax Liability Claims",
+      "Governing Procedure"
+    ],
+    "tags": [
+      "Procedure"
+    ],
+    "definitions_used": [
+      "Clauses 10.1.2",
+      "10.4",
+      "10.5.1",
+      "10.7"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Governing procedure for tax claims",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Tax Indemnity"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.7(a)",
+    "spa_source": "Management Services Agreement",
+    "article": "7",
+    "clause": "7(a)",
+    "full_text": "Nooren is not liable for damages caused to mBalance or a third party by an error of the employee of Nooren, except for damages caused by intentional act or omission (opzet), conscious default (bewuste nalatigheid) or gross negligence (grove schuld) of this employee.",
+    "category": "Management Services",
+    "sub_category": "Liability for Damages",
+    "jurisdiction": "",
+    "keywords": [
+      "Liability",
+      "Damages"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 7(b)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Limits on Nooren’s liability for employee errors",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.7(b)",
+    "spa_source": "Management Services Agreement",
+    "article": "7",
+    "clause": "7(b)",
+    "full_text": "Nooren indemnifies mBalance against all claims relating to income tax and social insurance contributions, including damages and costs that mBalance suffers or incurs in connection with such claims.",
+    "category": "Management Services",
+    "sub_category": "Indemnification",
+    "jurisdiction": "",
+    "keywords": [
+      "Indemnity",
+      "Tax Claims"
+    ],
+    "tags": [
+      "Indemnity"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 7(a)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Indemnity for tax and social insurance claims",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "PSA-Art7-7.1",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "7",
+    "clause": "7.1",
+    "full_text": "Casualty and Condemnation: If substantial part of Properties is destroyed or condemned before Closing (defined as materially interfering with operation, expected revenue loss, or claims exceeding $500,000 net), either Party may terminate. Otherwise, the Agreement remains effective. Purchase Price adjusted downward if agreed, with Seller retaining related proceeds if adjusted, or paying them to Buyer if not.",
+    "category": "Risk",
+    "sub_category": "Casualty & Condemnation",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "casualty loss",
+      "condemnation",
+      "termination",
+      "purchase price adjustment"
+    ],
+    "tags": [
+      "Risk Management"
+    ],
+    "definitions_used": [
+      "Purchase Price"
+    ],
+    "related_clauses": [
+      "Section 14.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Provides protective rights and remedies related to loss or condemnation of Properties pre-Closing.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Risk Management"
+  },
+  {
+    "clause_id": "AIGSCPA-7.1",
+    "spa_source": "AIGSCPA",
+    "article": "7",
+    "clause": "7.1",
+    "full_text": "Section 4.5 of the Series D Preferred Stock Purchase Agreement is hereby incorporated by reference herein with the amendments to such section as provided in Section 7.2 of this Agreement.",
+    "category": "Registration Rights",
+    "sub_category": "Incorporation",
+    "jurisdiction": "US",
+    "keywords": [
+      "registration rights",
+      "incorporation",
+      "ref"
+    ],
+    "tags": [
+      "RegistrationIncorp"
+    ],
+    "definitions_used": [
+      "Series D Preferred Stock Purchase Agreement"
+    ],
+    "related_clauses": [
+      "7.2"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Registration Rights"
+  },
+  {
+    "clause_id": "AIGSCPA-7.2a",
+    "spa_source": "AIGSCPA",
+    "article": "7",
+    "clause": "7.2(a)",
+    "full_text": "For purposes of this Agreement the provisions of Section 4.5 of the Series D Preferred Stock Purchase Agreement that are incorporated by reference herein shall be amended as follows: (a) “Investor” shall mean the Trust;",
+    "category": "Registration Rights",
+    "sub_category": "Amend: Investor",
+    "jurisdiction": "US",
+    "keywords": [
+      "investor",
+      "trust",
+      "defined"
+    ],
+    "tags": [
+      "RegRightsAmend"
+    ],
+    "definitions_used": [
+      "Trust"
+    ],
+    "related_clauses": [
+      "Section 4.5"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Registration Rights"
+  },
+  {
+    "clause_id": "AIGSCPA-7.2b",
+    "spa_source": "AIGSCPA",
+    "article": "7",
+    "clause": "7.2(b)",
+    "full_text": "“Registrable Securities” shall, except for purposes of Section 4.5(a)(vi) of the Series D Preferred Stock Purchase Agreement, mean: (A) the Series C Preferred Stock, (B) the Underlying Shares and (C) any equity securities issued or issuable directly or indirectly with respect to the securities referred to in the foregoing clauses (A) or (B) by way of conversion, exercise or exchange thereof or share dividend or share split or in connection with a combination of shares, recapitalization, reclassification, merger, amalgamation, arrangement, consolidation or other reorganization. The shares of Series C Preferred Stock and the Underlying Shares shall cease to be Registrable Securities when (1) they are sold pursuant to Rule 144 or an effective registration statement under the Securities Act, (2) except as provided in Section 4.5(o) of the Series D Preferred Stock Purchase Agreement, they may be sold pursuant to Rule 144 without limitation thereunder on volume or manner of sale, (3) they shall have ceased to be outstanding or (4) they have been sold in a private transaction in which the transferor’s rights under this Agreement are not assigned to the transferee of the securities. No such Registrable Securities may be registered under more than one registration statement at any one time;",
+    "category": "Registration Rights",
+    "sub_category": "Amend: Registrable",
+    "jurisdiction": "US",
+    "keywords": [
+      "registrable securities",
+      "registration"
+    ],
+    "tags": [
+      "RegRightsAmend"
+    ],
+    "definitions_used": [
+      "Series C Preferred",
+      "Underlying Shares",
+      "Rule 144",
+      "Securities Act"
+    ],
+    "related_clauses": [
+      "Section 4.5",
+      "4.5(a)(vi)",
+      "4.5(o)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Registration Rights"
+  },
+  {
+    "clause_id": "AIGSCPA-7.2c",
+    "spa_source": "AIGSCPA",
+    "article": "7",
+    "clause": "7.2(c)",
+    "full_text": "The provisions of Section 4.5 of the Series D Preferred Stock Purchase Agreement applicable to the Warrant shall not apply;",
+    "category": "Registration Rights",
+    "sub_category": "Amend: Warrant",
+    "jurisdiction": "US",
+    "keywords": [
+      "registration",
+      "warrant exclusion"
+    ],
+    "tags": [
+      "RegRightsAmend"
+    ],
+    "definitions_used": [
+      "Warrant"
+    ],
+    "related_clauses": [
+      "Section 4.5"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Registration Rights"
+  },
+  {
+    "clause_id": "AIGSCPA-7.2d",
+    "spa_source": "AIGSCPA",
+    "article": "7",
+    "clause": "7.2(d)",
+    "full_text": "“$200 million” in the eighth line of Section 4.5(a)(ii) of the Series D Preferred Stock Purchase Agreement shall be revised to “$100 million”;",
+    "category": "Registration Rights",
+    "sub_category": "Amend: Threshold",
+    "jurisdiction": "US",
+    "keywords": [
+      "threshold",
+      "200 million",
+      "100 million"
+    ],
+    "tags": [
+      "RegRightsAmend"
+    ],
+    "definitions_used": [
+      "Section 4.5(a)(ii)"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Registration Rights"
+  },
+  {
+    "clause_id": "AIGSCPA-7.2e",
+    "spa_source": "AIGSCPA",
+    "article": "7",
+    "clause": "7.2(e)",
+    "full_text": "“and (2) not more than three times in any 12-month period” beginning in the twelfth line of Section 4.5(a)(iii) of the Series D Preferred Stock Purchase Agreement shall be revised to “and (2) not more than two times in any 12-month period”;",
+    "category": "Registration Rights",
+    "sub_category": "Amend: Frequency",
+    "jurisdiction": "US",
+    "keywords": [
+      "frequency",
+      "registration",
+      "3x",
+      "2x"
+    ],
+    "tags": [
+      "RegRightsAmend"
+    ],
+    "definitions_used": [
+      "Section 4.5(a)(iii)"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Registration Rights"
+  },
+  {
+    "clause_id": "AIGSCPA-7.2f",
+    "spa_source": "AIGSCPA",
+    "article": "7",
+    "clause": "7.2(f)",
+    "full_text": "a new parenthetical is added to the end of Section 4.5(a)(vi)(B) of the Series D Preferred Stock Purchase Agreement so that the end of subclause (B) shall read “(for the purposes of this subclause (B) only, as each term is defined in the Series D Preferred Stock Purchase Agreement)”;",
+    "category": "Registration Rights",
+    "sub_category": "Amend: Parenthetical",
+    "jurisdiction": "US",
+    "keywords": [
+      "clarification",
+      "parenthetical",
+      "definition"
+    ],
+    "tags": [
+      "RegRightsAmend"
+    ],
+    "definitions_used": [
+      "Section 4.5(a)(vi)(B)"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Registration Rights"
+  },
+  {
+    "clause_id": "AIGSCPA-7.2g",
+    "spa_source": "AIGSCPA",
+    "article": "7",
+    "clause": "7.2(g)",
+    "full_text": "a new subclause (C) is added...New subclause (C) shall read: “(C) then the Registrable Securities of the Trust and all other Holders who have received Registrable Securities from the Trust and who have requested inclusion of Registrable Securities pursuant to Section 4.5(a)(ii) or Section 4.5(a)(iv), as applicable, pro rata on the basis of the aggregate number of such securities or shares owned by each such person, and”;",
+    "category": "Registration Rights",
+    "sub_category": "Amend: Pro rata",
+    "jurisdiction": "US",
+    "keywords": [
+      "pro rata",
+      "inclusion",
+      "holders"
+    ],
+    "tags": [
+      "RegRightsAmend"
+    ],
+    "definitions_used": [
+      "Section 4.5(a)(ii)",
+      "4.5(a)(iv)"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Registration Rights"
+  },
+  {
+    "clause_id": "AIGSCPA-7.2h",
+    "spa_source": "AIGSCPA",
+    "article": "7",
+    "clause": "7.2(h)",
+    "full_text": "“members and former members” in the second line of Section 4.5(e) of the Series D Preferred Stock Purchase Agreement shall be revised to “members, former members and trustees (both individually and in their fiduciary capacities)”;",
+    "category": "Registration Rights",
+    "sub_category": "Amend: Party Ref",
+    "jurisdiction": "US",
+    "keywords": [
+      "parties",
+      "trustees"
+    ],
+    "tags": [
+      "RegRightsAmend"
+    ],
+    "definitions_used": [
+      "Section 4.5(e)"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Registration Rights"
+  },
+  {
+    "clause_id": "AIGSCPA-7.2i",
+    "spa_source": "AIGSCPA",
+    "article": "7",
+    "clause": "7.2(i)",
+    "full_text": "“representatives and Affiliates” in the third line of Section 4.5(g)(i) of the Series D Preferred Stock Purchase Agreement shall be revised to “representatives, trustees (both individually and in their fiduciary capacities) and Affiliates”;",
+    "category": "Registration Rights",
+    "sub_category": "Amend: Party Ref",
+    "jurisdiction": "US",
+    "keywords": [
+      "parties",
+      "trustees",
+      "representatives"
+    ],
+    "tags": [
+      "RegRightsAmend"
+    ],
+    "definitions_used": [
+      "Section 4.5(g)(i)"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Registration Rights"
+  },
+  {
+    "clause_id": "AIGSCPA-7.2j",
+    "spa_source": "AIGSCPA",
+    "article": "7",
+    "clause": "7.2(j)",
+    "full_text": "“, joint or several,” in the eighth line of Section 4.5(g)(i) of the Series D Preferred Stock Purchase Agreement shall be revised to “, joint or several, (x) with respect to the Trustees and their agents and representatives, relating to, arising out of or in connection with any registration pursuant to this Agreement or (y)”;",
+    "category": "Registration Rights",
+    "sub_category": "Amend: Indem Section",
+    "jurisdiction": "US",
+    "keywords": [
+      "indemnification",
+      "trustees"
+    ],
+    "tags": [
+      "RegRightsAmend"
+    ],
+    "definitions_used": [
+      "Section 4.5(g)(i)"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Registration Rights"
+  },
+  {
+    "clause_id": "AIGSCPA-7.2k",
+    "spa_source": "AIGSCPA",
+    "article": "7",
+    "clause": "7.2(k)",
+    "full_text": "“not misleading; provided that the Company” in the sixteenth line of Section 4.5(g)(i) of the Series D Preferred Stock Purchase Agreement shall be revised to “not misleading. With respect to clause (x) above, the Company will not, however, be responsible for any losses, claims, damages, actions or liabilities (or costs or expenses relating thereto) that are finally judicially determined to have resulted from the bad faith or gross negligence of any Indemnitee. With respect to clause (y) above, the Company”;",
+    "category": "Registration Rights",
+    "sub_category": "Amend: Indem Standard",
+    "jurisdiction": "US",
+    "keywords": [
+      "indemnification",
+      "gross negligence",
+      "bad faith"
+    ],
+    "tags": [
+      "RegRightsAmend"
+    ],
+    "definitions_used": [
+      "Section 4.5(g)(i)"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Registration Rights"
+  },
+  {
+    "clause_id": "AIGSCPA-7.2l",
+    "spa_source": "AIGSCPA",
+    "article": "7",
+    "clause": "7.2(l)",
+    "full_text": "“a liquidation preference or, in the case of Registrable Securities other than Preferred Stock,” beginning in the third line of Section 4.5(h) of the Series D Preferred Stock Purchase Agreement shall be deleted and for the purpose of Section 4.5 the market value of the Series C Preferred Stock shall be the market value of a number of shares of Common Stock issuable upon conversion of such shares of Series C Preferred Stock (whether or not shares of Series C Preferred Stock are then convertible);",
+    "category": "Registration Rights",
+    "sub_category": "Amend: Definition",
+    "jurisdiction": "US",
+    "keywords": [
+      "market value",
+      "preferred",
+      "common stock"
+    ],
+    "tags": [
+      "RegRightsAmend"
+    ],
+    "definitions_used": [
+      "Section 4.5(h)",
+      "Common Stock",
+      "Series C Preferred"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Registration Rights"
+  },
+  {
+    "clause_id": "AIGSCPA-7.2m",
+    "spa_source": "AIGSCPA",
+    "article": "7",
+    "clause": "7.2(m)",
+    "full_text": "“$200 million” in the fourth line of Section 4.5(h) of the Series D Preferred Stock Purchase Agreement shall be revised to “$100 million”;",
+    "category": "Registration Rights",
+    "sub_category": "Amend: Threshold",
+    "jurisdiction": "US",
+    "keywords": [
+      "threshold",
+      "registration",
+      "200/100 million"
+    ],
+    "tags": [
+      "RegRightsAmend"
+    ],
+    "definitions_used": [
+      "Section 4.5(h)"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Registration Rights"
+  },
+  {
+    "clause_id": "AIGSCPA-7.2n",
+    "spa_source": "AIGSCPA",
+    "article": "7",
+    "clause": "7.2(n)",
+    "full_text": "“, in the case of an underwritten offering of Common Stock or Warrants,” in the fifth line of Section 4.5(i) of the Series D Preferred Stock Purchase Agreement shall be deleted;",
+    "category": "Registration Rights",
+    "sub_category": "Amend: Underwritten",
+    "jurisdiction": "US",
+    "keywords": [
+      "underwritten offering",
+      "deletion"
+    ],
+    "tags": [
+      "RegRightsAmend"
+    ],
+    "definitions_used": [
+      "Section 4.5(i)"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Registration Rights"
+  },
+  {
+    "clause_id": "AIGSCPA-7.2o",
+    "spa_source": "AIGSCPA",
+    "article": "7",
+    "clause": "7.2(o)",
+    "full_text": "“, in the case of an underwritten offering of Preferred Stock, any preferred stock of the Company, or, in each case,” beginning in the sixth line of Section 4.5(i) of the Series D Preferred Stock Purchase Agreement shall be deleted.",
+    "category": "Registration Rights",
+    "sub_category": "Amend: Underwritten",
+    "jurisdiction": "US",
+    "keywords": [
+      "underwritten offering",
+      "preferred stock"
+    ],
+    "tags": [
+      "RegRightsAmend"
+    ],
+    "definitions_used": [
+      "Section 4.5(i)"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Registration Rights"
+  },
+  {
+    "clause_id": "AIGSCPA-7.3",
+    "spa_source": "AIGSCPA",
+    "article": "7",
+    "clause": "7.3",
+    "full_text": "The Trust agrees that Section 7.1 and Section 7.2 of this Agreement are not inconsistent with or in conflict with Section 4.5 of the Series D Preferred Stock Purchase Agreement.",
+    "category": "Registration Rights",
+    "sub_category": "Consistency",
+    "jurisdiction": "US",
+    "keywords": [
+      "consistency",
+      "reference",
+      "no conflict"
+    ],
+    "tags": [
+      "RegRightsConsistency"
+    ],
+    "definitions_used": [
+      "Series D Preferred Stock Purchase Agreement"
+    ],
+    "related_clauses": [
+      "7.1",
+      "7.2"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Registration Rights"
+  },
+  {
+    "clause_id": "PSA-Art7-7.1",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "7",
+    "clause": "7.1",
+    "full_text": "Casualty and Condemnation: If substantial part of Properties is destroyed or condemned before Closing (defined as materially interfering with operation, expected revenue loss, or claims exceeding $500,000 net), either Party may terminate. Otherwise, the Agreement remains effective. Purchase Price adjusted downward if agreed, with Seller retaining related proceeds if adjusted, or paying them to Buyer if not.",
+    "category": "Risk",
+    "sub_category": "Casualty & Condemnation",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "casualty loss",
+      "condemnation",
+      "termination",
+      "purchase price adjustment"
+    ],
+    "tags": [
+      "Risk Management"
+    ],
+    "definitions_used": [
+      "Purchase Price"
+    ],
+    "related_clauses": [
+      "Section 14.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Provides protective rights and remedies related to loss or condemnation of Properties pre-Closing.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Risk Management"
+  },
+  {
+    "clause_id": "SPA77 (a)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "7",
+    "clause": "7 (a)",
+    "full_text": "7.\nCONDITIONS TO EACH BUYER’S OBLIGATION TO PURCHASE.\nThe obligation of each Buyer hereunder to purchase the Common Shares and therelated Warrants at the Closing is subject to the satisfaction, at or before theClosing Date, of each of the following conditions, provided that these conditionsare for each Buyer’s sole benefit and may be waived by such Buyer at any timein its sole discretion by providing the Company with prior written notice thereof: \n(a)\nThe Company shall have duly executed and delivered to such Buyer (i)each of the Transaction Documents and (ii) the Common Shares (in suchamounts as such Buyer shall request) and the related Warrants (in such amountsas such Buyer shall request) being purchased by such Buyer at the Closingpursuant to this Agreement",
+    "category": "Conditions Precedent",
+    "sub_category": "Execution & Delivery",
+    "jurisdiction": "General",
+    "keywords": "execution, delivery, Transaction Documents, Common Shares, Warrants, amounts requested, Closing",
+    "tags": "conditions precedent, delivery, transaction documents",
+    "definitions_used": "Transaction Documents, Buyer, Company",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Buyerâ€™s obligation contingent on Company executing and delivering all Transaction Documents and specified amounts of Common Shares and Warrants at Closing.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "SPA77 (b)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "7",
+    "clause": "7 (b)",
+    "full_text": "(b)\nSuch Buyer shall have received the opinion of Davis, Polk &Wardwell LLP, counsel for the Company (“Company Counsel”), dated as of theClosing Date, in substantially the form of Exhibit E attached hereto.",
+    "category": "Conditions Precedent",
+    "sub_category": "Legal Opinion",
+    "jurisdiction": "General",
+    "keywords": "opinion, counsel, Davis Polk & Wardwell LLP, Company Counsel, Closing Date, Exhibit E",
+    "tags": "legal opinion, counsel, closing conditions",
+    "definitions_used": "Company Counsel, Exhibit E",
+    "related_clauses": "Exhibit E",
+    "cross_refs_inline": "Yes",
+    "notes": "Buyer must receive a legal opinion from Company Counsel dated as of Closing confirming legality of transaction documents and issuance.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "SPA77 (c)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "7",
+    "clause": "7 (c)",
+    "full_text": "(c)\nThe Company shall have delivered to such Buyer a copy of theIrrevocable Transfer Agent Instructions, in the form of Exhibit H attached hereto,which instructions shall have been delivered to and acknowledged in writing bythe Company’s transfer agent.",
+    "category": "Conditions Precedent",
+    "sub_category": "Irrevocable Transfer Agent Instructions",
+    "jurisdiction": "General",
+    "keywords": "Irrevocable Transfer Agent Instructions, Exhibit H, Transfer Agent, acknowledgement, delivery",
+    "tags": "transfer agent, irrevocable instructions, documentation",
+    "definitions_used": "Irrevocable Transfer Agent Instructions, Exhibit H",
+    "related_clauses": "Exhibit H",
+    "cross_refs_inline": "Yes",
+    "notes": "Condition satisfied by delivery of irrevocable instructions to transfer agent acknowledged in writing by transfer agent.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Post-Closing Procedures"
+  },
+  {
+    "clause_id": "SPA77 (d)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "7",
+    "clause": "7 (d)",
+    "full_text": "(d)\nThe Company shall have delivered to such Buyer a certificateevidencing the good standing of the Company and each of its Subsidiaries insuch corporation’s state of incorporation issued by the Secretary of State of suchstate of incorporation as of a date within 10 days of the Closing Date.",
+    "category": "Conditions Precedent",
+    "sub_category": "Good Standing Certificates",
+    "jurisdiction": "General",
+    "keywords": "certificate, good standing, Company, Subsidiaries, Secretary of State, date within 10 days, Closing",
+    "tags": "corporate status, due diligence, regulatory compliance",
+    "definitions_used": "Company, Subsidiaries, Secretary of State",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Buyer requires recent certificates evidencing Company and Subsidiariesâ€™ good standing from state authorities within 10 days prior to Closing.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Corporate Status"
+  },
+  {
+    "clause_id": "SPA77 (e)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "7",
+    "clause": "7 (e)",
+    "full_text": "(e)\nThe Common Stock (i) shall be listed on the Principal Market and (ii)shall not have been suspended, as of the Closing Date, by the SEC or thePrincipal Market from trading on the Principal Market nor shall suspension bythe SEC or the Principal Market have been threatened, as of the Closing Date,either (A) in writing by the SEC or the Principal Market or (B) by falling belowthe minimum listing maintenance requirements of the Principal Market",
+    "category": "Conditions Precedent",
+    "sub_category": "Listing and Trading Status",
+    "jurisdiction": "General",
+    "keywords": "Common Stock, Principal Market, listed, not suspended, SEC, minimum listing requirements, threatened suspension",
+    "tags": "securities listing, trading suspension, regulatory risk",
+    "definitions_used": "Principal Market, SEC, Common Stock",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Stock must be duly listed and not be suspended or threatened with suspension by SEC or Principal Market as of Closing Date.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Market Compliance"
+  },
+  {
+    "clause_id": "SPA77 (f)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "7",
+    "clause": "7 (f)",
+    "full_text": "(f)\nThe Company shall have delivered to such Buyer a certified copy ofthe Certificate of Incorporation as certified by the Secretary of State of the Stateof Delaware within 10 days of the Closing Date.",
+    "category": "Conditions Precedent",
+    "sub_category": "Certificate of Incorporation",
+    "jurisdiction": "General",
+    "keywords": "certified copy, Certificate of Incorporation, Secretary of State, Delaware, date within 10 days, Closing",
+    "tags": "corporate documents, certificate of incorporation",
+    "definitions_used": "Certificate of Incorporation, Secretary of State",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Buyer to receive a certified recent copy of the Companyâ€™s Certificate of Incorporation from Delawareâ€™s Secretary of State dated within 10 days of Closing.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Corporate Documents"
+  },
+  {
+    "clause_id": "SPA77 (g)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "7",
+    "clause": "7 (g)",
+    "full_text": "(g)\nThe Company shall have delivered to such Buyer a certificate,executed by the Secretary of the Company and dated as of the Closing Date, as to(i) the resolutions consistent with Section 3(b) as adopted by the Company’sboard of directors in a form reasonably acceptable to such Buyer, (ii) theCertificate of Incorporation, and (iii) the Bylaws of the Company, each as ineffect at the Closing, in the form attached hereto as Exhibit F",
+    "category": "Conditions Precedent",
+    "sub_category": "Secretaryâ€™s Certificate",
+    "jurisdiction": "General",
+    "keywords": "certificate, Secretary of Company, board resolutions, Certificate of Incorporation, Bylaws, Exhibit F",
+    "tags": "corporate approvals, board resolutions, company governance",
+    "definitions_used": "Company, Exhibit F, Certificate of Incorporation, Bylaws",
+    "related_clauses": "Exhibit F",
+    "cross_refs_inline": "Yes",
+    "notes": "Buyer to receive Secretaryâ€™s certificate confirming board resolutions, and that governing documents are effective as of Closing, all in form attached as Exhibit F.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Corporate Governance"
+  },
+  {
+    "clause_id": "SPA77 (h)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "7",
+    "clause": "7 (h)",
+    "full_text": "(h)\nThe representations and warranties of the Company shall be true andcorrect in all material respects (except for those representations and warrantiesthat are qualified by materiality or Material Adverse Effect, which shall be trueand correct in all respects) as of the date when made and as of the Closing Dateas though made at that time (except for representations and warranties that speakas of a specific date, which shall be true and correct as of such specified date) and the Company shall have performed, satisfied and complied in allmaterial respects with the covenants, agreements and conditions required by theTransaction Documents to be performed, satisfied or complied with by theCompany at or prior to the Closing Date. Such Buyer shall have received acertificate, executed by the Chief Executive Officer of the Company, dated as ofthe Closing Date, to the foregoing effect and as to such other matters as may bereasonably requested by such Buyer in the form attached hereto as Exhibit G",
+    "category": "Conditions Precedent",
+    "sub_category": "Representations & Warranties True",
+    "jurisdiction": "General",
+    "keywords": "representations, warranties, materially true, Material Adverse Effect, covenants, agreements, certificate, CEO",
+    "tags": "reps & warranties compliance, certificate, CEO attestation",
+    "definitions_used": "Company, Representations and Warranties, CEO",
+    "related_clauses": "Exhibit G",
+    "cross_refs_inline": "Yes",
+    "notes": "Companyâ€™s representations and warranties must be true and correct (materially or fully depending on qualifier) at Closing; CEO must deliver corresponding certificate as per Exhibit G.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Representations and Warranties"
+  },
+  {
+    "clause_id": "SPA77 (i)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "7",
+    "clause": "7 (i)",
+    "full_text": "(i)\nThe Company shall have obtained all governmental, regulatory or thirdparty consents and approvals, if any, necessary for the sale of the Securities. Nojudgment, writ, order, injunction, award or decree of or by any court, or judge,justice or magistrate, including any bankruptcy court or judge, or any order of orby any governmental authority, shall have been issued, and no action orproceeding shall have been instituted by any governmental authority, enjoiningor preventing the consummation of the transactions contemplated hereby or inthe other Transaction Documents.",
+    "category": "Conditions Precedent",
+    "sub_category": "Consents and No Injunctions",
+    "jurisdiction": "General",
+    "keywords": "governmental consents, regulatory consents, third party consents, approvals, injunction, order, decree, bankruptcy",
+    "tags": "consents, regulatory approvals, closing conditions",
+    "definitions_used": "Consents, Regulatory Authorities",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Company must obtain all required consents and approvals; no governmental or court orders or injunctions preventing closing or transaction execution as of Closing.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "SPA77.1",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "7",
+    "clause": "7.1",
+    "full_text": "7.1\nOrganization\nBuyer is duly organized and validly existing under the Laws of the jurisdiction of its incorporation and has full corporate power and all necessaryapprovals, authorizations, licenses and permits to carry on the businesses of Buyer.",
+    "category": "Representations",
+    "sub_category": "Buyer Organization & Power",
+    "jurisdiction": "General",
+    "keywords": "organization, legal existence, corporate power, approvals, licenses, permits",
+    "tags": "buyer capacity, corporate governance",
+    "definitions_used": "Buyer",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Buyer represents it is duly organized with all necessary power and approvals to carry on business.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA77.2",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "7",
+    "clause": "7.2",
+    "full_text": "7.2\nPower and Authority\nBuyer has full legal and corporate power and authority to enter into this Agreement and to consummate the transactions contemplated hereunder.The execution of this Agreement, the consummation of the transactions contemplated hereunder, and the fulfillment of the terms hereof do notresult in a breach of the articles of association of Buyer or any resolution adopted by the general meeting of shareholders, the board of directors orother similar body of Buyer, or require any consent or approval of any shareholders, partners or financiers of Buyer, which consent or approvalhas not been obtained. This Agreement constitutes a binding obligation of, and is enforceable against Buyer in accordance with its terms andconditions.",
+    "category": "Representations",
+    "sub_category": "Buyer Power & Authority",
+    "jurisdiction": "General",
+    "keywords": "power, authority, breach, binding obligation, enforcement, consent, approvals",
+    "tags": "buyer authority, enforceability",
+    "definitions_used": "Buyer",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Buyer has authority to enter and perform this Agreement; execution will not violate governing documents or require consents not obtained.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA77.3",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "7",
+    "clause": "7.3",
+    "full_text": "7.3\nSolvency\nBuyer is not insolvent, nor has it discontinued making payments in general or filed a petition for its\nwinding-up,\nbankruptcy, administration orsolvent liquidation, and to Buyer’s best knowledge, no other person acting in good faith has filed such substantiated petition or a substantiatedpetition for the forced sale or sequestration of any part of the assets of Buyer",
+    "category": "Representations",
+    "sub_category": "Buyer Solvency",
+    "jurisdiction": "General",
+    "keywords": "insolvency, bankruptcy, winding-up, administration, payments, forced sale",
+    "tags": "solvency, bankruptcy risk",
+    "definitions_used": "Buyer",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Buyer is not insolvent nor subject to bankruptcy or winding-up proceedings.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA77.4",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "7",
+    "clause": "7.4",
+    "full_text": "7.4\nFinancing\nBuyer has (and at the Closing and at the Subsequent Closing, will have) immediately available the necessary cash resources to meet its obligationsunder this Agreement and required for the consummation of the transactions contemplated hereby, including the full payment of the ClosingPurchase Price, the Subsequent Closing Purchase Price, and transfer taxes, and such financing is not subject to or conditional upon any conditionsor circumstances beyond the control of Buyer.",
+    "category": "Representations",
+    "sub_category": "Buyer Financing",
+    "jurisdiction": "General",
+    "keywords": "financing, cash resources, payment obligations, closing, Subsequent Closing, unconditional",
+    "tags": "buyer financing, closing conditions",
+    "definitions_used": "Buyer",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Buyer has and will have funds necessary for all payment obligations under the Agreement at Closing and Subsequent Closing.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA77.5",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "7",
+    "clause": "7.5",
+    "full_text": "7.5\nApprovals\nNo authority approvals or formalities are required for the lawful and valid consummation by Buyer of the transactions contemplated by thisAgreement. Such consummation does and will not result in any breach of any applicable Law, approval, authorization, license or permit, or anyjudgment or order by a national or supranational court or authority, all as binding upon Buyer or as otherwise applicable to the businesses ofBuyer.",
+    "category": "Representations",
+    "sub_category": "Buyer Approvals & Consents",
+    "jurisdiction": "General",
+    "keywords": "authorities, approvals, legal compliance, no breach",
+    "tags": "regulatory approvals",
+    "definitions_used": "Buyer",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Buyer requires no governmental approvals or breaches law in consummating transaction.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA77.6 (a)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "7",
+    "clause": "7.6 (a)",
+    "full_text": "7.6\nNo Breach by Sellers\n(a)\nOn the Closing Date and based on what has been Fairly Disclosed or otherwise, neither Buyer nor any of its or its Affiliates’ directors,officers, employees, or advisors that have participated in the transaction process leading to this Agreement have any actual knowledge thatany Seller would be in breach of any of the Warranties entitling Buyer to make a Claim hereunder.",
+    "category": "Representations",
+    "sub_category": "Buyer Knowledge of Sellersâ€™ Breach",
+    "jurisdiction": "General",
+    "keywords": "knowledge, breach, warranties, claims",
+    "tags": "breach knowledge",
+    "definitions_used": "Buyer",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Buyer has no actual knowledge that any Seller is in breach of warranties entitling Buyer to claim.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA77.6 (b)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "7",
+    "clause": "7.6 (b)",
+    "full_text": "(b)\nOn the Closing Date, neither Buyer nor any of its or its Affiliates’ directors, officers, employees, or advisors, has actual knowledge of anymatter, event or circumstance which has been Fairly Disclosed or is otherwise actually known by Buyer and would, or may, give rise toany liability entitling Buyer to make a Claim hereunder on the part of any Seller under this Agreement, save for any liability under the Taxindemnity set out in Section 8.4 or under the specific indemnities set out in Section 8.5",
+    "category": "Representations",
+    "sub_category": "Buyer Knowledge of Fairly Disclosed Matters",
+    "jurisdiction": "General",
+    "keywords": "knowledge, fairly disclosed, liability, claims, indemnity, Tax Indemnity, specific indemnities",
+    "tags": "disclosure knowledge",
+    "definitions_used": "Buyer",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Buyer has no knowledge of any matter (besides fairly disclosed or except indemnity claims) that might give rise to Seller liability.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA77 (a)",
+    "spa_source": "18Celcuity Inc",
+    "article": "7",
+    "clause": "7 (a)",
+    "full_text": "7.\nExculpation of Placement Agent\n. Each party hereto agrees for the express benefit of the Placement Agent, its affiliatesand its representatives that:\n(a) Neither the Placement Agent nor any of its affiliates or any of its representatives (i) has any duties orobligations other than those specifically set forth herein or in the Engagement Letter between the Company and the PlacementAgent (the “\nEngagement Letter\n”); (ii) shall be liable for any improper payment made in accordance with the information providedby the Company; (iii) makes any representation or warranty, or has any responsibilities as to the validity, accuracy, value orgenuineness of any information, certificates or documentation delivered by or on behalf of the Company pursuant to thisAgreement or the Transaction Documents or in connection with any of the transactions contemplated by this Agreement, includingany offering or marketing materials; or (iv) shall be liable (x) for any action taken, suffered or omitted by any of them in good faithand reasonably believed to be authorized or within the discretion or rights or powers conferred upon it by this Agreement or anyTransaction Document or (y) for anything which any of them may do or refrain from doing in connection with this Agreement orany Transaction Document, except for such party’s own gross negligence, willful misconduct or bad faith.",
+    "category": "Exculpation",
+    "sub_category": "Limitation of Placement Agent Liability",
+    "jurisdiction": "General",
+    "keywords": "Duties, obligations, improper payments, representations, gross negligence, bad faith",
+    "tags": "Liability Limitation",
+    "definitions_used": "Engagement Letter",
+    "related_clauses": "7",
+    "cross_refs_inline": "Yes",
+    "notes": "Placement Agent not liable except for gross negligence or willful misconduct for acts in good faith",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Placement Agent Protections"
+  },
+  {
+    "clause_id": "SPA77 (b)",
+    "spa_source": "18Celcuity Inc",
+    "article": "7",
+    "clause": "7 (b)",
+    "full_text": "(b) The Placement Agent, its affiliates and their respective representatives shall be entitled to (i) rely on, and shallbe protected in acting upon, any certificate, instrument, opinion, notice, letter or any other document or security delivered to any ofthem by or on behalf of the Company, and (ii) be indemnified by the Company for acting as Placement Agent hereunder pursuantthe indemnification provisions set forth in the Engagement Letter.",
+    "category": "Exculpation",
+    "sub_category": "Reliance and Indemnification",
+    "jurisdiction": "General",
+    "keywords": "Reliance, certificates, opinions, instruments, indemnification",
+    "tags": "Indemnification",
+    "definitions_used": "Engagement Letter",
+    "related_clauses": "7",
+    "cross_refs_inline": "Yes",
+    "notes": "Placement Agent may rely on Company documents and is entitled to be indemnified per the Engagement Letter",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Placement Agent Protections"
+  },
+  {
+    "clause_id": "SPA77.1",
+    "spa_source": "20INCONTACT, INC.",
+    "article": "7",
+    "clause": "7.1",
+    "full_text": "7.1\nAmendment\n. Except as expressly provided herein, neither this Agreement nor any term hereof may be amended, waived,discharged or terminated other than by a written instrument referencing this Agreement and signed by each of the Company andInvestor.",
+    "category": "Miscellaneous",
+    "sub_category": "Amendment",
+    "jurisdiction": "General",
+    "keywords": "Amendment, waiver, discharge, termination, written instrument, signed, Company, Investor",
+    "tags": "Amendment, Waiver",
+    "definitions_used": "-",
+    "related_clauses": "-",
+    "cross_refs_inline": "No",
+    "notes": "Specifies that no amendment, waiver or termination of the Agreement or any term may occur except by a written document signed by both Company and Investor.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA77.2",
+    "spa_source": "20INCONTACT, INC.",
+    "article": "7",
+    "clause": "7.2",
+    "full_text": "7.2\nNotices\n. All notices and other communications required or permitted hereunder shall be in writing and shall be mailed byregistered or certified mail, postage prepaid, sent by facsimile or otherwise delivered by hand, messenger or courier service addressed:\n(a) if, to Investor, to:\nEnterprise Networks Holdings, Inc.\n50 Minuteman Road\nAndover, MA 01810\nFacsimile: (703) 262-3080\nAttention: General Counsel\nwith a copy (which shall not constitute notice) to:\nWilson Sonsini Goodrich & Rosati, P.C.\n650 Page Mill Road, Palo Alto, California 94304\nFacsimile: (650) 493-6811\nAttention: Martin Korman\nTodd Cleary\n(b) if, to the Company, to:\ninContact, Inc.\n7730 South Union Park Avenue, Suite 500\nMidvale, Utah 84047\nFacsimile: (888) 888-9115\nAttention: Gregory S. Ayers\nwith a copy (which shall not constitute notice) to:\nParsons Behle & Latimer\n201 South Main Street\nSalt Lake City, UT 84111\nFacsimile: (801) 536-6111\nAttention: Mark E. Lehman \nEach such notice or other communication shall for all purposes of this Agreement be treated as effective or having been given(i) if delivered by hand, messenger or courier service, when delivered (or if sent via a nationally-recognized overnight courier service,freight prepaid, specifying next-business-day delivery, one business day after deposit with the courier), or (ii) if sent via mail, at theearlier of its receipt or five days after the same has been deposited in a regularly-maintained receptacle for the deposit of the UnitedStates mail, addressed and mailed as aforesaid or (iii) if sent via facsimile, upon confirmation of facsimile transfer.",
+    "category": "Miscellaneous",
+    "sub_category": "Notices",
+    "jurisdiction": "General",
+    "keywords": "Notices, communications, writing, registered mail, certified mail, postage prepaid, facsimile, hand delivery, messenger, courier, addresses, recipients, effective delivery dates",
+    "tags": "Notice Provisions",
+    "definitions_used": "-",
+    "related_clauses": "-",
+    "cross_refs_inline": "No",
+    "notes": "Sets out requirements and methods for delivery of notices between parties including specific addresses and handling of copies for legal counsel; establishes timing of effectiveness.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA77.3",
+    "spa_source": "20INCONTACT, INC.",
+    "article": "7",
+    "clause": "7.3",
+    "full_text": "7.3\nGoverning Law\n. This Agreement shall be governed in all respects by the internal laws of the State of Delaware as applied toagreements entered into among Delaware residents to be performed entirely within Delaware, without regard to principles of conflictsof law.",
+    "category": "Miscellaneous",
+    "sub_category": "Governing Law",
+    "jurisdiction": "Delaware",
+    "keywords": "Governing law, internal laws, Delaware, agreements, performance, conflict of laws",
+    "tags": "Governing Law, Choice of Law",
+    "definitions_used": "-",
+    "related_clauses": "-",
+    "cross_refs_inline": "No",
+    "notes": "Declares that the Agreement will be governed by Delaware law as applied to agreements among Delaware residents to be performed in Delaware without regard to conflict of laws.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA77.4",
+    "spa_source": "20INCONTACT, INC.",
+    "article": "7",
+    "clause": "7.4",
+    "full_text": "7.4\nExpenses\n. Except as expressly provided herein, including but not limited to Section 6.1(f), the Company and Investor shalleach pay their own expenses in connection with the transactions contemplated by this Agreement and the other TransactionDocuments.",
+    "category": "Miscellaneous",
+    "sub_category": "Expenses",
+    "jurisdiction": "General",
+    "keywords": "Expenses, costs, legal fees, payment, transaction, Company, Investor, Section 6.1(f)",
+    "tags": "Expenses, Costs",
+    "definitions_used": "-",
+    "related_clauses": "6.1(f)",
+    "cross_refs_inline": "No",
+    "notes": "Each party shall bear its own costs and expenses in relation to the transaction except as otherwise explicitly stated (notably Section 6.1(f)).",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA77.5",
+    "spa_source": "20INCONTACT, INC.",
+    "article": "7",
+    "clause": "7.5",
+    "full_text": "7.5\nSurvival\n. The representations, warranties, covenants and agreements made in this Agreement shall survive any investigationmade by any party hereto and the closing of the transactions contemplated hereby.",
+    "category": "Miscellaneous",
+    "sub_category": "Survival",
+    "jurisdiction": "General",
+    "keywords": "Survival, representations, warranties, covenants, agreements, investigation, closing",
+    "tags": "Survival Clause, Representations",
+    "definitions_used": "-",
+    "related_clauses": "-",
+    "cross_refs_inline": "No",
+    "notes": "All representations, warranties, covenants, and agreements survive closing and investigation.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA77.6",
+    "spa_source": "20INCONTACT, INC.",
+    "article": "7",
+    "clause": "7.6",
+    "full_text": "7.6\nSuccessors and Assigns\n. This Agreement, and any and all rights, duties and obligations hereunder, shall not be assigned,transferred, delegated or sublicensed by either party hereto without the prior written consent of the other party. Any attempt by anysuch party to assign, transfer, delegate or sublicense any rights, duties or obligations that arise under this Agreement in violation of thisSection 7.6 shall be null and void\nab initio\n. Subject to the foregoing and except as otherwise provided herein, the provisions of thisAgreement shall inure to the benefit of, and be binding upon, the successors, assigns, heirs, executors and administrators of the partieshereto.",
+    "category": "Miscellaneous",
+    "sub_category": "Successors and Assigns",
+    "jurisdiction": "General",
+    "keywords": "Assignment, transfer, delegation, sublicense, prior written consent, null and void, successors, assigns, heirs, executors, administrators",
+    "tags": "Assignment Restrictions",
+    "definitions_used": "-",
+    "related_clauses": "-",
+    "cross_refs_inline": "No",
+    "notes": "Agreement rights and obligations cannot be assigned or delegated without prior written consent; any unauthorized attempted assignment is void; agreement binds and benefits successors and assigns.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA77.7",
+    "spa_source": "20INCONTACT, INC.",
+    "article": "7",
+    "clause": "7.7",
+    "full_text": "7.7\nEntire Agreement\n. This Agreement and the other Transaction Documents, including the exhibits attached hereto and thereto,constitute the full and entire understanding and agreement between the parties with regard to the subjects hereof and thereof. No partyshall be liable or bound to any other party in any manner with regard to the subjects hereof or thereof by any warranties,representations or covenants except as specifically set forth herein or therein.",
+    "category": "Miscellaneous",
+    "sub_category": "Entire Agreement",
+    "jurisdiction": "General",
+    "keywords": "Entire agreement, Transaction Documents, exhibits, understanding, agreement, warranties, representations, covenants",
+    "tags": "Entire Agreement, Integration",
+    "definitions_used": "Transaction Documents",
+    "related_clauses": "-",
+    "cross_refs_inline": "No",
+    "notes": "The Agreement together with the other Transaction Documents constitute the entire agreement between parties; no external warranties or covenants shall bind parties unless expressly included.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA77.8",
+    "spa_source": "20INCONTACT, INC.",
+    "article": "7",
+    "clause": "7.8",
+    "full_text": "7.8\nDelays or Omissions\n. Except as expressly provided herein, no delay or omission to exercise any right, power or remedyaccruing to any party to this Agreement upon any breach or default of any other party under this Agreement shall impair any suchright, power or remedy of such non-defaulting party, nor shall it be construed to be a waiver of any such breach or default, or anacquiescence therein, or of or in any similar breach or default thereafter occurring, nor shall any waiver of any single breach or defaultbe deemed a waiver of any other breach or default theretofore or thereafter occurring. Any waiver, permit, consent or approval of anykind or character on the part of any party of any breach or default under this Agreement, or any waiver on the part of any party of anyprovisions or conditions of this Agreement, must be in writing and shall be effective only to the extent specifically set forth in suchwriting. All remedies, either under this Agreement or by law or otherwise afforded to any party to this Agreement, shall be cumulativeand not alternative",
+    "category": "Miscellaneous",
+    "sub_category": "Delays or Omissions",
+    "jurisdiction": "General",
+    "keywords": "Waiver, delay, omission, right, power, remedy, breach, default, cumulative remedies, writing, consent",
+    "tags": "Waiver, Remedies",
+    "definitions_used": "-",
+    "related_clauses": "-",
+    "cross_refs_inline": "No",
+    "notes": "Waivers or delays in exercising rights do not impair such rights; waiver must be in writing and is limited to scope; remedies are cumulative, not exclusive.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA77.9",
+    "spa_source": "20INCONTACT, INC.",
+    "article": "7",
+    "clause": "7.9",
+    "full_text": "7.9\nSeverability\n. If any provision of this Agreement becomes or is declared by a court of competent jurisdiction to be illegal,unenforceable or void, portions of such provision, or such provision in its entirety, to the extent necessary, shall be severed from thisAgreement, and such court will replace such illegal, void or unenforceable provision of this Agreement with a valid and enforceableprovision that will achieve, to the extent possible, the same economic, business and other purposes of the illegal, void or unenforceableprovision. The balance of this Agreement shall be enforceable in accordance with its terms.",
+    "category": "Miscellaneous",
+    "sub_category": "Severability",
+    "jurisdiction": "General",
+    "keywords": "Severability, illegal, unenforceable, void, court, valid provision, enforceable, economic/business purposes, balance of Agreement",
+    "tags": "Severability",
+    "definitions_used": "-",
+    "related_clauses": "-",
+    "cross_refs_inline": "No",
+    "notes": "If any provision is unenforceable, a court will modify or sever it to the extent possible to retain intent; remaining Agreement terms remain effective.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA77.10",
+    "spa_source": "20INCONTACT, INC.",
+    "article": "7",
+    "clause": "7.10",
+    "full_text": "7.10\nCounterparts\n. This Agreement may be executed in any number of counterparts, each of which shall be enforceable againstthe parties actually executing such counterparts, and all of which together shall constitute one instrument.",
+    "category": "Miscellaneous",
+    "sub_category": "Counterparts",
+    "jurisdiction": "General",
+    "keywords": "Counterparts, execution, instrument, enforceable, together, constitute, one",
+    "tags": "Execution, Formality",
+    "definitions_used": "-",
+    "related_clauses": "-",
+    "cross_refs_inline": "No",
+    "notes": "The Agreement may be signed in multiple counterparts, each enforceable, and all together constitute one document.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA77.11",
+    "spa_source": "20INCONTACT, INC.",
+    "article": "7",
+    "clause": "7.11",
+    "full_text": "7.11\nTelecopy Execution and Delivery\n. A facsimile, telecopy or other reproduction of this Agreement may be executed by oneor more parties hereto and delivered by such party by facsimile or any similar electronic transmission device pursuant to which thesignature of or on behalf of such party can be seen. Such execution and delivery shall be considered valid, binding and effective for allpurposes. At the request of any party hereto, all parties hereto agree to execute and deliver an original of this Agreement as well as anyfacsimile, telecopy or other reproduction hereof.",
+    "category": "Miscellaneous",
+    "sub_category": "Telecopy Execution and Delivery",
+    "jurisdiction": "General",
+    "keywords": "Facsimile, telecopy, reproduction, electronic transmission, signature visibility, binding, valid, original copies",
+    "tags": "Execution, Electronic Signatures",
+    "definitions_used": "-",
+    "related_clauses": "-",
+    "cross_refs_inline": "No",
+    "notes": "Allows Agreement to be executed and delivered via facsimile or electronic means; such execution considered valid and binding; original copies to be delivered upon request.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA77.12",
+    "spa_source": "20INCONTACT, INC.",
+    "article": "7",
+    "clause": "7.12",
+    "full_text": "7.12\nJurisdiction; Venue\n. Each of the parties hereto hereby submits and consents irrevocably to the exclusive jurisdiction of thecourts of the State of Delaware and the United States District Court for the District of Delaware for the interpretation and enforcementof the provisions of this Agreement. Each of the parties hereto also agrees that the jurisdiction over the person of such parties and thesubject matter of such dispute shall be effected by the mailing of process or other papers in connection with any such action in themanner provided for in Section 7.2 or in such other manner as may be lawful, and that service in such manner shall constitute validand sufficient service of process.",
+    "category": "Miscellaneous",
+    "sub_category": "Jurisdiction; Venue",
+    "jurisdiction": "Delaware",
+    "keywords": "Jurisdiction, exclusive jurisdiction, courts, Delaware, venue, service of process, mailing, valid and sufficient service",
+    "tags": "Jurisdiction, Venue",
+    "definitions_used": "-",
+    "related_clauses": "7.2",
+    "cross_refs_inline": "No",
+    "notes": "Parties submit to exclusive jurisdiction of Delaware state and federal courts; service by mailing process per Section 7.2 or lawful alternative deemed valid.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA77.13",
+    "spa_source": "20INCONTACT, INC.",
+    "article": "7",
+    "clause": "7.13",
+    "full_text": "7.13\nTermination\n. This Agreement may be terminated at any time prior to the Closing, (a) by mutual consent of Investor and theCompany in a written instrument or (b) by either Investor or the Company if the Closing shall not have occurred on or before June 20,2011, provided that (i) neither Investor nor the Company may terminate this Agreement pursuant to this Section 7.13 if the failure ofthe Closing to occur by such date shall be due to the failure of such party to perform or observe the covenants and agreements of suchparty set forth herein",
+    "category": "Miscellaneous",
+    "sub_category": "Termination",
+    "jurisdiction": "General",
+    "keywords": "Termination, Closing, mutual consent, written instrument, June 20, 2011, failure to perform, breach, covenants, agreements",
+    "tags": "Termination, Closing Process",
+    "definitions_used": "-",
+    "related_clauses": "-",
+    "cross_refs_inline": "No",
+    "notes": "Agreement may be terminated before Closing by written mutual consent or by either party if Closing not completed by specified date unless delay caused by breaching party.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA77.14",
+    "spa_source": "20INCONTACT, INC.",
+    "article": "7",
+    "clause": "7.14",
+    "full_text": "7.14\nJury Trial\n. EACH OF THE PARTIES HERETO HEREBY IRREVOCABLY WAIVES, TO THE FULLEST EXTENTPERMITTED BY LAW, ANY AND ALL RIGHT TO TRIAL BY JURY IN ANY LEGAL PROCEEDING (WHETHER SOUNDINGIN CONTRACT, TORT OR OTHERWISE) ARISING OUT OF OR RELATED TO THIS AGREEMENT OR ANY OTHER OF THETRANSACTION DOCUMENTS.",
+    "category": "Miscellaneous",
+    "sub_category": "Jury Trial",
+    "jurisdiction": "General",
+    "keywords": "Jury trial waiver, irrevocable waiver, legal proceeding, contract, tort, fullest extent permitted by law",
+    "tags": "Jury Trial Waiver",
+    "definitions_used": "-",
+    "related_clauses": "-",
+    "cross_refs_inline": "No",
+    "notes": "Parties irrevocably waive right to jury trial in any legal proceeding arising out of or related to this Agreement or related Transaction Documents.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  }
+]

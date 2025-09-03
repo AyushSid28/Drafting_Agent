@@ -1,0 +1,528 @@
+[
+  {
+    "clause_id": "MB-Tekelec-Misc-17.1.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "17",
+    "clause": "17.1.1",
+    "full_text": "\"Each of the Parties shall from time to time execute such documents and perform such acts and things as the other Parties may reasonably require to transfer the Shares to the Purchaser, and to give any Party the full benefit of this Agreement.\"",
+    "category": "General Provisions",
+    "sub_category": "Further Assurances",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Further assurances"
+    ],
+    "tags": [
+      "Miscellaneous"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Clause 17.1.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Obligates Parties to perform necessary acts and execute documents to effect transfer and benefit.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Miscellaneous"
+  },
+  {
+    "clause_id": "MB-Tekelec-Misc-17.1.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "17",
+    "clause": "17.1.2",
+    "full_text": "\"Each of the Parties shall give its reasonable cooperation, including the making available of the relevant people, for the purpose of disentangling the Seller from the Group Companies.\"",
+    "category": "General Provisions",
+    "sub_category": "Cooperation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Cooperation",
+      "disentangling"
+    ],
+    "tags": [
+      "Miscellaneous"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Clause 17.1.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Parties must cooperate reasonably including providing personnel for disentangling Seller from Group.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Miscellaneous"
+  },
+  {
+    "clause_id": "MB-Tekelec-Misc-17.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "17",
+    "clause": "17.2",
+    "full_text": "\"This Agreement contains the entire agreement between the Parties relating to the subject matter of this Agreement, to the exclusion of any terms implied by Law which may be excluded by contract, and supersedes any previous written or oral agreement between the Parties (including the Term Sheet) in relation to the matters dealt with in this Agreement.\"",
+    "category": "General Provisions",
+    "sub_category": "Entire Agreement",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Entire agreement"
+    ],
+    "tags": [
+      "Miscellaneous"
+    ],
+    "definitions_used": [
+      "Term Sheet",
+      "Parties"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Agreement supersedes all prior agreements and excludes implied terms.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Miscellaneous"
+  },
+  {
+    "clause_id": "MB-Tekelec-Misc-17.3.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "17",
+    "clause": "17.3.1",
+    "full_text": "\"Except as otherwise expressly provided in this Agreement, the Seller, the Seller Shareholders and the Individual Shareholders may not, unless with the prior written consent of the Purchaser, assign, grant any security interest over or otherwise transfer, in whole or in part, any of its rights and obligations under this Agreement.\"",
+    "category": "General Provisions",
+    "sub_category": "Assignment Restrictions",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Assignment restrictions"
+    ],
+    "tags": [
+      "Miscellaneous"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Clause 17.3.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Prohibits assignment or transfer of Seller’s rights/obligations without Purchaser consent.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Miscellaneous"
+  },
+  {
+    "clause_id": "MB-Tekelec-Misc-17.3.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "17",
+    "clause": "17.3.2",
+    "full_text": "\"Except as otherwise expressly provided in this Agreement, the Purchaser may not, unless with the prior written consent of the Seller, which shall not be unreasonably withheld, assign, in whole or in part, any of its rights and obligations under this Agreement, except to any Affiliate of the Purchaser, the latter provided that (i) such transfer is subject to the condition subsequent that the Affiliate does not cease to be an Affiliate of the Purchaser and (ii) the Purchaser guarantees the performance of all the Purchaser's obligations pursuant to this Agreement by the Affiliate.\"",
+    "category": "General Provisions",
+    "sub_category": "Assignment Restrictions",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Assignment restrictions"
+    ],
+    "tags": [
+      "Miscellaneous"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Clause 17.3.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Purchaser may assign to Affiliates with Seller’s consent and guarantee of obligations.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Miscellaneous"
+  },
+  {
+    "clause_id": "MB-Tekelec-Misc-17.4",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "17",
+    "clause": "17.4",
+    "full_text": "\"No waiver of any provision of this Agreement shall be effective unless such waiver is in writing and signed by or on behalf of the Party entitled to such waiver.\"",
+    "category": "General Provisions",
+    "sub_category": "Waiver",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Waiver"
+    ],
+    "tags": [
+      "Miscellaneous"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Clause 17.5"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Requires any waiver to be in writing and duly signed to be effective.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Miscellaneous"
+  },
+  {
+    "clause_id": "MB-Tekelec-Misc-17.5",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "17",
+    "clause": "17.5",
+    "full_text": "\"No amendment of this Agreement shall be effective unless such amendment is in writing and signed by or on behalf of each of the Parties.\"",
+    "category": "General Provisions",
+    "sub_category": "Amendment",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Amendment"
+    ],
+    "tags": [
+      "Miscellaneous"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Clause 17.4"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Requires any amendment to be in writing and signed by all Parties to be effective.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Miscellaneous"
+  },
+  {
+    "clause_id": "MB-Tekelec-Misc-17.6",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "17",
+    "clause": "17.6",
+    "full_text": "\"Except as explicitly set forth herein, this Agreement does not contain any stipulation in favour of a third party (derdenbeding).\"",
+    "category": "General Provisions",
+    "sub_category": "Third-party Rights",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Third-party rights"
+    ],
+    "tags": [
+      "Miscellaneous"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Clause 17.4",
+      "17.5"
+    ],
+    "cross_refs_inline": false,
+    "notes": "States no third-party beneficiary rights exist except as expressly provided.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Miscellaneous"
+  },
+  {
+    "clause_id": "MB-Tekelec-Misc-17.7.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "17",
+    "clause": "17.7.1",
+    "full_text": "\"Wherever in this Agreement it is provided that a payment is to be made or procured by the Seller to the Purchaser, the Seller shall arrange that such payment shall be made by the Seller for itself and on behalf of the relevant member of the Seller's Group to the Purchaser for itself and on behalf of the relevant member of the Purchaser's Group.\"",
+    "category": "General Provisions",
+    "sub_category": "Payment Arrangement",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Payment by Seller"
+    ],
+    "tags": [
+      "Miscellaneous"
+    ],
+    "definitions_used": [
+      "Seller’s Group",
+      "Purchaser’s Group"
+    ],
+    "related_clauses": [
+      "Clause 17.7.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Defines multi-party payment obligations by Seller on behalf of related entities.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Miscellaneous"
+  },
+  {
+    "clause_id": "MB-Tekelec-Misc-17.7.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "17",
+    "clause": "17.7.2",
+    "full_text": "\"Wherever in this Agreement it is provided that a payment is to be made or procured by the Purchaser to the Seller, the Purchaser shall arrange that such payment shall be made by the Purchaser for itself and on behalf of the relevant member of the Purchaser's Group to the Seller for itself and on behalf of the relevant member of the Seller's Group.\"",
+    "category": "General Provisions",
+    "sub_category": "Payment Arrangement",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Payment by Purchaser"
+    ],
+    "tags": [
+      "Miscellaneous"
+    ],
+    "definitions_used": [
+      "Seller’s Group",
+      "Purchaser’s Group"
+    ],
+    "related_clauses": [
+      "Clause 17.7.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Defines multi-party payment obligations by Purchaser on behalf of related entities.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Miscellaneous"
+  },
+  {
+    "clause_id": "MB-Tekelec-Misc-17.7.3",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "17",
+    "clause": "17.7.3",
+    "full_text": "\"Any payments shall be effected by crediting for same day value the account specified by the Seller or the Purchaser, as the case may be, on behalf of the Party entitled to the payment (reasonably in advance and in sufficient detail to enable payment by telegraphic or other electronic means to be effected) on or before the due date for payment.\"",
+    "category": "General Provisions",
+    "sub_category": "Payment Timing & Method",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Payment method",
+      "due date"
+    ],
+    "tags": [
+      "Miscellaneous"
+    ],
+    "definitions_used": [
+      "Seller",
+      "Purchaser"
+    ],
+    "related_clauses": [
+      "Clause 17.7.1",
+      "17.7.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Specifies payment method and timing for all payments under the Agreement.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Miscellaneous"
+  },
+  {
+    "clause_id": "MB-Tekelec-Misc-17.8",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "17",
+    "clause": "17.8",
+    "full_text": "\"Unless this Agreement provides otherwise, all costs and expenses which a Party has incurred or must incur in preparing, concluding or performing this Agreement are for its own account.\"",
+    "category": "General Provisions",
+    "sub_category": "Costs",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Costs",
+      "expenses"
+    ],
+    "tags": [
+      "Miscellaneous"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Clause 17"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Establishes that parties bear their own costs in relation to the Agreement unless stated.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Miscellaneous"
+  },
+  {
+    "clause_id": "MB-Tekelec-Misc-17.9",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "17",
+    "clause": "17.9",
+    "full_text": "\"If any Party defaults in the payment when due of any amount payable under this Agreement, then the liability of that Party shall be increased to include interest on such amount from the date when such payment is due until the date of actual payment (as well after as before judgment) at six percent (6%) per annum compounded on a daily basis.\"",
+    "category": "General Provisions",
+    "sub_category": "Interest",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Interest",
+      "default"
+    ],
+    "tags": [
+      "Miscellaneous"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Clause 17"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Provides for interest at 6% per annum compounded daily on late payment.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Miscellaneous"
+  },
+  {
+    "clause_id": "MB-Tekelec-Notices-17.10.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "17",
+    "clause": "17.10.1",
+    "full_text": "\"Any notice in connection with this Agreement shall be: (a) in writing; (b) in English; and (c) delivered by hand, fax, email, registered post or courier.\"",
+    "category": "General Provisions",
+    "sub_category": "Notices",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Notice requirements"
+    ],
+    "tags": [
+      "Miscellaneous"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Clause 17.10"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Sets formal requirements for notices under the Agreement.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Miscellaneous"
+  },
+  {
+    "clause_id": "MB-Tekelec-Notices-17.10.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "17",
+    "clause": "17.10.2",
+    "full_text": "\"A notice to the Purchaser or the Purchaser Parent shall be sent to the Purchaser and the Purchaser Parent at the following addresses, or such other person or address as the Purchaser may notify to the Parties from time to time: (a) Address of the Purchaser: Avenue Louise 149, BTE 24, 105",
+    "category": "General Provisions",
+    "sub_category": "Notices",
+    "jurisdiction": "",
+    "keywords": [
+      "Notice",
+      "Purchaser Address"
+    ],
+    "tags": [
+      "Notices"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Location for notice delivery to Purchaser",
+    "hierarchy_depth": "3",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "MB-Tekelec-Notices-17.10.3",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "17",
+    "clause": "17.10.3",
+    "full_text": "\"A notice to the Seller, the Seller Shareholders and the Individual Shareholders shall be sent to the Seller at the following addresses, or such other person or address as the Seller may notify to the Parties from time to time: Hallstein-Nes 15, 1862 AS Bergen (Noord-Holland), the Netherlands Fax: +31 72 5817054 Email: marien.van.ouwerkerk.@mvoconsulting.com Attention: J.M. van Ouwerkerk and Burgemeester Passtoorsstraat 58, 4835 KG Breda, the Netherlands Fax: +31 76 5640532 Email: eloy@noorenconsulting.nl Attention: Eloy Nooren\"",
+    "category": "Notices",
+    "sub_category": "Address for Seller Notices",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Notice",
+      "Seller address"
+    ],
+    "tags": [
+      "Notices"
+    ],
+    "definitions_used": [
+      "Sellers"
+    ],
+    "related_clauses": [
+      "Clause 17.10.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Specifies addresses, fax and emails for Seller and Shareholders’ notices.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Notices"
+  },
+  {
+    "clause_id": "MB-Tekelec-Notices-17.10.4",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "17",
+    "clause": "17.10.4",
+    "full_text": "\"A notice shall be effective upon receipt and shall be deemed to have been received: (a) at the time of delivery, if delivered by hand, registered post or courier; (b) at the time of transmission in legible form, if delivered by fax or email.\"",
+    "category": "Notices",
+    "sub_category": "Notice Effectiveness",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Notice effectiveness"
+    ],
+    "tags": [
+      "Notices"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Clauses 17.10.1-17.10.3"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Defines when notices are deemed effective depending on delivery method.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Notices"
+  },
+  {
+    "clause_id": "MB-Tekelec-Invalidity-17.11.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "17",
+    "clause": "17.11.1",
+    "full_text": "\"such provision or part shall to that extent be deemed not to form part of this Agreement but the legality, validity or enforceability of the remainder of this Agreement shall not be affected;\"",
+    "category": "General Provisions",
+    "sub_category": "Severability Clause",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Severability",
+      "invalidity"
+    ],
+    "tags": [
+      "Miscellaneous"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Clause 17.11.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Provides severability of invalid/unenforceable provisions without affecting remainder of Agreement.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "MB-Tekelec-Invalidity-17.11.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "17",
+    "clause": "17.11.2",
+    "full_text": "\"each of the Parties shall use reasonable efforts to agree a replacement provision that is legal, valid and enforceable to achieve so far as possible the intended effect of the illegal, invalid or unenforceable provision.\"",
+    "category": "General Provisions",
+    "sub_category": "Replacement Clause",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Replacement provision"
+    ],
+    "tags": [
+      "Miscellaneous"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Clause 17.11.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Obliges Parties to negotiate replacement of invalid provisions aiming to preserve original intent.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Miscellaneous"
+  },
+  {
+    "clause_id": "MB-Tekelec-Counterparts-17.12",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "17",
+    "clause": "17.12",
+    "full_text": "\"This Agreement may be entered into in any number of counterparts, all of which taken together shall constitute one and the same instrument. Parties may enter into this Agreement by signing any such counterpart.\"",
+    "category": "General Provisions",
+    "sub_category": "Counterparts Clause",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Counterparts",
+      "signing"
+    ],
+    "tags": [
+      "Miscellaneous"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Allows execution of Agreement in multiple counterparts with same legal effect.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Miscellaneous"
+  }
+]

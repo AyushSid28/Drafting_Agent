@@ -1,0 +1,1011 @@
+[
+  {
+    "clause_id": "MB-Tekelec-title",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "[MISSING DATA]",
+    "clause": "Title",
+    "full_text": "SHARE PURCHASE AGREEMENT",
+    "category": "Formalities",
+    "sub_category": "Agreement Title",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Title",
+      "SPA"
+    ],
+    "tags": [
+      "Title"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "0",
+    "clause_family_name": "Preamble"
+  },
+  {
+    "clause_id": "MB-Tekelec-Amend.Intro",
+    "spa_source": "Amendment Agreement",
+    "article": "[MISSING DATA]",
+    "clause": "Introduction",
+    "full_text": "Parties: (1) MVO Consulting B.V., a Netherlands-incorporated company with address in Bergen (“MVO”); (2) mBalance Group B.V., a Netherlands-incorporated company with address in Amsterdam (“mBalance”); referred to individually as “Party” and collectively as “Parties”. Recitals: (A) The MSA dated 16 December 2008; (B) Parties wish to amend Clause 1.7; (C) Schedule A attached with full amended text.",
+    "category": "Preamble",
+    "sub_category": "Parties and Recitals",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Parties",
+      "Recitals"
+    ],
+    "tags": [
+      "Preamble"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Introductory recital and recital statement",
+    "hierarchy_depth": "0",
+    "clause_family_name": "Amendment Agreement"
+  },
+  {
+    "clause_id": "MB-Tekelec-Amend.1.1",
+    "spa_source": "Amendment Agreement",
+    "article": "[MISSING DATA]",
+    "clause": "1.1",
+    "full_text": "Definitions: “Amendment Agreement” means this agreement including schedules; “MSA” means the Management Services Agreement referred to in Recital (A). Reference to clauses and schedules are to those of the MSA unless otherwise explicitly stated.",
+    "category": "Interpretation",
+    "sub_category": "Definitions",
+    "jurisdiction": "",
+    "keywords": [
+      "Definitions"
+    ],
+    "tags": [
+      "Interpretation"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Definitions and reference provisions",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Amendment Agreement"
+  },
+  {
+    "clause_id": "MB-Tekelec-Amend.1.2",
+    "spa_source": "Amendment Agreement",
+    "article": "[MISSING DATA]",
+    "clause": "1.2",
+    "full_text": "Clauses and schedules refer to clauses and schedules of the MSA unless the context requires otherwise.",
+    "category": "Interpretation",
+    "sub_category": "Reference Rule",
+    "jurisdiction": "",
+    "keywords": [
+      "Clause References"
+    ],
+    "tags": [
+      "Interpretation"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 1.1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Reference clause for clauses and schedules",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Amendment Agreement"
+  },
+  {
+    "clause_id": "MB-Tekelec-Amend.2.1",
+    "spa_source": "Amendment Agreement",
+    "article": "[MISSING DATA]",
+    "clause": "2.1",
+    "full_text": "Amended Clause 1.7 of MSA: “MVO may, after consultation with and with consent of mBalance (not to be unreasonably withheld), engage others to assist with the services. Costs included as part of MVO’s direct expenses (clause 2) and invoiced per clause 3.”",
+    "category": "Amendments",
+    "sub_category": "Amendment to Clause 1.7",
+    "jurisdiction": "",
+    "keywords": [
+      "Amendment",
+      "Subcontracting"
+    ],
+    "tags": [
+      "Amendments"
+    ],
+    "definitions_used": [
+      "MSA Clause 1.7"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Text of revised Clause 1.7",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Amendment Agreement"
+  },
+  {
+    "clause_id": "MB-Tekelec-Amend.3.1",
+    "spa_source": "Amendment Agreement",
+    "article": "[MISSING DATA]",
+    "clause": "3.1",
+    "full_text": "Clauses 13 (Governing Law and Jurisdiction) and 15 (Notices) of the MSA apply mutatis mutandis to this Amendment Agreement as if expressly set forth herein.",
+    "category": "General Provisions",
+    "sub_category": "Incorporation of MSA clauses",
+    "jurisdiction": "",
+    "keywords": [
+      "Governing Law",
+      "Notices"
+    ],
+    "tags": [
+      "General Provisions"
+    ],
+    "definitions_used": [
+      "MSA Clauses 13",
+      "15"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Incorporation of key MSA general provisions",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Amendment Agreement"
+  },
+  {
+    "clause_id": "MB-Tekelec-Amend.3.2",
+    "spa_source": "Amendment Agreement",
+    "article": "[MISSING DATA]",
+    "clause": "3.2",
+    "full_text": "Except as amended and supplemented by this Amendment Agreement, the MSA shall continue in full force and effect.",
+    "category": "General Provisions",
+    "sub_category": "Continuity",
+    "jurisdiction": "",
+    "keywords": [
+      "Continuity"
+    ],
+    "tags": [
+      "General Provisions"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Continuation of existing MSA outside amendments",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Amendment Agreement"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.Intro",
+    "spa_source": "Management Services Agreement",
+    "article": "[MISSING DATA]",
+    "clause": "Introduction",
+    "full_text": "Parties: (1) Nooren Consulting B.V. (“Nooren”), a Netherlands private limited liability company with offices at Nigtevecht, represented by Mr. Eloy Johan Lambertus Nooren; and (2) mBalance Group B.V. (“mBalance”), a Netherlands private limited liability company with offices at Amsterdam, represented by Mr. Johannes Marinus van Ouwerkerk, Chief Executive Officer. Collectively called “Parties”.",
+    "category": "Preamble",
+    "sub_category": "Parties & Background",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Parties",
+      "Representatives"
+    ],
+    "tags": [
+      "Parties"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Identification and recital of contracting parties",
+    "hierarchy_depth": "0",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-Amend.Intro",
+    "spa_source": "Amendment Agreement",
+    "article": "[MISSING DATA]",
+    "clause": "Intro",
+    "full_text": "The undersigned: (1) Nooren Consulting B.V., a private company with limited liability incorporated in the Netherlands, with corporate seat in Nigtevecht and address Burgemeester Passtoorsstraat 58, 4835 KG Breda (“Nooren”); and (2) mBalance Group B.V., a limited liability company incorporated in the Netherlands, with corporate seat in Amsterdam and address Paasheuvelweg 22b, 1105 BJ Amsterdam Zuidoost (“mBalance”). Parties referred to individually as “Party” and collectively as “Parties”.",
+    "category": "Parties and Identifiers",
+    "sub_category": "Parties",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Parties",
+      "Addresses"
+    ],
+    "tags": [
+      "Parties"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Introductory recital and identification",
+    "hierarchy_depth": "0",
+    "clause_family_name": "Amendment Agreement"
+  },
+  {
+    "clause_id": "MB-Nooren-Amend.RecitalA",
+    "spa_source": "Amendment Agreement",
+    "article": "[MISSING DATA]",
+    "clause": "Recital A",
+    "full_text": "On 16 December 2008, the Parties entered into a management services agreement (the \"MSA\").",
+    "category": "Background",
+    "sub_category": "Original Agreement",
+    "jurisdiction": "",
+    "keywords": [
+      "Existing Agreement"
+    ],
+    "tags": [
+      "Background"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Reference to original agreement date",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Amendment Agreement"
+  },
+  {
+    "clause_id": "MB-Nooren-Amend.RecitalB",
+    "spa_source": "Amendment Agreement",
+    "article": "[MISSING DATA]",
+    "clause": "Recital B",
+    "full_text": "The Parties wish to amend Clause 1.8 of the MSA such that it reflects the intention of the Parties.",
+    "category": "Background",
+    "sub_category": "Amendment Purpose",
+    "jurisdiction": "",
+    "keywords": [
+      "Amendment Intent"
+    ],
+    "tags": [
+      "Background"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Statement of intent to amend clause 1.8",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Amendment Agreement"
+  },
+  {
+    "clause_id": "MB-Nooren-Amend.RecitalC",
+    "spa_source": "Amendment Agreement",
+    "article": "[MISSING DATA]",
+    "clause": "Recital C",
+    "full_text": "The full amended text of the MSA is attached here to as Schedule A.",
+    "category": "Background",
+    "sub_category": "Amendment Attachment",
+    "jurisdiction": "",
+    "keywords": [
+      "Attachment"
+    ],
+    "tags": [
+      "Background"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Attachment of full amended MSA",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Amendment Agreement"
+  },
+  {
+    "clause_id": "STERI-PREAMBLE-PARTIES",
+    "spa_source": "AIGSCPA",
+    "article": "[MISSING DATA]",
+    "clause": "Parties",
+    "full_text": "THIS AGREEMENT is made on 27 February 2006 BETWEEN: THE PARTIES NAMED IN SCHEDULE 1 (hereinafter \"Vendors\") and STERICYCLE INTERNATIONAL LLC (the \"Purchaser\"), principal office at 28161 North Keith Drive, Lakeforest, Illinois. References to the Trust shall include the Trustees acting as required. Reference is made to Article 1 for certain defined terms.",
+    "category": "Formalities",
+    "sub_category": "Parties/Intro",
+    "jurisdiction": "US",
+    "keywords": [
+      "parties",
+      "vendors",
+      "purchaser"
+    ],
+    "tags": [
+      "Parties"
+    ],
+    "definitions_used": [
+      "Vendors",
+      "Purchaser"
+    ],
+    "related_clauses": [
+      "Schedule 1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Standard party identification",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Preamble"
+  },
+  {
+    "clause_id": "STERI-RECITAL-A",
+    "spa_source": "AIGSCPA",
+    "article": "[MISSING DATA]",
+    "clause": "Recital A",
+    "full_text": "The Sterile Technologies Group Limited (the \"Company\") is a private company limited by shares, incorporated in Ireland on 26 November 1998 (reg no. 297176), with authorized share capital €27,700,000 divided into 10,000,000 Ordinary Shares (€1.27 each), 10,000,000 \"A\" Cumulative Redeemable Preference Shares (€1 each), and 5,000,000 \"B\" 10% Cumulative Redeemable Preference Shares (€1 each), with respective issued fully paid shares as stated.",
+    "category": "Background",
+    "sub_category": "Company Description",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "company",
+      "shares",
+      "capital structure"
+    ],
+    "tags": [
+      "CompanyDesc"
+    ],
+    "definitions_used": [
+      "Company",
+      "Shares"
+    ],
+    "related_clauses": [
+      "Schedule 1",
+      "4"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Describes Company & capital",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Background/Recitals"
+  },
+  {
+    "clause_id": "STERI-RECITAL-B",
+    "spa_source": "AIGSCPA",
+    "article": "[MISSING DATA]",
+    "clause": "Recital B",
+    "full_text": "The Vendors collectively are the registered owners of the entire issued share capital of the Company in the proportions set out in Schedule 1, shares registered accordingly.",
+    "category": "Background",
+    "sub_category": "Ownership Structure",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "vendors",
+      "share capital",
+      "ownership"
+    ],
+    "tags": [
+      "Vendors"
+    ],
+    "definitions_used": [
+      "Vendors",
+      "Shares"
+    ],
+    "related_clauses": [
+      "Schedule 1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Ownership details",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Background/Recitals"
+  },
+  {
+    "clause_id": "STERI-RECITAL-C",
+    "spa_source": "AIGSCPA",
+    "article": "[MISSING DATA]",
+    "clause": "Recital C",
+    "full_text": "The Purchaser has agreed to purchase, and the Vendors have agreed to sell, the entire issued share capital of the Company upon and subject to the terms and conditions in this Agreement.",
+    "category": "Background",
+    "sub_category": "Transaction Agreement",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "purchaser",
+      "purchase",
+      "sale",
+      "share capital"
+    ],
+    "tags": [
+      "Transaction"
+    ],
+    "definitions_used": [
+      "Purchaser",
+      "Vendors"
+    ],
+    "related_clauses": [
+      "Schedule 1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Expresses agreement to sell",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Background/Recitals"
+  },
+  {
+    "clause_id": "STERI-RECITAL-D",
+    "spa_source": "AIGSCPA",
+    "article": "[MISSING DATA]",
+    "clause": "Recital D",
+    "full_text": "The companies listed in Part II of Schedule 4 are subsidiaries of the Company (the \"Subsidiaries\").",
+    "category": "Background",
+    "sub_category": "Subsidiaries",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "subsidiaries",
+      "Schedule 4"
+    ],
+    "tags": [
+      "Subsidiaries"
+    ],
+    "definitions_used": [
+      "Schedule 4"
+    ],
+    "related_clauses": [
+      "Schedule 4"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Definition of subsidiaries",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Background/Recitals"
+  },
+  {
+    "clause_id": "AIGSCPA-AGREEMENT-TERM",
+    "spa_source": "AIGSCPA",
+    "article": "[MISSING DATA]",
+    "clause": "Agreed",
+    "full_text": "IT IS AGREED that in consideration of the mutual covenants, conditions, agreements, warranties and payments set out or as provided in this Agreement, the parties covenant with each other in the terms set out in this Agreement.",
+    "category": "Formalities",
+    "sub_category": "Mutual Covenant",
+    "jurisdiction": "US/Ireland",
+    "keywords": [
+      "mutual covenants",
+      "agreement"
+    ],
+    "tags": [
+      "MutualCovenant"
+    ],
+    "definitions_used": [
+      "Vendors",
+      "Purchaser"
+    ],
+    "related_clauses": [
+      "All clauses"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Foundation clause of agreement",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Preamble"
+  },
+  {
+    "clause_id": "Clause ID",
+    "spa_source": "SPA Source",
+    "article": "[MISSING DATA]",
+    "clause": "Clause #",
+    "full_text": "Full Text",
+    "category": "Category",
+    "sub_category": "Sub-Category",
+    "jurisdiction": "Jurisdiction",
+    "keywords": [
+      "Keywords"
+    ],
+    "tags": [
+      "Tags"
+    ],
+    "definitions_used": [
+      "Definitions Used"
+    ],
+    "related_clauses": [
+      "Related Clauses"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Notes",
+    "hierarchy_depth": "Hierarchy Depth",
+    "clause_family_name": "Clause Family Name"
+  },
+  {
+    "clause_id": "SIPA-PREAMBLE",
+    "spa_source": "SIPA",
+    "article": "[MISSING DATA]",
+    "clause": "Preamble",
+    "full_text": "THIS SHARE PURCHASE AGREEMENT (the “Agreement”) is made as of March 31, 2009, by and between DAX Partners, LP, a limited partnership organized under the laws of the Cayman Islands (the “Purchaser”), and Selectica, Inc., a Delaware corporation (the “Seller”). ... The Seller is the beneficial owner of all of the outstanding shares (the “Shares”) of capital stock of Selectica India Pvt. Ltd., a company organized under the laws of India (the “Company”). ... This Agreement contemplates the sale by the Seller to the Purchaser of the Shares.",
+    "category": "Formalities",
+    "sub_category": "Preamble",
+    "jurisdiction": "Cayman Islands/US",
+    "keywords": [
+      "parties",
+      "preamble",
+      "context"
+    ],
+    "tags": [
+      "Parties",
+      "Preamble"
+    ],
+    "definitions_used": [
+      "Purchaser",
+      "Seller",
+      "Company"
+    ],
+    "related_clauses": [
+      "Exhibit A"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Preamble"
+  },
+  {
+    "clause_id": "Clause ID",
+    "spa_source": "SPA Source",
+    "article": "[MISSING DATA]",
+    "clause": "Clause #",
+    "full_text": "Full Text",
+    "category": "Category",
+    "sub_category": "Sub-Category",
+    "jurisdiction": "Jurisdiction",
+    "keywords": [
+      "Keywords"
+    ],
+    "tags": [
+      "Tags"
+    ],
+    "definitions_used": [
+      "Definitions Used"
+    ],
+    "related_clauses": [
+      "Related Clauses"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Notes",
+    "hierarchy_depth": "Hierarchy Depth",
+    "clause_family_name": "Clause Family Name"
+  },
+  {
+    "clause_id": "STERI-PREAMBLE-PARTIES",
+    "spa_source": "AIGSCPA",
+    "article": "[MISSING DATA]",
+    "clause": "Parties",
+    "full_text": "THIS AGREEMENT is made on 27 February 2006 BETWEEN: THE PARTIES NAMED IN SCHEDULE 1 (hereinafter \"Vendors\") and STERICYCLE INTERNATIONAL LLC (the \"Purchaser\"), principal office at 28161 North Keith Drive, Lakeforest, Illinois. References to the Trust shall include the Trustees acting as required. Reference is made to Article 1 for certain defined terms.",
+    "category": "Formalities",
+    "sub_category": "Parties/Intro",
+    "jurisdiction": "US",
+    "keywords": [
+      "parties",
+      "vendors",
+      "purchaser"
+    ],
+    "tags": [
+      "Parties"
+    ],
+    "definitions_used": [
+      "Vendors",
+      "Purchaser"
+    ],
+    "related_clauses": [
+      "Schedule 1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Standard party identification",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Preamble"
+  },
+  {
+    "clause_id": "STERI-RECITAL-A",
+    "spa_source": "AIGSCPA",
+    "article": "[MISSING DATA]",
+    "clause": "Recital A",
+    "full_text": "The Sterile Technologies Group Limited (the \"Company\") is a private company limited by shares, incorporated in Ireland on 26 November 1998 (reg no. 297176), with authorized share capital €27,700,000 divided into 10,000,000 Ordinary Shares (€1.27 each), 10,000,000 \"A\" Cumulative Redeemable Preference Shares (€1 each), and 5,000,000 \"B\" 10% Cumulative Redeemable Preference Shares (€1 each), with respective issued fully paid shares as stated.",
+    "category": "Background",
+    "sub_category": "Company Description",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "company",
+      "shares",
+      "capital structure"
+    ],
+    "tags": [
+      "CompanyDesc"
+    ],
+    "definitions_used": [
+      "Company",
+      "Shares"
+    ],
+    "related_clauses": [
+      "Schedule 1",
+      "4"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Describes Company & capital",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Background/Recitals"
+  },
+  {
+    "clause_id": "STERI-RECITAL-B",
+    "spa_source": "AIGSCPA",
+    "article": "[MISSING DATA]",
+    "clause": "Recital B",
+    "full_text": "The Vendors collectively are the registered owners of the entire issued share capital of the Company in the proportions set out in Schedule 1, shares registered accordingly.",
+    "category": "Background",
+    "sub_category": "Ownership Structure",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "vendors",
+      "share capital",
+      "ownership"
+    ],
+    "tags": [
+      "Vendors"
+    ],
+    "definitions_used": [
+      "Vendors",
+      "Shares"
+    ],
+    "related_clauses": [
+      "Schedule 1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Ownership details",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Background/Recitals"
+  },
+  {
+    "clause_id": "STERI-RECITAL-C",
+    "spa_source": "AIGSCPA",
+    "article": "[MISSING DATA]",
+    "clause": "Recital C",
+    "full_text": "The Purchaser has agreed to purchase, and the Vendors have agreed to sell, the entire issued share capital of the Company upon and subject to the terms and conditions in this Agreement.",
+    "category": "Background",
+    "sub_category": "Transaction Agreement",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "purchaser",
+      "purchase",
+      "sale",
+      "share capital"
+    ],
+    "tags": [
+      "Transaction"
+    ],
+    "definitions_used": [
+      "Purchaser",
+      "Vendors"
+    ],
+    "related_clauses": [
+      "Schedule 1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Expresses agreement to sell",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Background/Recitals"
+  },
+  {
+    "clause_id": "STERI-RECITAL-D",
+    "spa_source": "AIGSCPA",
+    "article": "[MISSING DATA]",
+    "clause": "Recital D",
+    "full_text": "The companies listed in Part II of Schedule 4 are subsidiaries of the Company (the \"Subsidiaries\").",
+    "category": "Background",
+    "sub_category": "Subsidiaries",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "subsidiaries",
+      "Schedule 4"
+    ],
+    "tags": [
+      "Subsidiaries"
+    ],
+    "definitions_used": [
+      "Schedule 4"
+    ],
+    "related_clauses": [
+      "Schedule 4"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Definition of subsidiaries",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Background/Recitals"
+  },
+  {
+    "clause_id": "AIGSCPA-AGREEMENT-TERM",
+    "spa_source": "AIGSCPA",
+    "article": "[MISSING DATA]",
+    "clause": "Agreed",
+    "full_text": "IT IS AGREED that in consideration of the mutual covenants, conditions, agreements, warranties and payments set out or as provided in this Agreement, the parties covenant with each other in the terms set out in this Agreement.",
+    "category": "Formalities",
+    "sub_category": "Mutual Covenant",
+    "jurisdiction": "US/Ireland",
+    "keywords": [
+      "mutual covenants",
+      "agreement"
+    ],
+    "tags": [
+      "MutualCovenant"
+    ],
+    "definitions_used": [
+      "Vendors",
+      "Purchaser"
+    ],
+    "related_clauses": [
+      "All clauses"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Foundation clause of agreement",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Preamble"
+  },
+  {
+    "clause_id": "Clause ID",
+    "spa_source": "SPA Source",
+    "article": "[MISSING DATA]",
+    "clause": "Clause #",
+    "full_text": "Full Text",
+    "category": "Category",
+    "sub_category": "Sub-Category",
+    "jurisdiction": "Jurisdiction",
+    "keywords": [
+      "Keywords"
+    ],
+    "tags": [
+      "Tags"
+    ],
+    "definitions_used": [
+      "Definitions Used"
+    ],
+    "related_clauses": [
+      "Related Clauses"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Notes",
+    "hierarchy_depth": "Hierarchy Depth",
+    "clause_family_name": "Clause Family Name"
+  },
+  {
+    "clause_id": "SPSPA-TITLE",
+    "spa_source": "SPSPA",
+    "article": "[MISSING DATA]",
+    "clause": "Title",
+    "full_text": "SENIOR PREFERRED STOCK PURCHASE AGREEMENT",
+    "category": "Formalities",
+    "sub_category": "Agreement Title",
+    "jurisdiction": "US",
+    "keywords": [
+      "Title",
+      "SPSPA"
+    ],
+    "tags": [
+      "Title"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "0",
+    "clause_family_name": "Preamble"
+  },
+  {
+    "clause_id": "SPSPA-PREAMBLE",
+    "spa_source": "SPSPA",
+    "article": "[MISSING DATA]",
+    "clause": "Preamble",
+    "full_text": "SENIOR PREFERRED STOCK PURCHASE AGREEMENT (this “Agreement”) dated as of September 7, 2008, between the UNITED STATES DEPARTMENT OF THE TREASURY (“Purchaser”) and FEDERAL NATIONAL MORTGAGE ASSOCIATION (“Seller”), acting through the Federal Housing Finance Agency (the “Agency”) as its duly appointed conservator (the Agency in such capacity, “Conservator”). Reference is made to Article 1 below for the meaning of capitalized terms used herein without definition.",
+    "category": "Formalities",
+    "sub_category": "Parties/Intro",
+    "jurisdiction": "US",
+    "keywords": [
+      "parties",
+      "effective date",
+      "agency",
+      "FHFA"
+    ],
+    "tags": [
+      "Preamble"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Preamble"
+  },
+  {
+    "clause_id": "SPSPA-RECITALS-A",
+    "spa_source": "SPSPA",
+    "article": "[MISSING DATA]",
+    "clause": "RecitalA",
+    "full_text": "A. The Agency has been duly appointed as Conservator for Seller pursuant to Section 1367(a) of the Federal Housing Enterprises Financial Safety and Soundness Act of 1992 (as amended, the “FHE Act”). Conservator has determined that entry into this Agreement is (i) necessary to put Seller in a sound and solvent condition; (ii) appropriate to carry on the business of Seller and preserve and conserve the assets and property of Seller; and (iii) otherwise consistent with its powers, authorities and responsibilities.",
+    "category": "Formalities",
+    "sub_category": "Background",
+    "jurisdiction": "US",
+    "keywords": [
+      "conservator",
+      "FHE Act",
+      "FHFA",
+      "condition"
+    ],
+    "tags": [
+      "Recital"
+    ],
+    "definitions_used": [
+      "FHE Act"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Background/Recitals"
+  },
+  {
+    "clause_id": "SPSPA-RECITALS-B",
+    "spa_source": "SPSPA",
+    "article": "[MISSING DATA]",
+    "clause": "RecitalB",
+    "full_text": "B. Purchaser is authorized to purchase obligations and other securities issued by Seller pursuant to Section 304(g) of the Federal National Mortgage Association Charter Act, as amended (the “Charter Act”). The Secretary of the Treasury has determined, after taking into consideration the matters set forth in Section 304(g)(1)(C) of the Charter Act, that the purchases contemplated herein are necessary to (i) provide stability to the financial markets; (ii) prevent disruptions in the availability of mortgage finance; and (iii) protect the taxpayer.",
+    "category": "Formalities",
+    "sub_category": "Background",
+    "jurisdiction": "US",
+    "keywords": [
+      "authority",
+      "Charter Act",
+      "Treasury"
+    ],
+    "tags": [
+      "Recital"
+    ],
+    "definitions_used": [
+      "Charter Act"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Background/Recitals"
+  },
+  {
+    "clause_id": "SPSPA-AGREEMENT",
+    "spa_source": "SPSPA",
+    "article": "[MISSING DATA]",
+    "clause": "Agreement",
+    "full_text": "THEREFORE, the parties hereto agree as follows:",
+    "category": "Formalities",
+    "sub_category": "Transition",
+    "jurisdiction": "US",
+    "keywords": [
+      "agreement",
+      "transition",
+      "operative"
+    ],
+    "tags": [
+      "AgreementOp"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Preamble"
+  },
+  {
+    "clause_id": "AIGSCPA-TITLE",
+    "spa_source": "AIGSCPA",
+    "article": "[MISSING DATA]",
+    "clause": "Title",
+    "full_text": "SERIES C PERPETUAL, CONVERTIBLE, PARTICIPATING PREFERRED STOCK PURCHASE AGREEMENT",
+    "category": "Formalities",
+    "sub_category": "Agreement Title",
+    "jurisdiction": "US",
+    "keywords": [
+      "Title",
+      "Series C Preferred"
+    ],
+    "tags": [
+      "Title"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "2025-07-21 00:00:00",
+    "hierarchy_depth": "",
+    "clause_family_name": "0"
+  },
+  {
+    "clause_id": "AIGSCPA-PREAMBLE-PARTIES",
+    "spa_source": "AIGSCPA",
+    "article": "[MISSING DATA]",
+    "clause": "Preamble",
+    "full_text": "SERIES C...Stock Purchase Agreement (this “Agreement”), dated as of March 1, 2009, between AIG CREDIT FACILITY TRUST, a trust established for the sole benefit of the United States Treasury (the “Trust”), and AMERICAN INTERNATIONAL GROUP, INC., a Delaware corporation (the “Company”). In this Agreement, references to the Trust shall include the Trustees acting in their capacities as such trustees as the context may require. Reference is made to Article 1 below for the meaning of certain capitalized terms used herein.",
+    "category": "Formalities",
+    "sub_category": "Parties/Intro",
+    "jurisdiction": "US",
+    "keywords": [
+      "parties",
+      "AIG",
+      "Trust",
+      "Treasury"
+    ],
+    "tags": [
+      "Preamble"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "2025-07-21 00:00:00",
+    "hierarchy_depth": "",
+    "clause_family_name": "1"
+  },
+  {
+    "clause_id": "AIGSCPA-RECITAL-A",
+    "spa_source": "AIGSCPA",
+    "article": "[MISSING DATA]",
+    "clause": "RecitalA",
+    "full_text": "Pursuant to Section 13(3) of the Federal Reserve Act, 12 U.S.C. § 343, the Board of Governors of the Federal Reserve System determined that unusual and exigent circumstances existed both with respect to the financial condition of the Company and its likely impact on the nation’s economic stability, and the stability of the nation’s financial and banking systems, and authorized the Federal Reserve Bank of New York (the “FRBNY”), subject to certain conditions, to extend credit to the Company pursuant to a credit agreement, dated as of September 22, 2008, between the Company and the FRBNY (as amended from time to time, the “Credit Agreement”).",
+    "category": "Formalities",
+    "sub_category": "Background",
+    "jurisdiction": "US",
+    "keywords": [
+      "Federal Reserve",
+      "Section 13(3)",
+      "FRBNY",
+      "Credit"
+    ],
+    "tags": [
+      "Recital"
+    ],
+    "definitions_used": [
+      "Federal Reserve Act",
+      "Credit Agreement"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Background/Recitals"
+  },
+  {
+    "clause_id": "AIGSCPA-RECITAL-B",
+    "spa_source": "AIGSCPA",
+    "article": "[MISSING DATA]",
+    "clause": "RecitalB",
+    "full_text": "The Company is obligated under the Credit Agreement to issue the Shares (as defined below) to the Trust for the sole benefit of the United States Treasury, and the issuance of the Shares to the Trust is intended to provide compensation for the assumption of the risks arising from the Credit Agreement and to reduce those risks.",
+    "category": "Formalities",
+    "sub_category": "Background",
+    "jurisdiction": "US",
+    "keywords": [
+      "risk",
+      "Shares",
+      "Credit Agreement",
+      "Treasury"
+    ],
+    "tags": [
+      "Recital"
+    ],
+    "definitions_used": [
+      "Credit Agreement"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Background/Recitals"
+  },
+  {
+    "clause_id": "AIGSCPA-RECITAL-C",
+    "spa_source": "AIGSCPA",
+    "article": "[MISSING DATA]",
+    "clause": "RecitalC",
+    "full_text": "Pursuant to Section 5.11 of the Credit Agreement, the Company and the Trust are entering into this Agreement because the FRBNY has determined that this Agreement is necessary to effect the issuance of the Shares.",
+    "category": "Formalities",
+    "sub_category": "Background",
+    "jurisdiction": "US",
+    "keywords": [
+      "Credit Agreement",
+      "FRBNY",
+      "shares necessary"
+    ],
+    "tags": [
+      "Recital"
+    ],
+    "definitions_used": [
+      "Credit Agreement"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Background/Recitals"
+  },
+  {
+    "clause_id": "AIGSCPA-AGREEMENT",
+    "spa_source": "AIGSCPA",
+    "article": "[MISSING DATA]",
+    "clause": "Agreement",
+    "full_text": "THEREFORE, the parties hereto agree as follows:",
+    "category": "Formalities",
+    "sub_category": "Transition",
+    "jurisdiction": "US",
+    "keywords": [
+      "agreement",
+      "commitment"
+    ],
+    "tags": [
+      "AgreementOp"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "2025-07-21 00:00:00",
+    "hierarchy_depth": "",
+    "clause_family_name": "1"
+  }
+]

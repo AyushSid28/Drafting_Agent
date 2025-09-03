@@ -1,0 +1,2001 @@
+[
+  {
+    "clause_id": "MB-Tekelec-Sale-2.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "2",
+    "clause": "2.1",
+    "full_text": "Sale and Purchase: Subject to the Agreement’s terms and conditions, Seller sells the Shares to Purchaser; Purchaser purchases the Shares.",
+    "category": "Sale & Purchase",
+    "sub_category": "Sale",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "sale",
+      "purchase",
+      "shares"
+    ],
+    "tags": [
+      "Transaction"
+    ],
+    "definitions_used": [
+      "Shares"
+    ],
+    "related_clauses": [
+      "Clause 4"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Core transactional clause defining sale and purchase obligations.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Sale and Purchase"
+  },
+  {
+    "clause_id": "MB-Tekelec-Transfer-2.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "2",
+    "clause": "2.2",
+    "full_text": "Transfer: At Closing, Seller shall transfer the Shares to Purchaser in accordance with Clause 4.",
+    "category": "Sale & Purchase",
+    "sub_category": "Transfer",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "transfer",
+      "shares",
+      "Closing"
+    ],
+    "tags": [
+      "Transaction"
+    ],
+    "definitions_used": [
+      "Shares",
+      "Clause 4"
+    ],
+    "related_clauses": [
+      "Clause 4"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Establishes Shares transfer obligation fixed at Closing per Clause 4 procedural details.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Sale and Purchase"
+  },
+  {
+    "clause_id": "MB-Nooren-Amend.2.1",
+    "spa_source": "Amendment Agreement",
+    "article": "2",
+    "clause": "2.1",
+    "full_text": "Amended Clause 1.8 of the MSA: “Nooren may, after consultation with and the consent of mBalance (such consent not to be unreasonably withheld), engage other firms or persons to assist it in the performance of any of the services described above or to perform all or any part of such services. The costs of securing such services shall be included as part of Nooren’s total direct expenses pursuant to clause 2 hereof and shall be invoice to mBalance pursuant to the procedures set forth in clause 3 hereof.”",
+    "category": "Amendments",
+    "sub_category": "Amendment Clause",
+    "jurisdiction": "",
+    "keywords": [
+      "Clause Amendment"
+    ],
+    "tags": [
+      "Amendments"
+    ],
+    "definitions_used": [
+      "MSA Clause 1.8"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Full text of amended clause",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Amendment Agreement"
+  },
+  {
+    "clause_id": "STERI-2.1(a)-PurchaseSale",
+    "spa_source": "Stericycle SPA",
+    "article": "2",
+    "clause": "2.1(a)",
+    "full_text": "The Vendors shall sell and the Purchaser shall purchase the legal and beneficial title in the Shares with effect from Completion, free from any Encumbrance and together with all accrued benefits and rights, for the consideration referred to in Clauses 2.2(a) and 2.4 payable as specified in Section 2.0.",
+    "category": "Transaction",
+    "sub_category": "Purchase and Sale",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "sale",
+      "purchase",
+      "shares",
+      "completion"
+    ],
+    "tags": [
+      "PurchaseSale"
+    ],
+    "definitions_used": [
+      "Vendors",
+      "Purchaser",
+      "Shares"
+    ],
+    "related_clauses": [
+      "2.2(a)",
+      "2.4"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Core transaction obligation",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Share Purchase and Sale"
+  },
+  {
+    "clause_id": "STERI-2.1(b)-AllOrNone",
+    "spa_source": "Stericycle SPA",
+    "article": "2",
+    "clause": "2.1(b)",
+    "full_text": "The parties shall not be obliged to complete sale and purchase of any Shares unless sale and purchase of all Shares is completed simultaneously.",
+    "category": "Transaction",
+    "sub_category": "All-or-None Clause",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "completion",
+      "all-or-none"
+    ],
+    "tags": [
+      "AllOrNone"
+    ],
+    "definitions_used": [
+      "Shares"
+    ],
+    "related_clauses": [
+      "2.1(a)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Completion condition",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Share Purchase and Sale"
+  },
+  {
+    "clause_id": "STERI-2.2(a)-CompletionPayment",
+    "spa_source": "Stericycle SPA",
+    "article": "2",
+    "clause": "2.2(a)",
+    "full_text": "Consideration payable in cash on Completion for Shares shall be €108,995,000 less Target Net Debt (“Completion Payment”), subject to adjustment under Clause 2.4.",
+    "category": "Consideration",
+    "sub_category": "Payment Amount",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "consideration",
+      "payment",
+      "target debt"
+    ],
+    "tags": [
+      "CompletionPayment"
+    ],
+    "definitions_used": [
+      "Target Net Debt",
+      "Clause 2.4"
+    ],
+    "related_clauses": [
+      "2.4"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Base payment and adjustment principle",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Share Purchase and Sale"
+  },
+  {
+    "clause_id": "STERI-2.2(b)-EscrowPayment",
+    "spa_source": "Stericycle SPA",
+    "article": "2",
+    "clause": "2.2(b)",
+    "full_text": "On Completion, Purchaser pays Completion Payment to Vendors’ Solicitors, authorized to pay €2,000,000 (“Retained Amount”) into Escrow Account per Schedule 6 for holding and release.",
+    "category": "Consideration",
+    "sub_category": "Payment Structure",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "escrow",
+      "retained amount",
+      "payment"
+    ],
+    "tags": [
+      "EscrowPayment"
+    ],
+    "definitions_used": [
+      "Vendors’ Solicitors",
+      "Escrow Account"
+    ],
+    "related_clauses": [
+      "Schedule 6"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Retained funds and escrow instructions",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Share Purchase and Sale"
+  },
+  {
+    "clause_id": "STERI-2.2(c)-PaymentReceipt",
+    "spa_source": "Stericycle SPA",
+    "article": "2",
+    "clause": "2.2(c)",
+    "full_text": "Receipt by Vendors’ Solicitors of Initial Consideration (including Clause 2.4(a) adjustments) sufficient evidence of payment and a good discharge to Purchaser; Vendors’ Solicitors may rely on Vendors’ Representative’s instructions for distribution.",
+    "category": "Consideration",
+    "sub_category": "Payment Receipt",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "receipt",
+      "payment discharge"
+    ],
+    "tags": [
+      "PaymentReceipt"
+    ],
+    "definitions_used": [
+      "Initial Consideration",
+      "Vendors’ Representative"
+    ],
+    "related_clauses": [
+      "2.2(a)",
+      "Vendors’ Representative"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Payment receipt and discharge rules",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Share Purchase and Sale"
+  },
+  {
+    "clause_id": "STERI-2.3-ActualNetDebtDetermination",
+    "spa_source": "Stericycle SPA",
+    "article": "2",
+    "clause": "2.3",
+    "full_text": "Parties shall use reasonable endeavours to procure determination of Actual Net Debt per Schedule 5.",
+    "category": "Transaction",
+    "sub_category": "Financial Determination",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "actual net debt",
+      "schedule 5"
+    ],
+    "tags": [
+      "ActualNetDebtDetermination"
+    ],
+    "definitions_used": [
+      "Schedule 5"
+    ],
+    "related_clauses": [
+      "2.4"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Critical financial determination process",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Share Purchase and Sale"
+  },
+  {
+    "clause_id": "STERI-2.4(a)-AdjustmentIncrease",
+    "spa_source": "Stericycle SPA",
+    "article": "2",
+    "clause": "2.4(a)",
+    "full_text": "If Actual Net Debt < Target Net Debt, Consideration increases by Shortfall; Purchaser pays Shortfall to Ordinary Shareholders (direct or via Vendors’ Solicitors); Retained Amount paid from Escrow to Ordinary Shareholders pro-rata per Ordinary Pro-Rata Proportions subject to Claims per Schedule 6.",
+    "category": "Consideration",
+    "sub_category": "Adjustment - Increase",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "net debt",
+      "shortfall",
+      "escrow"
+    ],
+    "tags": [
+      "AdjustmentIncrease"
+    ],
+    "definitions_used": [
+      "Actual Net Debt",
+      "Target Net Debt",
+      "Schedule 6"
+    ],
+    "related_clauses": [
+      "2.2(b)",
+      "Schedule 6"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Payment increase on shortfall",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Share Purchase and Sale"
+  },
+  {
+    "clause_id": "STERI-2.4(b)(i)-AdjustmentDecreasePartial",
+    "spa_source": "Stericycle SPA",
+    "article": "2",
+    "clause": "2.4(b)(i)",
+    "full_text": "If Actual Net Debt > Target Net Debt and Excess < Retained Amount, Retained Amount reduced by Excess; Excess paid from Escrow to Purchaser; remainder paid to Ordinary Shareholders pro-rata relative to Ordinary Pro-Rata Proportions subject to Claims per Schedule 6.",
+    "category": "Consideration",
+    "sub_category": "Adjustment - Decrease",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "net debt",
+      "excess",
+      "escrow refund"
+    ],
+    "tags": [
+      "AdjustmentDecreasePartial"
+    ],
+    "definitions_used": [
+      "Actual Net Debt",
+      "Excess",
+      "Schedule 6"
+    ],
+    "related_clauses": [
+      "2.2(b)",
+      "Schedule 6"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Partial deduction adjustment",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Share Purchase and Sale"
+  },
+  {
+    "clause_id": "STERI-2.4(b)(ii)-AdjustmentDecreaseFull",
+    "spa_source": "Stericycle SPA",
+    "article": "2",
+    "clause": "2.4(b)(ii)",
+    "full_text": "If Excess > Retained Amount, Retained Amount paid from Escrow to Purchaser; additionally Vendors pay Purchaser pro-rata portion of difference between Retained Amount and Excess by way of refund.",
+    "category": "Consideration",
+    "sub_category": "Adjustment - Decrease",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "net debt",
+      "excess",
+      "vendor refund"
+    ],
+    "tags": [
+      "AdjustmentDecreaseFull"
+    ],
+    "definitions_used": [
+      "Excess",
+      "Retained Amount",
+      "Vendors"
+    ],
+    "related_clauses": [
+      "2.2(b)",
+      "Schedule 6"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Full deduction adjustment and refund",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Share Purchase and Sale"
+  },
+  {
+    "clause_id": "STERI-2.4(c)-AdjustmentPaymentTiming",
+    "spa_source": "Stericycle SPA",
+    "article": "2",
+    "clause": "2.4(c)",
+    "full_text": "Any payment pursuant to Clause 2.4 shall be made within 7 Business Days of Actual Net Debt determination.",
+    "category": "Consideration",
+    "sub_category": "Payment Timing",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "payment timing",
+      "business days"
+    ],
+    "tags": [
+      "AdjustmentPaymentTiming"
+    ],
+    "definitions_used": [
+      "Actual Net Debt",
+      "Clause 2.4"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Timing of adjustment payments",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Share Purchase and Sale"
+  },
+  {
+    "clause_id": "STERI-2.5-NoDividendPayment",
+    "spa_source": "Stericycle SPA",
+    "article": "2",
+    "clause": "2.5",
+    "full_text": "For avoidance, payment of all Consideration in accordance with Section 2.0 fully discharges Purchaser’s obligations to Vendors for Shares. Vendors waive any entitlement to dividends (declared or not) accrued on the Shares in favour of Purchaser and Company.",
+    "category": "Transaction",
+    "sub_category": "Dividend Waiver",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "dividend",
+      "waiver",
+      "consideration"
+    ],
+    "tags": [
+      "NoDividendPayment"
+    ],
+    "definitions_used": [
+      "Consideration",
+      "Vendors",
+      "Purchaser"
+    ],
+    "related_clauses": [
+      "Section 2.0"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Vendors waive dividend rights post-sale",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Share Purchase and Sale"
+  },
+  {
+    "clause_id": "PSA-Art2-2.1",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "2",
+    "clause": "2.1",
+    "full_text": "Seller will sell and assign, and Buyer will purchase and accept, the Assets, effective as of the Effective Time and on the Closing Date, subject to all terms and conditions of the Agreement.",
+    "category": "Transfer",
+    "sub_category": "Sale & Assignment",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "sale",
+      "transfer",
+      "assets",
+      "closing"
+    ],
+    "tags": [
+      "Transfer"
+    ],
+    "definitions_used": [
+      "Assets",
+      "Effective Time",
+      "Closing Date"
+    ],
+    "related_clauses": [
+      "Art 1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Main operative conveyance provision.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Transfer"
+  },
+  {
+    "clause_id": "SIPA-2.1a",
+    "spa_source": "SIPA",
+    "article": "2",
+    "clause": "2.1(a)",
+    "full_text": "The Seller is a corporation duly organized, validly existing and in good standing under the Law of the State of Delaware, and has all requisite corporate power and authority to conduct its business as presently conducted.",
+    "category": "Rep/Warranty",
+    "sub_category": "Seller Organization",
+    "jurisdiction": "US-Delaware",
+    "keywords": [
+      "organization",
+      "good standing",
+      "authority"
+    ],
+    "tags": [
+      "SellerOrg"
+    ],
+    "definitions_used": [
+      "Seller"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Reps/Warr"
+  },
+  {
+    "clause_id": "SIPA-2.1b",
+    "spa_source": "SIPA",
+    "article": "2",
+    "clause": "2.1(b)",
+    "full_text": "The Company is duly organized, validly existing and in good standing under the Law of India, and has all requisite corporate power and authority to conduct its business as presently conducted.",
+    "category": "Rep/Warranty",
+    "sub_category": "Target Organization",
+    "jurisdiction": "India",
+    "keywords": [
+      "organization",
+      "good standing",
+      "authority"
+    ],
+    "tags": [
+      "TargetOrg"
+    ],
+    "definitions_used": [
+      "Company"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Reps/Warr"
+  },
+  {
+    "clause_id": "SIPA-2.2",
+    "spa_source": "SIPA",
+    "article": "2",
+    "clause": "2.2",
+    "full_text": "The Seller has all requisite corporate power and authority to execute and deliver this Agreement and to perform its obligations under this Agreement. The execution, delivery and performance of this Agreement and the consummation of the Contemplated Transactions by the Seller have been duly authorized by all necessary action on the part of the Seller. The Seller has duly and validly executed and delivered this Agreement. Assuming the due authorization, execution and delivery of this Agreement by the Purchaser, this Agreement constitutes the valid and binding obligation of the Seller enforceable against the Seller in accordance with its terms, subject to (a) Law of general application relating to bankruptcy, insolvency and the relief of debtors and (b) Law governing specific performance, injunctive relief and other equitable remedies.",
+    "category": "Rep/Warranty",
+    "sub_category": "Authority/Enforceability",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "authority",
+      "enforceability",
+      "good standing"
+    ],
+    "tags": [
+      "AuthorityEnf"
+    ],
+    "definitions_used": [
+      "Seller",
+      "Purchaser"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Reps/Warr"
+  },
+  {
+    "clause_id": "SIPA-2.3",
+    "spa_source": "SIPA",
+    "article": "2",
+    "clause": "2.3",
+    "full_text": "Neither the execution, delivery and performance of this Agreement by the Seller, nor the consummation by the Seller of the Contemplated Transactions, will (a) conflict with or violate (i) the Seller’s certificate of incorporation or bylaws, or (ii) the Company’s memorandum of association, articles of association or similar constituent document, each as amended to date, (b) result in a breach or default under, or create in any Person the right to terminate, cancel, accelerate or modify, or require any notice, consent or waiver under, any Contract of the Seller or the Company, (c) to the best of Seller’s Knowledge, violate any Law or Judgment applicable to the Seller or the Company or (d) require the Seller or the Company to obtain any Governmental Authorization or make any filing with any Governmental Authority except as contemplated by Section 1.5 and 1.6 hereof.",
+    "category": "Rep/Warranty",
+    "sub_category": "No Conflict",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "no conflict",
+      "contracts",
+      "authorities"
+    ],
+    "tags": [
+      "NoConflict"
+    ],
+    "definitions_used": [
+      "Seller",
+      "Company",
+      "Governmental Authority"
+    ],
+    "related_clauses": [
+      "1.5",
+      "1.6"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Reps/Warr"
+  },
+  {
+    "clause_id": "SIPA-2.4a",
+    "spa_source": "SIPA",
+    "article": "2",
+    "clause": "2.4(a)",
+    "full_text": "The authorized capital stock of the Company consists solely of 1,000,000 shares of capital stock, par value 0.10 rupees per share, of which 757,520 shares are issued and outstanding. The Seller is the registered holder of 757,519 of the Shares (the “Registered Shares”). Selectica UK Ltd. (the “Nominee”) is the registered owner of 1 of the Shares (the “Nominee Share”) and holds such Nominee Share on behalf of the Seller. The Seller is the sole beneficial owner of all of the Shares, free and clear of all Encumbrances. Upon payment in full of the Purchase Price, good and valid title to the Shares will pass to the Purchaser, free and clear of any Encumbrances, and with no restrictions on the voting rights or other incidents of record and beneficial ownership of such Shares, except to the extent contemplated by this Agreement. The Shares are duly authorized, validly issued, fully paid and nonassessable. There are no contracts to which either the Seller or any other Person is a party or bound with respect to the voting (including voting trusts or proxies) of the Shares. Other than the Shares, there are no outstanding or authorized options, warrants, rights, agreements or commitments to which the Company is a party or which are binding upon the Company providing for the issuance or redemption of any shares of the Company’s capital stock.",
+    "category": "Rep/Warranty",
+    "sub_category": "Shares Ownership",
+    "jurisdiction": "India",
+    "keywords": [
+      "shares",
+      "capitalization",
+      "title",
+      "encumbrances"
+    ],
+    "tags": [
+      "SharesOwnership"
+    ],
+    "definitions_used": [
+      "Seller",
+      "Company",
+      "Nominee",
+      "Nominee Share",
+      "Purchase Price",
+      "Shares",
+      "Encumbrances"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Reps/Warr"
+  },
+  {
+    "clause_id": "SIPA-2.4b",
+    "spa_source": "SIPA",
+    "article": "2",
+    "clause": "2.4(b)",
+    "full_text": "The Company does not directly or indirectly own any capital stock of, or other equity interests in, any corporation, limited liability company, partnership or any other entity.",
+    "category": "Rep/Warranty",
+    "sub_category": "No Subsidiaries",
+    "jurisdiction": "India",
+    "keywords": [
+      "capitalization",
+      "subsidiaries",
+      "equity"
+    ],
+    "tags": [
+      "NoSubsidiaries"
+    ],
+    "definitions_used": [
+      "Company"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Reps/Warr"
+  },
+  {
+    "clause_id": "SIPA-2.5a",
+    "spa_source": "SIPA",
+    "article": "2",
+    "clause": "2.5(a)",
+    "full_text": "To the Knowledge of the Seller, neither the Seller, nor any member, officer, agent, employee, Affiliate or other Person associated with or acting on behalf of the Seller has (i) provided, or arranged for the provision of, any unlawful contribution, gift, entertainment or other unlawful expense relating to any political party or official thereof or any candidate for public office; (ii) violated any provision of the Foreign Corrupt Practices Act of 1977, as amended, the anti-laundering compliance provisions of the USA PATRIOT Act of 2001, as amended, or any other applicable anti-corruption Laws or regulations; (iii) made any bribe, rebate, payoff, influence payment, kickback or other unlawful payment to any Person (including any representative or employee of any Governmental Authority); or (iv) violated or operated in noncompliance with any export restrictions, anti-boycott regulations or embargo regulations.",
+    "category": "Rep/Warranty",
+    "sub_category": "Compliance/No Illegal Pmt",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "FCPA",
+      "compliance",
+      "anti-corruption"
+    ],
+    "tags": [
+      "Compliance"
+    ],
+    "definitions_used": [
+      "Seller",
+      "Knowledge"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Reps/Warr"
+  },
+  {
+    "clause_id": "SIPA-2.5b",
+    "spa_source": "SIPA",
+    "article": "2",
+    "clause": "2.5(b)",
+    "full_text": "None of the assets and properties of the Company (i) has been acquired by the Company pursuant to a transaction that has involved directly or indirectly an illegal payment to a representative or employee of any Governmental Authority or (ii) represents the proceeds of any illegal activity.",
+    "category": "Rep/Warranty",
+    "sub_category": "Compliance/No Illegal Asset",
+    "jurisdiction": "India",
+    "keywords": [
+      "illegal payments",
+      "compliance"
+    ],
+    "tags": [
+      "NoIllegalAssets"
+    ],
+    "definitions_used": [
+      "Company",
+      "Governmental Authority"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Reps/Warr"
+  },
+  {
+    "clause_id": "SIPA-2.5c",
+    "spa_source": "SIPA",
+    "article": "2",
+    "clause": "2.5(c)",
+    "full_text": "As per the Seller’s books and records, the Seller’s cost basis in the Shares as of the Closing Date is US$2,978,407.",
+    "category": "Rep/Warranty",
+    "sub_category": "Cost Basis",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "cost basis",
+      "purchase history"
+    ],
+    "tags": [
+      "CostBasis"
+    ],
+    "definitions_used": [
+      "Seller",
+      "Shares"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Reps/Warr"
+  },
+  {
+    "clause_id": "SIPA-2.6",
+    "spa_source": "SIPA",
+    "article": "2",
+    "clause": "2.6",
+    "full_text": "As of March 30, 2009, the aggregate value of the Company’s cash and cash equivalents was 221,415,962 rupees (the “March Cash Balance”).",
+    "category": "Rep/Warranty",
+    "sub_category": "Cash Balance",
+    "jurisdiction": "India",
+    "keywords": [
+      "cash",
+      "cash equivalents",
+      "balance"
+    ],
+    "tags": [
+      "CashBalance"
+    ],
+    "definitions_used": [
+      "Company; March Cash Balance"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Reps/Warr"
+  },
+  {
+    "clause_id": "SIPA-2.7",
+    "spa_source": "SIPA",
+    "article": "2",
+    "clause": "2.7",
+    "full_text": "The Seller has no Liability to pay any fees or commissions to any broker, finder or agent with respect to the Contemplated Transactions.",
+    "category": "Rep/Warranty",
+    "sub_category": "Brokers’ Fees",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "broker",
+      "fees",
+      "transaction"
+    ],
+    "tags": [
+      "BrokersFees"
+    ],
+    "definitions_used": [
+      "Seller"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Reps/Warr"
+  },
+  {
+    "clause_id": "SIPA-2.8",
+    "spa_source": "SIPA",
+    "article": "2",
+    "clause": "2.8",
+    "full_text": "During the course of negotiation of this Agreement and prior to the date hereof, Seller has made available to Purchaser any and all information and materials requested by Purchaser and/or Purchaser’s accountants, advisors, attorneys or other representatives in connection with the Purchaser’s evaluation of the Company and the Contemplated Transactions. To the Seller’s Knowledge (after reasonable inquiry and investigation), there are no Liabilities of the Company other than those disclosed to the Purchaser in connection herewith, whether reflected on the books of account of the Company or otherwise (including, for such purpose but without limitation, the March Cash Balance).",
+    "category": "Rep/Warranty",
+    "sub_category": "Disclosure of Liabilities",
+    "jurisdiction": "India",
+    "keywords": [
+      "due diligence",
+      "liabilities",
+      "disclosure"
+    ],
+    "tags": [
+      "DisclosureLiabilities"
+    ],
+    "definitions_used": [
+      "Seller",
+      "Purchaser",
+      "Company",
+      "Liabilities",
+      "March Cash Balance"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Reps/Warr"
+  },
+  {
+    "clause_id": "SIPA-2.9",
+    "spa_source": "SIPA",
+    "article": "2",
+    "clause": "2.9",
+    "full_text": "The representations and warranties set forth in this Article 2 are the only representations and warranties made by the Seller with respect to the Shares, the Seller, the Company or any other matter relating to the Contemplated Transactions.",
+    "category": "Rep/Warranty",
+    "sub_category": "Exclusive Representations",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "exclusive",
+      "limitation",
+      "reps and warranties"
+    ],
+    "tags": [
+      "ExclusiveReps"
+    ],
+    "definitions_used": [
+      "Seller"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Reps/Warr"
+  },
+  {
+    "clause_id": "STERI-2.1(a)-PurchaseSale",
+    "spa_source": "Stericycle SPA",
+    "article": "2",
+    "clause": "2.1(a)",
+    "full_text": "The Vendors shall sell and the Purchaser shall purchase the legal and beneficial title in the Shares with effect from Completion, free from any Encumbrance and together with all accrued benefits and rights, for the consideration referred to in Clauses 2.2(a) and 2.4 payable as specified in Section 2.0.",
+    "category": "Transaction",
+    "sub_category": "Purchase and Sale",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "sale",
+      "purchase",
+      "shares",
+      "completion"
+    ],
+    "tags": [
+      "PurchaseSale"
+    ],
+    "definitions_used": [
+      "Vendors",
+      "Purchaser",
+      "Shares"
+    ],
+    "related_clauses": [
+      "2.2(a)",
+      "2.4"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Core transaction obligation",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Share Purchase and Sale"
+  },
+  {
+    "clause_id": "STERI-2.1(b)-AllOrNone",
+    "spa_source": "Stericycle SPA",
+    "article": "2",
+    "clause": "2.1(b)",
+    "full_text": "The parties shall not be obliged to complete sale and purchase of any Shares unless sale and purchase of all Shares is completed simultaneously.",
+    "category": "Transaction",
+    "sub_category": "All-or-None Clause",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "completion",
+      "all-or-none"
+    ],
+    "tags": [
+      "AllOrNone"
+    ],
+    "definitions_used": [
+      "Shares"
+    ],
+    "related_clauses": [
+      "2.1(a)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Completion condition",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Share Purchase and Sale"
+  },
+  {
+    "clause_id": "STERI-2.2(a)-CompletionPayment",
+    "spa_source": "Stericycle SPA",
+    "article": "2",
+    "clause": "2.2(a)",
+    "full_text": "Consideration payable in cash on Completion for Shares shall be €108,995,000 less Target Net Debt (“Completion Payment”), subject to adjustment under Clause 2.4.",
+    "category": "Consideration",
+    "sub_category": "Payment Amount",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "consideration",
+      "payment",
+      "target debt"
+    ],
+    "tags": [
+      "CompletionPayment"
+    ],
+    "definitions_used": [
+      "Target Net Debt",
+      "Clause 2.4"
+    ],
+    "related_clauses": [
+      "2.4"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Base payment and adjustment principle",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Share Purchase and Sale"
+  },
+  {
+    "clause_id": "STERI-2.2(b)-EscrowPayment",
+    "spa_source": "Stericycle SPA",
+    "article": "2",
+    "clause": "2.2(b)",
+    "full_text": "On Completion, Purchaser pays Completion Payment to Vendors’ Solicitors, authorized to pay €2,000,000 (“Retained Amount”) into Escrow Account per Schedule 6 for holding and release.",
+    "category": "Consideration",
+    "sub_category": "Payment Structure",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "escrow",
+      "retained amount",
+      "payment"
+    ],
+    "tags": [
+      "EscrowPayment"
+    ],
+    "definitions_used": [
+      "Vendors’ Solicitors",
+      "Escrow Account"
+    ],
+    "related_clauses": [
+      "Schedule 6"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Retained funds and escrow instructions",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Share Purchase and Sale"
+  },
+  {
+    "clause_id": "STERI-2.2(c)-PaymentReceipt",
+    "spa_source": "Stericycle SPA",
+    "article": "2",
+    "clause": "2.2(c)",
+    "full_text": "Receipt by Vendors’ Solicitors of Initial Consideration (including Clause 2.4(a) adjustments) sufficient evidence of payment and a good discharge to Purchaser; Vendors’ Solicitors may rely on Vendors’ Representative’s instructions for distribution.",
+    "category": "Consideration",
+    "sub_category": "Payment Receipt",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "receipt",
+      "payment discharge"
+    ],
+    "tags": [
+      "PaymentReceipt"
+    ],
+    "definitions_used": [
+      "Initial Consideration",
+      "Vendors’ Representative"
+    ],
+    "related_clauses": [
+      "2.2(a)",
+      "Vendors’ Representative"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Payment receipt and discharge rules",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Share Purchase and Sale"
+  },
+  {
+    "clause_id": "STERI-2.3-ActualNetDebtDetermination",
+    "spa_source": "Stericycle SPA",
+    "article": "2",
+    "clause": "2.3",
+    "full_text": "Parties shall use reasonable endeavours to procure determination of Actual Net Debt per Schedule 5.",
+    "category": "Transaction",
+    "sub_category": "Financial Determination",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "actual net debt",
+      "schedule 5"
+    ],
+    "tags": [
+      "ActualNetDebtDetermination"
+    ],
+    "definitions_used": [
+      "Schedule 5"
+    ],
+    "related_clauses": [
+      "2.4"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Critical financial determination process",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Share Purchase and Sale"
+  },
+  {
+    "clause_id": "STERI-2.4(a)-AdjustmentIncrease",
+    "spa_source": "Stericycle SPA",
+    "article": "2",
+    "clause": "2.4(a)",
+    "full_text": "If Actual Net Debt < Target Net Debt, Consideration increases by Shortfall; Purchaser pays Shortfall to Ordinary Shareholders (direct or via Vendors’ Solicitors); Retained Amount paid from Escrow to Ordinary Shareholders pro-rata per Ordinary Pro-Rata Proportions subject to Claims per Schedule 6.",
+    "category": "Consideration",
+    "sub_category": "Adjustment - Increase",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "net debt",
+      "shortfall",
+      "escrow"
+    ],
+    "tags": [
+      "AdjustmentIncrease"
+    ],
+    "definitions_used": [
+      "Actual Net Debt",
+      "Target Net Debt",
+      "Schedule 6"
+    ],
+    "related_clauses": [
+      "2.2(b)",
+      "Schedule 6"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Payment increase on shortfall",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Share Purchase and Sale"
+  },
+  {
+    "clause_id": "STERI-2.4(b)(i)-AdjustmentDecreasePartial",
+    "spa_source": "Stericycle SPA",
+    "article": "2",
+    "clause": "2.4(b)(i)",
+    "full_text": "If Actual Net Debt > Target Net Debt and Excess < Retained Amount, Retained Amount reduced by Excess; Excess paid from Escrow to Purchaser; remainder paid to Ordinary Shareholders pro-rata relative to Ordinary Pro-Rata Proportions subject to Claims per Schedule 6.",
+    "category": "Consideration",
+    "sub_category": "Adjustment - Decrease",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "net debt",
+      "excess",
+      "escrow refund"
+    ],
+    "tags": [
+      "AdjustmentDecreasePartial"
+    ],
+    "definitions_used": [
+      "Actual Net Debt",
+      "Excess",
+      "Schedule 6"
+    ],
+    "related_clauses": [
+      "2.2(b)",
+      "Schedule 6"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Partial deduction adjustment",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Share Purchase and Sale"
+  },
+  {
+    "clause_id": "STERI-2.4(b)(ii)-AdjustmentDecreaseFull",
+    "spa_source": "Stericycle SPA",
+    "article": "2",
+    "clause": "2.4(b)(ii)",
+    "full_text": "If Excess > Retained Amount, Retained Amount paid from Escrow to Purchaser; additionally Vendors pay Purchaser pro-rata portion of difference between Retained Amount and Excess by way of refund.",
+    "category": "Consideration",
+    "sub_category": "Adjustment - Decrease",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "net debt",
+      "excess",
+      "vendor refund"
+    ],
+    "tags": [
+      "AdjustmentDecreaseFull"
+    ],
+    "definitions_used": [
+      "Excess",
+      "Retained Amount",
+      "Vendors"
+    ],
+    "related_clauses": [
+      "2.2(b)",
+      "Schedule 6"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Full deduction adjustment and refund",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Share Purchase and Sale"
+  },
+  {
+    "clause_id": "STERI-2.4(c)-AdjustmentPaymentTiming",
+    "spa_source": "Stericycle SPA",
+    "article": "2",
+    "clause": "2.4(c)",
+    "full_text": "Any payment pursuant to Clause 2.4 shall be made within 7 Business Days of Actual Net Debt determination.",
+    "category": "Consideration",
+    "sub_category": "Payment Timing",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "payment timing",
+      "business days"
+    ],
+    "tags": [
+      "AdjustmentPaymentTiming"
+    ],
+    "definitions_used": [
+      "Actual Net Debt",
+      "Clause 2.4"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Timing of adjustment payments",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Share Purchase and Sale"
+  },
+  {
+    "clause_id": "STERI-2.5-NoDividendPayment",
+    "spa_source": "Stericycle SPA",
+    "article": "2",
+    "clause": "2.5",
+    "full_text": "For avoidance, payment of all Consideration in accordance with Section 2.0 fully discharges Purchaser’s obligations to Vendors for Shares. Vendors waive any entitlement to dividends (declared or not) accrued on the Shares in favour of Purchaser and Company.",
+    "category": "Transaction",
+    "sub_category": "Dividend Waiver",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "dividend",
+      "waiver",
+      "consideration"
+    ],
+    "tags": [
+      "NoDividendPayment"
+    ],
+    "definitions_used": [
+      "Consideration",
+      "Vendors",
+      "Purchaser"
+    ],
+    "related_clauses": [
+      "Section 2.0"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Vendors waive dividend rights post-sale",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Share Purchase and Sale"
+  },
+  {
+    "clause_id": "SPSPA-2.1",
+    "spa_source": "SPSPA",
+    "article": "2",
+    "clause": "2.1",
+    "full_text": "Purchaser hereby commits to provide to Seller, on the terms and conditions set forth herein, immediately available funds in an amount up to but not in excess of the Available Amount, as determined from time to time (the “Commitment”); provided, that in no event shall the aggregate amount funded under the Commitment exceed $100,000,000,000 (one hundred billion dollars). The liquidation preference of the Senior Preferred Stock shall increase in connection with draws on the Commitment, as set forth in Section 3.3 below.",
+    "category": "Commitment",
+    "sub_category": "General Commitment",
+    "jurisdiction": "US",
+    "keywords": [
+      "commitment",
+      "funding",
+      "senior preferred stock"
+    ],
+    "tags": [
+      "Commitment"
+    ],
+    "definitions_used": [
+      "Available Amount",
+      "Commitment",
+      "Senior Preferred Stock",
+      "Section 3.3"
+    ],
+    "related_clauses": [
+      "Section 3.3"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Commitment"
+  },
+  {
+    "clause_id": "SPSPA-2.2",
+    "spa_source": "SPSPA",
+    "article": "2",
+    "clause": "2.2",
+    "full_text": "Within fifteen (15) Business Days following the determination of the Deficiency Amount, if any, as of the end of each fiscal quarter of Seller which ends on or before the Liquidation End Date, the Designated Representative may, on behalf of Seller, request that Purchaser provide immediately available funds to Seller in an amount up to but not in excess of the Available Amount as of the end of such quarter. Any such request shall be valid only if it is in writing, is timely made, specifies the account of Seller to which such funds are to be transferred, and contains a certification of the Designated Representative that the requested amount does not exceed the Available Amount as of the end of the applicable quarter. Purchaser shall provide such funds within sixty (60) days of its receipt of such request or, following any determination by the Director that the Director will be mandated by law to appoint a receiver for Seller if such funds are not received sooner, such shorter period as may be necessary to avoid such mandatory appointment of a receiver if reasonably practicable taking into consideration Purchaser’s access to funds.",
+    "category": "Commitment",
+    "sub_category": "Quarterly Draws",
+    "jurisdiction": "US",
+    "keywords": [
+      "quarterly draw",
+      "deficiency amount",
+      "director",
+      "receiver"
+    ],
+    "tags": [
+      "CommitmentDraw"
+    ],
+    "definitions_used": [
+      "Deficiency Amount",
+      "Available Amount",
+      "Business Day",
+      "Designated Representative",
+      "Director",
+      "Receiver",
+      "Liquidation End Date"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Commitment"
+  },
+  {
+    "clause_id": "SPSPA-2.3",
+    "spa_source": "SPSPA",
+    "article": "2",
+    "clause": "2.3",
+    "full_text": "Immediately following any determination by the Director that the Director will be mandated by law to appoint a receiver for Seller prior to the Liquidation End Date unless Seller’s capital is increased by an amount (the “Special Amount”) up to but not in excess of the then current Available Amount (computed based on a balance sheet of Seller prepared in accordance with GAAP that differs from the most recent balance sheet of Seller delivered in accordance with Section 5.9(a) or (b)) on a date that is prior to the date that funds will be available to Seller pursuant to Section 2.2, Conservator may, on behalf of Seller, request that Purchaser provide to Seller the Special Amount in immediately available funds. Any such request shall be valid only if it is in writing, is timely made, specifies the account of Seller to which such funds are to be transferred, and contains certifications of Conservator that (i) the requested amount does not exceed the Available Amount (including computations in reasonable detail and satisfactory to Purchaser of the then existing Deficiency Amount) and (ii) the requested amount is required to avoid the imminent mandatory appointment of a receiver for Seller. Purchaser shall provide such funds within thirty (30) days of its receipt of such request or, if reasonably practicable taking into consideration Purchaser’s access to funds, any shorter period as may be necessary to avoid mandatory appointment of a receiver.",
+    "category": "Commitment",
+    "sub_category": "Accelerated Draws",
+    "jurisdiction": "US",
+    "keywords": [
+      "accelerated draw",
+      "director",
+      "special amount",
+      "GAAP"
+    ],
+    "tags": [
+      "AccelCommitment"
+    ],
+    "definitions_used": [
+      "Director",
+      "Special Amount",
+      "Available Amount",
+      "Deficiency Amount",
+      "GAAP",
+      "Conservator",
+      "Section 2.2",
+      "Section 5.9"
+    ],
+    "related_clauses": [
+      "Section 2.2",
+      "5.9"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Commitment"
+  },
+  {
+    "clause_id": "SPSPA-2.4",
+    "spa_source": "SPSPA",
+    "article": "2",
+    "clause": "2.4",
+    "full_text": "Within fifteen (15) Business Days following the determination of the Deficiency Amount, if any, as of the Liquidation End Date (computed based on a balance sheet of Seller as of the Liquidation End Date prepared in accordance with GAAP), the Designated Representative may, on behalf of Seller, request that Purchaser provide immediately available funds to Seller in an amount up to but not in excess of the Available Amount as of the Liquidation End Date. Any such request shall be valid only if it is in writing, is timely made, specifies the account of Seller to which such funds are to be transferred, and contains a certification of the Designated Representative that the requested amount does not exceed the Available Amount (including computations in reasonable detail and satisfactory to Purchaser of the Deficiency Amount as of the Liquidation End Date). Purchaser shall provide such funds within sixty (60) days of its receipt of such request.",
+    "category": "Commitment",
+    "sub_category": "Final Draw on Commitment",
+    "jurisdiction": "US",
+    "keywords": [
+      "final draw",
+      "liquidation end",
+      "deficiency amount"
+    ],
+    "tags": [
+      "FinalDraw"
+    ],
+    "definitions_used": [
+      "Deficiency Amount",
+      "Liquidation End Date",
+      "Business Day",
+      "Available Amount",
+      "Designated Representative",
+      "GAAP"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Commitment"
+  },
+  {
+    "clause_id": "SPSPA-2.5",
+    "spa_source": "SPSPA",
+    "article": "2",
+    "clause": "2.5",
+    "full_text": "Subject to earlier termination pursuant to Section 6.7, all of Purchaser’s obligations under and in respect of the Commitment shall terminate upon the earliest of: (a) if the Liquidation End Date shall have occurred, (i) the payment in full of Purchaser’s obligations with respect to any valid request for funds pursuant to Section 2.4 or (ii) if there is no Deficiency Amount on the Liquidation End Date or if no such request pursuant to Section 2.4 has been made, the close of business on the 15th Business Day following the determination of the Deficiency Amount, if any, as of the Liquidation End Date; (b) the payment in full of, defeasance of or other reasonable provision for all liabilities of Seller, whether or not contingent, including payment of any amounts that may become payable on, or expiry of or other provision for, all Mortgage Guarantee Obligations and provision for unmatured debts; and (c) the funding by Purchaser under the Commitment of an aggregate of $100,000,000,000 (one hundred billion dollars). For the avoidance of doubt, the Commitment shall not be terminable by Purchaser solely by reason of (i) the conservatorship, receivership or other insolvency proceeding of Seller or (ii) the Seller’s financial condition or any adverse change in Seller’s financial condition.",
+    "category": "Commitment",
+    "sub_category": "Termination of Obligation",
+    "jurisdiction": "US",
+    "keywords": [
+      "termination",
+      "commitment",
+      "mortgage guarantee",
+      "liabilities"
+    ],
+    "tags": [
+      "CommitmentTerm"
+    ],
+    "definitions_used": [
+      "Section 6.7",
+      "Liquidation End Date",
+      "Deficiency Amount",
+      "Business Day",
+      "Mortgage Guarantee Obligations"
+    ],
+    "related_clauses": [
+      "Section 6.7"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Commitment"
+  },
+  {
+    "clause_id": "AIGSCPA-2.1",
+    "spa_source": "AIGSCPA",
+    "article": "2",
+    "clause": "2.1",
+    "full_text": "On the basis of the representations and warranties contained in this Agreement, on the Closing Date the Company shall issue and sell to the Trust, and the Trust shall purchase (the “Purchase”) from the Company, 100,000 (one hundred thousand) shares of Series C Preferred Stock, par value $5.00 per share (the “Shares”), with an initial liquidation preference equal to $5 (five dollars) per share ($500,000 (five hundred thousand dollars) liquidation preference in the aggregate), at the purchase price of $500,000 (five hundred thousand dollars), with an understanding that additional and independently sufficient consideration was also furnished by FRBNY in the form of its lending commitment under the Credit Agreement (the “Purchase Price”).",
+    "category": "Core Terms",
+    "sub_category": "Purchase/Issuance",
+    "jurisdiction": "US",
+    "keywords": [
+      "series c preferred",
+      "shares",
+      "purchase",
+      "FRBNY"
+    ],
+    "tags": [
+      "Issuance"
+    ],
+    "definitions_used": [
+      "Series C Preferred Stock",
+      "Credit Agreement"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Purchase"
+  },
+  {
+    "clause_id": "AIGSCPA-2.2",
+    "spa_source": "AIGSCPA",
+    "article": "2",
+    "clause": "2.2",
+    "full_text": "Payment of the cash portion of the Purchase Price was made to the Company by FRBNY at the closing of the Credit Agreement as a credit against a fee payable by the Company in accordance with Section 4.02(e) of the Credit Agreement. Certificates for the Shares shall be registered for the sole benefit of the United States Treasury in the name of the Trustees in their capacities as trustees of the Trust. The certificates evidencing the Shares shall be delivered to the Trust on the third Business Day immediately succeeding the Effective Date (or such later date as shall be agreed by the parties hereto) (the “Closing Date”), with any stock transfer taxes payable in connection with the transfer of the Shares to the Trust duly paid. Such payment and delivery are hereinafter referred to as the “Closing”.",
+    "category": "Core Terms",
+    "sub_category": "Payment/Delivery",
+    "jurisdiction": "US",
+    "keywords": [
+      "payment",
+      "delivery",
+      "trustees",
+      "closing",
+      "transfer"
+    ],
+    "tags": [
+      "PaymentDeliv"
+    ],
+    "definitions_used": [
+      "Purchaser",
+      "Effective Date",
+      "Trustees",
+      "Credit Agreement"
+    ],
+    "related_clauses": [
+      "4.02(e)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Purchase"
+  },
+  {
+    "clause_id": "PSA-Art2-2.1",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "2",
+    "clause": "2.1",
+    "full_text": "Seller will sell and assign, and Buyer will purchase and accept, the Assets, effective as of the Effective Time and on the Closing Date, subject to all terms and conditions of the Agreement.",
+    "category": "Transfer",
+    "sub_category": "Sale & Assignment",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "sale",
+      "transfer",
+      "assets",
+      "closing"
+    ],
+    "tags": [
+      "Transfer"
+    ],
+    "definitions_used": [
+      "Assets",
+      "Effective Time",
+      "Closing Date"
+    ],
+    "related_clauses": [
+      "Art 1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Main operative conveyance provision.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Transfer"
+  },
+  {
+    "clause_id": "SPA22. (a)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "2",
+    "clause": "2. (a)",
+    "full_text": "BUYER’S REPRESENTATIONS AND WARRANTIES.\nEach Buyer represents and warrants with respect to only itself that:\n(a)\nOrganization and Good Standing. If the Buyer is an entity, such Buyeris a corporation, partnership or limited liability company duly incorporated ororganized, validly existing and in good standing under the laws of thejurisdiction of its incorporation or organization.",
+    "category": "Representations & Warranties",
+    "sub_category": "Buyer Representations",
+    "jurisdiction": "General",
+    "keywords": "buyer, representations, warranties, organization, good standing, corporation, partnership, LLC, jurisdiction, entity, validly existing",
+    "tags": "SPA, buyer reps, good standing, legal status, entity, capacity, assurances",
+    "definitions_used": "Buyer, Entity, Corporation, Partnership, LLC, Jurisdiction, Good Standing",
+    "related_clauses": "(none stated)",
+    "cross_refs_inline": "No",
+    "notes": "Requires that if a buyer is an entity, it is duly organized, validly existing, and in good standing under its jurisdictionâ€™s laws.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Representations and Warranties"
+  },
+  {
+    "clause_id": "SPA22. (b)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "2",
+    "clause": "2. (b)",
+    "full_text": "(b)\nAuthorization and Power. Each Buyer has the requisite power andauthority to enter into and perform the Transaction Documents (as defined inSection 3(b)) to which such Buyer is a party and to purchase the Securities beingsold to it hereunder. If Buyer is an entity, the execution, delivery andperformance of the Transaction Documents to which such Buyer is a party bysuch Buyer and the consummation by it of the transactions contemplated herebyand thereby have been duly authorized by all necessary corporate or partnershipaction, and no further consent or authorization of such Buyer or its board ofdirectors, stockholders, partners or similar body, as the case may be, is required.The Transaction Documents to which such Buyer is a party have been dulyauthorized, executed and delivered by such Buyer and constitute, or shallconstitute when executed and delivered, valid and binding obligations of suchBuyer enforceable against such Buyer in accordance with the terms thereof,except as such enforceability may be limited by general principles of equity orapplicable bankruptcy, insolvency, reorganization, moratorium, liquidation orsimilar laws relating to, or affecting generally, the enforcement of applicablecreditors’ rights and remedies.",
+    "category": "Representations & Warranties",
+    "sub_category": "Buyer Authorization & Power",
+    "jurisdiction": "General",
+    "keywords": "authorization, power, authority, transaction documents, execution, corporate action, consent, valid obligations, enforceability",
+    "tags": "SPA, buyer reps, authority, execution, enforceability, legal capacity",
+    "definitions_used": "Buyer, Transaction Documents, Securities, Board, Consent, Authorization",
+    "related_clauses": "3(b)",
+    "cross_refs_inline": "Yes",
+    "notes": "Buyer has requisite authority and all approvals to perform SPA, and obligations are binding and enforceable, with customary carveouts for equity/bankruptcy.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Buyer Representations"
+  },
+  {
+    "clause_id": "SPA22. (c)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "2",
+    "clause": "2. (c)",
+    "full_text": "(c)\nNo Public Sale or Distribution. Such Buyer is acquiring the CommonShares and the Warrants, and upon exercise of the Warrants will acquire theWarrant Shares issuable upon exercise of the Warrants, for its own account andnot with a view towards, or for resale in connection with, the public sale ordistribution thereof, except pursuant to sales registered or exempted under the1933 Act; provided, however, that by making the representations herein, suchBuyer does not agree to hold any of the Securities for any minimum or otherspecific term and reserves the right to dispose of all or any part of the Securitiesat any time in accordance with or pursuant to a registration statement or anexemption under the 1933 Act and pursuant to the applicable terms of theTransaction Documents. Such Buyer is acquiring the Securities hereunder in theordinary course of its business. Such Buyer does not presently have anyagreement or understanding, directly or indirectly, with any Person to distributeany of the Securities. As used in this Agreement, “Person” means an individual,a limited liability company, a partnership, a joint venture, a corporation, a trust, an unincorporatedorganization and a government or any department or agency thereof.",
+    "category": "Representations & Warranties",
+    "sub_category": "No Public Sale or Distribution",
+    "jurisdiction": "General",
+    "keywords": "sale, distribution, resale, own account, public, 1933 Act, registration, exemption, business, Person",
+    "tags": "SPA, securities laws, compliance, resale, holding, Rule 144",
+    "definitions_used": "Buyer, Common Shares, Warrants, Warrant Shares, Securities, Person, 1933 Act",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Buyer is acquiring securities for its own account (not for public resale) except as allowed by law, with no current intent/agreement to distribute; reserves right to sell as permitted under securities laws.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Buyer Investment Reps"
+  },
+  {
+    "clause_id": "SPA22. (d)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "2",
+    "clause": "2. (d)",
+    "full_text": "(d)\nAccredited Investor Status. Such Buyer is an “accredited investor” asthat term is defined in Rule 501(a) of Regulation D as promulgated by the UnitedStates Securities and Exchange Commission (the “SEC”) under the 1933Act. Such Buyer has executed and delivered to the Company a questionnaire insubstantially the form attached hereto as Exhibit D (the “InvestorQuestionnaire”), which such Buyer represents and warrants is true, correct andcomplete.",
+    "category": "Representations & Warranties",
+    "sub_category": "Accredited Investor Status",
+    "jurisdiction": "General",
+    "keywords": "accredited investor, Rule 501(a), Regulation D, SEC, investor questionnaire",
+    "tags": "SPA, securities regulation, eligibility, due diligence, disclosure",
+    "definitions_used": "Accredited Investor, Buyer, SEC, Regulation D, Investor Questionnaire",
+    "related_clauses": "Exhibit D",
+    "cross_refs_inline": "Yes",
+    "notes": "Buyer confirms status as â€œaccredited investor,â€ submits related investor questionnaire, meeting U.S. regulatory requirements for private placements.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Securities Law Compliance"
+  },
+  {
+    "clause_id": "SPA22. (e)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "2",
+    "clause": "2. (e)",
+    "full_text": "(e)\nReliance on Exemptions. Such Buyer understands that the Securitiesare being offered and sold to it in reliance on specific exemptions from theregistration requirements of United States federal and state securities laws andthat the Company is relying in part upon the truth and accuracy of, and suchBuyer’s compliance with, the representations, warranties, agreements,acknowledgments and understandings of such Buyer set forth in the TransactionDocuments in order to determine the availability of such exemptions and theeligibility of such Buyer to acquire the Securities.",
+    "category": "Representations & Warranties",
+    "sub_category": "Reliance on Exemptions",
+    "jurisdiction": "General",
+    "keywords": "securities, exemptions, registration, federal, state, reliance, eligibility, representations, compliance",
+    "tags": "SPA, exemptions, representations, eligibility, regulatory reliance",
+    "definitions_used": "Securities, Exemptions, Registration, Buyer, Transaction Documents",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Buyer acknowledges reliance on its representations for application of registration exemptions (private placement) under U.S. law.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Securities Law Compliance"
+  },
+  {
+    "clause_id": "SPA22. (f)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "2",
+    "clause": "2. (f)",
+    "full_text": "(f)\nInformation. Such Buyer and its advisors, if any, have been furnishedwith all materials relating to the business, finances and operations of theCompany and materials relating to the offer and sale of the Securities that havebeen requested by such Buyer as it has deemed necessary or appropriate toconduct its due diligence investigation. Such Buyer has sufficient knowledgeand experience in investing in companies similar to the Company so as to be ableto evaluate the risks and merits of its investment in the Company. Such Buyerand its advisors, if any, have been afforded the opportunity to ask questions ofthe Company. Neither such inquiries nor any other due diligence investigationsconducted by such Buyer or its advisors, if any, or its representatives shallmodify, amend or affect such Buyer’s right to rely on the Company’srepresentations and warranties contained herein and the truth, accuracy, andcompleteness thereof. Such Buyer understands that its investment in theSecurities involves a high degree of risk and warrants that it is able to bear theeconomic risk and complete loss of such investment. Such Buyer has soughtsuch accounting, legal and tax advice as it has considered necessary to make aninformed investment decision with respect to its acquisition of the Securities",
+    "category": "Representations & Warranties",
+    "sub_category": "Information & Risk",
+    "jurisdiction": "General",
+    "keywords": "information, due diligence, materials, advisors, risk, investment, business, questions, evaluation, legal advice",
+    "tags": "SPA, diligence, risk, information, investment capacity, disclosure",
+    "definitions_used": "Buyer, Company, Advisors, Securities, Investment, Due Diligence",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Buyer states it received requested information, had due diligence access, understands risks, can bear loss, and sought advice as needed.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Buyer Due Diligence"
+  },
+  {
+    "clause_id": "SPA22. (g)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "2",
+    "clause": "2. (g)",
+    "full_text": "(g)\nNo Governmental Review. Such Buyer understands that no UnitedStates federal or state agency or any other government or governmental agencyhas passed on or made any recommendation or endorsement of the Securities orthe fairness or suitability of the investment in the Securities nor have suchauthorities passed upon or endorsed the merits of the offering of the Securities.",
+    "category": "Representations & Warranties",
+    "sub_category": "Government Review Disclaimer",
+    "jurisdiction": "General",
+    "keywords": "government, recommendation, endorsement, federal, state, agency, suitability, registration, review, securities",
+    "tags": "SPA, exemptions, disclosure, government, regulatory",
+    "definitions_used": "Buyer, Securities, United States federal or state agency",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "https://www.sec.gov/Archives/edgar/data/1267482/000114420416095923/v437675_ex4-16.htm",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Regulatory Disclaimers"
+  },
+  {
+    "clause_id": "SPA22. (h)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "2",
+    "clause": "2. (h)",
+    "full_text": "(h)\nTransfer or Resale. Such Buyer understands that except as provided inthe Registration Rights Agreement: (i) the Securities have not been and are notbeing registered under the 1933 Act or any state securities laws, and may not beoffered for sale, sold, assigned or transferred unless (A) subsequently registeredthereunder, (B) such Buyer shall have delivered to the Company an opinion ofcounsel, in a form reasonably acceptable to the Company, to the effect that suchSecurities to be sold, assigned or transferred may be sold, assigned or transferredpursuant to an exemption from such registration, or (C) such Buyer provides theCompany with reasonable assurance that such Securities can be sold, assigned ortransferred pursuant to Rule 144 or Rule 144A promulgated under the 1933 Act,as amended, (or a successor rule thereto) (collectively, “Rule 144”), (ii) any saleof the Securities made in reliance on Rule 144 may be made only in accordancewith the terms of Rule 144 and further, if Rule 144 is not applicable, any resaleof the Securities under circumstances in which the seller (or the Person throughwhom the sale is made) may be deemed to be an underwriter (as that term isdefined in the 1933 Act) may require compliance with some other exemption under the 1933 Act or therules and regulations of the SEC thereunder, and (iii) neither the Company norany other Person is under any obligation to register the Securities under the 1933Act or any state securities laws or to comply with the terms and conditions ofany exemption thereunder.",
+    "category": "Restrictions",
+    "sub_category": "Transfer or Resale Restrictions",
+    "jurisdiction": "General",
+    "keywords": "transfer, resale, registration, exemption, counsel opinion, Rule 144, Rule 144A, SEC, sale, assign, offer, restrict",
+    "tags": "SPA, transfer restrictions, Rule 144, resale, legal compliance",
+    "definitions_used": "Buyer, Securities, Registration Rights Agreement, Rule 144, Rule 144A, SEC",
+    "related_clauses": "Registration Rights Agreement",
+    "cross_refs_inline": "Yes",
+    "notes": "https://www.lawinsider.com/clause/restrictions-on-resale-or-transfer",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Transfer Restrictions"
+  },
+  {
+    "clause_id": "SPA22. (i)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "2",
+    "clause": "2. (i)",
+    "full_text": "(i)\nLegends. Such Buyer understands that the certificates or otherinstruments representing the Securities, except as set forth below, shall bear anylegend as required by the “blue sky” laws of any state and a restrictive legend insubstantially the following form (and a stop-transfer order may be placed againsttransfer of such stock certificates):\n[NEITHER THE ISSUANCE AND SALE OF THE SECURITIESREPRESENTED BY THIS CERTIFICATE NOR THE SECURITIES INTOWHICH THESE SECURITIES ARE EXERCISABLE HAVE BEEN][THESECURITIES REPRESENTED BY THIS CERTIFICATE HAVE NOT BEEN]REGISTERED UNDER THE SECURITIES ACT OF 1933, AS AMENDED,OR APPLICABLE STATE SECURITIES LAWS. THE SECURITIES MAYNOT BE OFFERED FOR SALE, SOLD, TRANSFERRED OR ASSIGNED (I)IN THE ABSENCE OF (A) AN EFFECTIVE REGISTRATION STATEMENTFOR THE SECURITIES UNDER THE SECURITIES ACT OF 1933, ASAMENDED, OR (B) AN OPINION OF COUNSEL, IN A FORMREASONABLY ACCEPTABLE TO THE COMPANY, THAT REGISTRATIONIS NOT REQUIRED UNDER SAID ACT OR (II) UNLESS SOLD PURSUANTTO RULE 144 OR RULE 144A UNDER SAID ACT. THIS SECURITY MAYBE PLEDGED IN CONNECTION WITH A BONA FIDE MARGINACCOUNT WITH A REGISTERED BROKER-DEALER OR OTHER LOANWITH A FINANCIAL INSTITUTION THAT IS AN “ACCREDITEDINVESTOR” AS DEFINED IN RULE 501(a) UNDER THE SECURITIES ACTOR OTHER LOAN SECURED BY SUCH SECURITIES\nThe Company acknowledges and agrees that a Buyer may from time to timepledge pursuant to a bona fide margin agreement with a registered broker-dealeror grant a security interest in some or all of the Securities to a financialinstitution that is an “accredited investor” as defined in Rule 501(a) under theSecurities Act and, if required under the terms of such arrangement, such Buyermay transfer pledged or secured Securities to the pledgees or secured parties,subject to such transferee’s acknowledgement that the Securities are unregisteredand subject to the transfer restrictions set forth therein and herein. Such a pledgeor transfer would not be subject to approval of the Company and no legal opinionof legal counsel of the pledgee, secured party or pledgor shall be required inconnection therewith. Further, no notice shall be required of such pledge. At theappropriate Buyer’s expense, the Company will execute and deliver suchreasonable documentation as a pledgee or secured party of Securities mayreasonably request in connection with a pledge or transfer of the Securities,including, if the Securities are subject to registration pursuant to the RegistrationRights Agreement, the preparation and filing of any required prospectussupplement under Rule 424(b)(3) under the 1933 Act or other applicableprovision of the Securities Act to appropriately amend the list of SellingStockholders (as defined in the Registration Rights Agreement) thereunder.",
+    "category": "Restrictions",
+    "sub_category": "Legends",
+    "jurisdiction": "General",
+    "keywords": "legend, certificate, stock, blue sky, restrictive legend, stop-transfer, pledge, accredited investor, margin account",
+    "tags": "SPA, stock legend, certificate, restrictions on transfer, blue sky laws",
+    "definitions_used": "Securities, Accredited Investor, Rule 501(a), Rule 144, Blue Sky Laws",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "https://fynk.com/en/clauses/stock-legends/",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Stock Legend/Restrictive Notice"
+  },
+  {
+    "clause_id": "SPA22. (j)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "2",
+    "clause": "2. (j)",
+    "full_text": "(j)\nLegend Removal. The legend set forth above shall be removed and theCompany shall issue a certificate without such legend to the holder of theSecurities upon which it is stamped or issue to such holder by electronic deliveryat the applicable balance account at The Depository Trust Company (“DTC”) orthe Transfer Agent, as applicable and at the Buyer’s election so long as the Buyeris not an affiliate of the Company, if, unless otherwise required by state securitieslaws, (i) such Securities are registered for resale under the 1933 Act, (ii) inconnection with a sale, assignment or other transfer, such holder provides theCompany with an opinion of a law firm reasonably acceptable to the Company, in a form reasonably acceptable tothe Company, to the effect that such sale, assignment or transfer of the Securitiesmay be made without registration under the applicable requirements of the 1933Act, or (iii) such holder provides the Company with reasonable assurance thatthe Securities can be sold, assigned or transferred pursuant to Rule 144 or Rule144A. The Company shall cause its counsel to issue a legal opinion to theTransfer Agent promptly after the Legend Removal Date if required by theTransfer Agent or requested by a Buyer to effect the removal of the legendhereunder pursuant to the immediately preceding sentence. When the Companyis required to issue unlegended Securities to replace previously issued legendedSecurities, if: (1) delivery of the unlegended certificate or electronic delivery ofthe applicable Securities is not made to a Buyer within the earlier of (i) three (3)Trading Days (as defined below) and (ii) the number of Trading Days comprisingthe Standard Settlement Period (as defined below) following the delivery by aBuyer to the Company or the Transfer Agent of the legended Securities andcustomary supporting documentation reasonably acceptable to the Company, itscounsel and the Transfer Agent as provided above (the “Legend Removal Date”)and (2) prior to the time such unlegended Securities are received by the Buyer,the Buyer, or any third party on behalf of such Buyer or for the Buyer’s account,purchases (in an open market transaction or otherwise) shares of Common Stockto deliver in satisfaction of a sale by a Buyer of shares represented by suchcertificate (a “Buy-In”), then the Company shall promptly pay in cash to theBuyer, but in no event later than three Business Days after receipt of a Buy-InNotice by the applicable Buyer (for costs incurred either directly by such Buyeror on behalf of a third party, including, without limitation, brokeragecommissions) the amount by which the total purchase price paid for CommonStock as a result of the Buy-In (including brokerage commissions, if any)exceeds the proceeds received by such Buyer as a result of the sale to which suchBuy-In relates. The Buyer shall provide the Company written notice (the “Buy-InNotice”) indicating the amounts payable to the Buyer in respect of the Buy-In.Additionally, at the option of a Buyer, the Company shall pay to such Buyer, incash, as partial liquidated damages and not as a penalty, for each $1,000 ofShares (based on the Weighted Average Price (as defined below) of the CommonStock on the Legend Removal Date), $10 per trading day for each trading dayfollowing the Legend Removal Date until such certificate is delivered without alegend. The foregoing shall be without prejudice to any other rights andrecourses of any Buyer in connection with the failure of the Company to causethe prompt delivery to the Investor of unlegended certificates upon a writtenrequest therefor beginning on the Legend Removal Date. “Weighted AveragePrice” means, for any security as of any date, the dollar volume-weightedaverage price for such security on the New York Stock Exchange (the “PrincipalMarket”) during the period beginning at 9:30:01 a.m., New York time (or suchother time as the Principal Market publicly announces is the official open oftrading), and ending at 4:00:00 p.m., New York time (or such other time as thePrincipal Market publicly announces is the official close of trading), as reportedby Bloomberg through its “Volume at Price.” If the Weighted Average Pricecannot be calculated for a security on a particular date on any of the foregoingbases, the Weighted Average Price of such security on such date shall be the fairmarket value as mutually determined by the Company and the holder. If theCompany and the holder are unable to agree upon the fair market value of suchsecurity, then such dispute shall be resolved pursuant to the terms of thisAgreement with the term “Weighted Average Price” being substituted for theterm “Purchase Price.” All such determinations shall be appropriately adjustedfor any stock dividend, stock split, stock combination or other similar transactionduring the applicable calculation period. The Company shall pay any and all fees and expenses of its Transfer Agent in connection withany legend removal. “Trading Day” means any day on which the CommonStock are traded on the Principal Market, or, if the Principal Market is not theprincipal trading market for the Common Stock, then on the principal securitiesexchange or securities market on which the Common Stock are thentraded. “Standard Settlement Period” means the standard settlement period,expressed in a number of Trading Days, on the Company’s primary TradingMarket with respect to the Common Stock as in effect on the date of delivery ofa certificate representing Shares or Warrants Shares, as the case may be, issuedwith a restrictive legend.",
+    "category": "Restrictions",
+    "sub_category": "Legend Removal & Remedies",
+    "jurisdiction": "General",
+    "keywords": "legend removal, unlegended, DTC, transfer agent, registered, legal opinion, Rule 144, buy-in, damages, weighted average price",
+    "tags": "SPA, legend removal, transfer agent, legal opinion, exemptions",
+    "definitions_used": "Securities, Transfer Agent, Buyer, DTC, Weighted Average Price, Trading Day, Standard Settlement Period",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "https://www.cobrief.app/resources/legal-glossary/removal-of-restrictive-legends-overview-definition-and-example/",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Legend Removal & Remedies"
+  },
+  {
+    "clause_id": "SPA22. (k)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "2",
+    "clause": "2. (k)",
+    "full_text": "(k)\nValidity; Enforcement. The Transaction Documents have been dulyand validly authorized, executed and delivered on behalf of such Buyer and shallconstitute the legal, valid and binding obligations of such Buyer enforceableagainst such Buyer in accordance with their respective terms, except as suchenforceability may be limited by general principles of equity or to applicablebankruptcy, insolvency, reorganization, moratorium, liquidation and other similarlaws relating to, or affecting generally, the enforcement of applicable creditors’rights and remedies.",
+    "category": "Representations & Warranties",
+    "sub_category": "Validity & Enforceability",
+    "jurisdiction": "General",
+    "keywords": "duly authorized, validly executed, delivered, legal validity, binding obligations, enforceable, equity, bankruptcy, insolvency, reorganization, moratorium, liquidation, creditorsâ€™ rights",
+    "tags": "SPA, enforceability, obligations, compliance",
+    "definitions_used": "Transaction Documents, Buyer, enforceability",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Confirms that the Transaction Documents are validly authorized and binding on the Buyer, subject to general equitable and insolvency law limitations.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Buyer Representations"
+  },
+  {
+    "clause_id": "SPA22. (l)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "2",
+    "clause": "2. (l)",
+    "full_text": "(l)\nNo Conflicts. The execution, delivery and performance by such Buyerof the Transaction Documents and the consummation by such Buyer of thetransactions contemplated hereby and thereby will not (i) result in a violation ofthe organizational documents of such Buyer, (ii) conflict with, or constitute adefault (or an event which with notice or lapse of time or both would become adefault) under, or give to others any rights of termination, amendment,acceleration or cancellation of, any agreement, indenture or instrument to whichsuch Buyer is a party, or (iii) result in a violation of any law, rule, regulation,order, judgment or decree (including federal and state securities laws) applicableto such Buyer, except in the case of clauses (ii) and (iii) above, for such conflicts,defaults, rights or violations which would not, individually or in the aggregate,reasonably be expected to have a material adverse effect on the ability of suchBuyer to perform its obligations hereunder.",
+    "category": "Representations & Warranties",
+    "sub_category": "No Conflicts",
+    "jurisdiction": "General",
+    "keywords": "execution, delivery, performance, organizational documents, default, conflict, violation, agreements, laws, securities laws, material adverse effect",
+    "tags": "SPA, conflicts, defaults, compliance, legal risk",
+    "definitions_used": "Buyer, Transaction Documents, organizational documents, laws",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Buyer represents no conflict with its governing documents or laws and no defaults under other agreements that would materially impair performance under SPA.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Buyer Representations"
+  },
+  {
+    "clause_id": "SPA22. (m)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "2",
+    "clause": "2. (m)",
+    "full_text": "(m)\nNo General Solicitation and Advertising. Such Buyer represents andacknowledges that it has not been solicited to offer to purchase or to purchaseany Securities by means of any general solicitation or advertising within themeaning of Regulation D under the 1933 Act",
+    "category": "Representations & Warranties",
+    "sub_category": "No General Solicitation",
+    "jurisdiction": "General",
+    "keywords": "solicitation, general solicitation, advertising, 1933 Act, Regulation D",
+    "tags": "SPA, securities law compliance, solicitation",
+    "definitions_used": "Buyer, Securities Act, Regulation D",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Buyer confirms it was not solicited by general solicitation or advertising prohibited under Regulation D, ensuring private placement exemption is preserved.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Securities Law Compliance"
+  },
+  {
+    "clause_id": "SPA22. (n)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "2",
+    "clause": "2. (n)",
+    "full_text": "(n)\nResidency. Such Buyer is a resident of that jurisdiction specifiedbelow its address on the Schedule of Buyers.",
+    "category": "Representations & Warranties",
+    "sub_category": "Residency",
+    "jurisdiction": "General",
+    "keywords": "residency, jurisdiction, address, Schedule of Buyers",
+    "tags": "SPA, buyer location, jurisdictional compliance",
+    "definitions_used": "Buyer, Schedule of Buyers",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Buyer represents it is resident of jurisdiction listed on Schedule of Buyers, important for jurisdictional and regulatory purposes.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Buyer Representations"
+  },
+  {
+    "clause_id": "SPA22. (o)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "2",
+    "clause": "2. (o)",
+    "full_text": "(o)\nBrokers. There is no broker, investment banker, financial advisor,finder or other Person which has been retained by or is authorized to act onbehalf of such Buyer who might be entitled to any fee or commission for whichthe Company will be liable in connection with the execution of this Agreementand the consummation of the transactions contemplated hereby.",
+    "category": "Representations & Warranties",
+    "sub_category": "Brokers",
+    "jurisdiction": "General",
+    "keywords": "broker, investment banker, financial advisor, finder, commission, fee, liability",
+    "tags": "SPA, third party fees, brokerage liability",
+    "definitions_used": "Buyer, Company, Person",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Buyer confirms no broker or advisor retained entitled to fees for which Company is liable, limiting Companyâ€™s exposure to third-party claims.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Buyer Representations"
+  },
+  {
+    "clause_id": "SPA22. (p)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "2",
+    "clause": "2. (p)",
+    "full_text": "(p)\nIndependent Evaluation. Such Buyer confirms and agrees that (i) ithas not relied on the advice of, or any representations by, the Agents or anyaffiliate thereof or any representative of the Agents or their affiliates in makingsuch decision and (ii) neither the Agents nor any of their representatives has anyresponsibility with respect to the completeness or accuracy of any information ormaterials furnished to such Buyer in connection with the transactionscontemplated hereby",
+    "category": "Representations & Warranties",
+    "sub_category": "Independent Evaluation",
+    "jurisdiction": "General",
+    "keywords": "independent decision, no reliance, Agents, affiliates, representatives, accuracy, completeness, information, materials, responsibility",
+    "tags": "SPA, reliance, due diligence, agent disclaimer",
+    "definitions_used": "Buyer, Agents, Affiliates",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Buyer confirms not relying on Agentsâ€™ advice or representations and acknowledges Agents have no responsibility for accuracy/completeness of information provided.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Buyer Representations"
+  },
+  {
+    "clause_id": "SPA22.1",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "2",
+    "clause": "2.1",
+    "full_text": "Object of Sale\nUpon the terms and subject to the conditions set out herein, Sellers shall sell to Buyer and Buyer shall purchase from Sellers the Shares and theOptions",
+    "category": "Transfer Provisions",
+    "sub_category": "Transfer of Ownership",
+    "jurisdiction": "General",
+    "keywords": "Closing, Subsequent Closing, legal and beneficial ownership, title, Shares, Options, Encumbrances, payment, simultaneous completion",
+    "tags": "transfer of title, closing mechanics, equity transfer",
+    "definitions_used": "Closing Shares, Subsequent Closing Shares, Options, Buyer, Sellers, Encumbrances, Closing Purchase Price, Subsequent Closing Purchase Price",
+    "related_clauses": "2.3, 3.1, 3.2",
+    "cross_refs_inline": "Yes",
+    "notes": "Legal and beneficial ownership of Shares and Options transfer free of all encumbrances at Closing and Subsequent Closing upon full payment; simultaneous completion is required for all Closing or Subsequent Closing Shares and Options.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Transfer of Ownership"
+  },
+  {
+    "clause_id": "SPA22.2 (a)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "2",
+    "clause": "2.2 (a)",
+    "full_text": "2.2\nTransfer of Ownership\n(a)\nIn each case upon the terms and subject to the conditions set out herein,\n(i)\nat Closing, the full legal and beneficial ownership of and title to the Closing Shares and Options with all rights attaching to them asat the Closing shall pass from Sellers to Buyer free from all Encumbrances against payment of the Closing Purchase Price; and\n(ii)\nat Subsequent Closing, the full legal and beneficial ownership of and title to the Subsequent Closing Shares and Options with allrights attaching to them as at the Subsequent Closing shall pass from Sellers to Buyer free from all Encumbrances against thepayment of the Subsequent Closing Purchase Price.",
+    "category": "Transfer Provisions",
+    "sub_category": "Transfer of Ownership",
+    "jurisdiction": "General",
+    "keywords": "Closing, Subsequent Closing, legal and beneficial ownership, title, Shares, Options, Encumbrances, payment, simultaneous completion",
+    "tags": "transfer of title, closing mechanics, equity transfer",
+    "definitions_used": "Closing Shares, Subsequent Closing Shares, Options, Buyer, Sellers, Encumbrances, Closing Purchase Price, Subsequent Closing Purchase Price",
+    "related_clauses": "2.3, 3.1, 3.2",
+    "cross_refs_inline": "Yes",
+    "notes": "Legal and beneficial ownership of Shares and Options transfer free of all encumbrances at Closing and Subsequent Closing upon full payment; simultaneous completion is required for all Closing or Subsequent Closing Shares and Options.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Transfer of Ownership"
+  },
+  {
+    "clause_id": "SPA22.2 (b)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "2",
+    "clause": "2.2 (b)",
+    "full_text": "(b)\nOnce transferred to Buyer in accordance with Sections 2.2(a)(i) and 2.2(a)(ii), the Options shall be automatically and irrevocably cancelled(subject to the Company adopting the required corporate resolutions regarding such cancellation).",
+    "category": "Transfer Provisions",
+    "sub_category": "Option Cancellation",
+    "jurisdiction": "General",
+    "keywords": "Options, automatic cancellation, irrevocable, corporate resolutions",
+    "tags": "options cancellation, shares issuance",
+    "definitions_used": "Options, Buyer, Company",
+    "related_clauses": "2.1, 2.2(a)",
+    "cross_refs_inline": "Yes",
+    "notes": "Upon transfer, the Options are automatically and irrevocably cancelled, subject to necessary corporate resolutions being adopted by the Company.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Transfer of Options"
+  },
+  {
+    "clause_id": "SPA22.2 (c)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "2",
+    "clause": "2.2 (c)",
+    "full_text": "(c)\nBuyer shall not be obliged to complete the purchase of any of the:\n(i)\nClosing Shares and Options unless the purchase of all of the Closing Shares and Options is completed simultaneously at the Closing;and\n(ii)\nSubsequent Closing Shares and Options unless the purchase of all of the Subsequent Closing Shares and Options is completedsimultaneously at the Subsequent Closing\nin each case in accordance with the terms of this Agreement",
+    "category": "Transfer Provisions",
+    "sub_category": "Completion Conditions",
+    "jurisdiction": "General",
+    "keywords": "obligation, simultaneous purchase, Closing Shares, Subsequent Closing Shares, Options",
+    "tags": "purchase conditions, closing requirements",
+    "definitions_used": "Buyer, Sellers, Closing Shares, Subsequent Closing Shares, Options",
+    "related_clauses": "2.1, 2.2(a)",
+    "cross_refs_inline": "Yes",
+    "notes": "Buyer is not obliged to complete purchase of any portion unless the entire tranche of Closing Shares and Options or Subsequent Closing Shares and Options are purchased simultaneously as per agreement terms.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Closing Conditions"
+  },
+  {
+    "clause_id": "SPA22.3 (a)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "2",
+    "clause": "2.3 (a)",
+    "full_text": "2.3\nWaiver of Certain Rights\n(a)\nEach Seller hereby irrevocably waives and undertakes not to invoke or otherwise exercise all first refusal, redemption, or similar rightswhich any of them may have with respect to the Shares or Options under the Shareholders’ Agreement, articles of association of theCompany or otherwise in respect of the transfer of the Shares and Options to Buyer at Closing and at Subsequent Closing, as applicable",
+    "category": "Waiver Provisions",
+    "sub_category": "Waiver of Rights",
+    "jurisdiction": "General",
+    "keywords": "irrevocable waiver, first refusal rights, redemption rights, Shareholdersâ€™ Agreement, articles of association, transfer",
+    "tags": "waiver of transfer rights, contractual rights",
+    "definitions_used": "Sellers, Shareholdersâ€™ Agreement, Articles of Association",
+    "related_clauses": "2.1, 2.2",
+    "cross_refs_inline": "Yes",
+    "notes": "Sellers irrevocably waive any first refusal, redemption, or similar rights under shareholder agreements or company documents that might delay or restrict transfer of Shares and Options to Buyer at Closing and Subsequent Closing.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Waiver of Rights"
+  },
+  {
+    "clause_id": "SPA22.3 (b)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "2",
+    "clause": "2.3 (b)",
+    "full_text": "(b)\nEach Seller continuing to hold Options after the Closing hereby irrevocably waives and undertakes not to invoke or otherwise exercise anyrights pertaining to the Options, including, but not limited to the right to subscribe for Shares pursuant to the Options",
+    "category": "Waiver Provisions",
+    "sub_category": "Waiver of Option Rights",
+    "jurisdiction": "General",
+    "keywords": "irrevocable waiver, rights pertaining to Options, right to subscribe for Shares",
+    "tags": "waiver of option rights",
+    "definitions_used": "Sellers, Options",
+    "related_clauses": "2.1, 2.2",
+    "cross_refs_inline": "Yes",
+    "notes": "Sellers retaining Options post-Closing waive all rights relating to such Options including subscription rights to Shares under those Options.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Waiver of Rights"
+  },
+  {
+    "clause_id": "SPA22.1",
+    "spa_source": "18Celcuity Inc",
+    "article": "2",
+    "clause": "2.1",
+    "full_text": "2.1. On the Closing Date, upon the terms and subject to the conditions set forth herein, the Company will issueand sell to the Investors, and the Investors will purchase, severally and not jointly, (i) the number of shares of Common Stock setforth opposite the name of such Investor under the heading “Number of Common Shares to be Purchased” on\nExhibit A\nattachedhereto (the “\nSchedule of Investors\n”) in exchange for consideration equal to $5.75 per Common Share, (ii) the number of shares ofPreferred Stock set forth opposite the name of such Investor under the heading “Number of Preferred Shares to be Purchased” onthe Schedule of Investors in exchange for consideration equal to $57.50 per Preferred Share, and (iii) Warrants to purchase suchnumber of Preferred Warrant Shares as set forth opposite the name of such Investor under the heading “Number of PreferredWarrant Shares Underlying Warrants” on the Schedule of Investors, each with an exercise price of $80.50 per Preferred WarrantShare.",
+    "category": "Purchase & Sale",
+    "sub_category": "Share Issuance & Sale",
+    "jurisdiction": "General",
+    "keywords": "Closing Date, Company, Investors, issue, sell, purchase, Common Stock, Preferred Stock, Warrants, Exhibit A, Schedule of Investors, consideration, exercise price",
+    "tags": "Share Purchase, Pricing, Securities",
+    "definitions_used": "Schedule of Investors (Exhibit A)",
+    "related_clauses": "2.2",
+    "cross_refs_inline": "Yes",
+    "notes": "Sets forth the obligations of the Company to issue and sell shares and warrants to investors on the Closing Date.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Share Purchase & Issuance"
+  },
+  {
+    "clause_id": "SPA22.2.",
+    "spa_source": "18Celcuity Inc",
+    "article": "2",
+    "clause": "2.2.",
+    "full_text": "2.2. Notwithstanding anything to the contrary herein and the Investors’ respective subscription amounts set forthon the Schedule of Investors, (a) the number of Common Shares purchased by an Investor (and its Affiliates) at the Closinghereunder shall not, when aggregated with all other shares of Common Stock owned by such Investor (and its Affiliates) at suchtime, result in such Investor beneficially owning (as determined in accordance with Section 13(d) of the Exchange Act) in excess of9.99% of the Common Stock issued and outstanding immediately prior to the Closing (the “\nBeneficial Ownership Maximum\n”), and(b) to the extent that an Investor determines, in its sole discretion, that pursuant to the transactions contemplated hereby suchInvestor would beneficially own Common Stock of the Company in excess of the Beneficial Ownership Maximum, then suchInvestor’s subscription amount, to the extent that it would otherwise exceed the Beneficial Ownership Maximum immediately priorto the Closing, shall be automatically adjusted, to the extent necessary, to provide for the Investor’s purchase of Preferred Shares inlieu of Common Shares.",
+    "category": "Purchase & Sale",
+    "sub_category": "Ownership & Subscription Restrictions",
+    "jurisdiction": "General",
+    "keywords": "Beneficial Ownership Maximum, 9.99%, Exchange Act Section 13(d), subscription amount, Common Shares, Preferred Shares, adjustment, sole discretion",
+    "tags": "Ownership Limit, Beneficial Ownership, Subscription Adjustment",
+    "definitions_used": "Beneficial Ownership Maximum",
+    "related_clauses": "2.1",
+    "cross_refs_inline": "Yes",
+    "notes": "Limits investorsâ€™ beneficial ownership to a maximum threshold and provides automatic adjustment from Common to Preferred shares.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Share Purchase & Issuance"
+  },
+  {
+    "clause_id": "SPA22.1",
+    "spa_source": "19B4MC Gold Mines, Inc",
+    "article": "2",
+    "clause": "2.1",
+    "full_text": "2.1\tDate and Time.  Subject to all of the terms and conditions set forth in this Share Purchase Agreement being satisfied,\nthe closing of the sale of Shares contemplated by this Share Agreement (the “Closing”) shall take place on the Closing Date and at such place as the Seller and the Share Purchaser shall mutually agree. The Closing shall not occur until the Company made all required filings with the Securities and Exchange Commission (the “SEC”) pursuant to the requirements of the Securities Exchange Act of 1934 (the “Exchange Act”), including without limitation Section 12(g) thereof, through the Closing Date; specifically, the Company must file Form 10-Ks for the years ended December 31, 2013 and 2014, and Forms 10-Q the three month periods ended March 31, 2014, June 30, 2014, September 30, 2014, and March 31, 2015 (the “SEC Filings”).  In the event that the Closing has not occurred and the Share Purchaser has failed to deliver the $26,023.80 consideration by the later of (a) the date that is 10 days after the SEC Filings have been duly filed and become effective under the Exchange Act and (b) the Closing Date, other than a failure to close due to a default, material breach of representation or failure to satisfy any condition by or on behalf of the Seller, then the Seller shall have the option to terminate this Agreement with no liability or obligation to Share Purchaser.",
+    "category": "Purchase & Sale",
+    "sub_category": "Consideration for Shares",
+    "jurisdiction": "General",
+    "keywords": "Consideration, Shares, payment, Closing Date, gross sum",
+    "tags": "Payment Terms, Closing",
+    "definitions_used": "Closing Date",
+    "related_clauses": "1",
+    "cross_refs_inline": "Yes",
+    "notes": "Defines the purchase price for Shares and deadline for payment by Purchase Date",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Share Purchase & Issuance"
+  },
+  {
+    "clause_id": "SPA22.2",
+    "spa_source": "19B4MC Gold Mines, Inc",
+    "article": "2",
+    "clause": "2.2",
+    "full_text": "2.2\tReserved.",
+    "category": "Closing",
+    "sub_category": "Date and Time of Closing",
+    "jurisdiction": "General",
+    "keywords": "Closing, Closing Date, mutual agreement, SEC Filings, Exchange Act, default, breach, termination",
+    "tags": "Closing Procedures, Condition",
+    "definitions_used": "SEC Filings, Exchange Act",
+    "related_clauses": "1, 2.4",
+    "cross_refs_inline": "Yes",
+    "notes": "Provides the conditions under which Closing occurs, requires SEC Filings, allows Seller to terminate if Purchaser fails to pay timely",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Closing & Settlement"
+  },
+  {
+    "clause_id": "SPA22.3",
+    "spa_source": "19B4MC Gold Mines, Inc",
+    "article": "2",
+    "clause": "2.3",
+    "full_text": "2.3\tDeliveries by Seller.  At the Closing, the Seller will deliver to the Share Purchaser the certificate[s] representing the Shares, duly endorsed or delivered with stock powers appropriately executed, in either case with medallion signature guarantee[s], in the name of the Share Purchaser, against delivery to the Seller by the Share Purchaser of the items set forth above.",
+    "category": "Closing",
+    "sub_category": "Deliveries by Seller",
+    "jurisdiction": "General",
+    "keywords": "Certificate, Shares, endorsement, stock powers, medallion signature guarantee, delivery",
+    "tags": "Deliverables, Securities Transfer",
+    "definitions_used": "",
+    "related_clauses": "2.1",
+    "cross_refs_inline": "Yes",
+    "notes": "Sellerâ€™s obligation to deliver properly endorsed share certificates to Purchaser at Closing",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Closing & Settlement"
+  },
+  {
+    "clause_id": "SPA22.4",
+    "spa_source": "19B4MC Gold Mines, Inc",
+    "article": "2",
+    "clause": "2.4",
+    "full_text": "2.4\tConditions to Share Purchaser’s Obligations.  Share Purchaser’s obligations to consummate the other transactions\ncontemplated hereby are subject to the fulfillment or satisfaction, prior to or on the Closing Date, of the following conditions; provided that these conditions are for Share Purchaser’s sole benefit, as applicable, and may be waived only by Share Purchaser at any time in its sole discretion by providing the Company with prior written notice thereof:",
+    "category": "Closing",
+    "sub_category": "Conditions to Share Purchaserâ€™s Obligations",
+    "jurisdiction": "General",
+    "keywords": "Representations and warranties, SEC Filings, good standing certificate, Company Agreement, Records, shareholder list",
+    "tags": "Closing Conditions, Buyer Obligations",
+    "definitions_used": "SEC Filings",
+    "related_clauses": "1, 2.1",
+    "cross_refs_inline": "Yes",
+    "notes": "Conditions precedent for Purchaserâ€™s obligation to close, which can be waived solely by Purchaser",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Conditions to Closing"
+  },
+  {
+    "clause_id": "SPA22.4.1",
+    "spa_source": "19B4MC Gold Mines, Inc",
+    "article": "2",
+    "clause": "2.4.1",
+    "full_text": "2.4.1\tThe representations and warranties of the Seller herein shall be true and correct as of the date when made\nand as of the Closing Date as though made at that time (except for representations and warranties that speak as of a specific date, which shall be true and correct as of such date), and the Seller shall have performed, satisfied and complied with the covenants, agreements and conditions required by this Agreement to be performed, satisfied or complied with by the Seller at or prior to the Closing Date.",
+    "category": "Closing",
+    "sub_category": "Accuracy of Sellerâ€™s Representations",
+    "jurisdiction": "General",
+    "keywords": "Representations, warranties, covenants, Closing Date",
+    "tags": "Representations & Warranties",
+    "definitions_used": "",
+    "related_clauses": "2.4",
+    "cross_refs_inline": "Yes",
+    "notes": "Requires Sellerâ€™s reps and warranties to be true at Closing and Seller to comply with covenants",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Conditions to Closing"
+  },
+  {
+    "clause_id": "SPA22.4.2",
+    "spa_source": "19B4MC Gold Mines, Inc",
+    "article": "2",
+    "clause": "2.4.2",
+    "full_text": "2.4.2\tThe Company shall have duly filed with the SEC the SEC Filings.",
+    "category": "Closing",
+    "sub_category": "SEC Filings Condition",
+    "jurisdiction": "General",
+    "keywords": "SEC Filings, Company filings",
+    "tags": "Regulatory Compliance",
+    "definitions_used": "SEC Filings",
+    "related_clauses": "2.4",
+    "cross_refs_inline": "Yes",
+    "notes": "Purchaserâ€™s condition that Company must have duly filed required SEC reports",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Conditions to Closing"
+  },
+  {
+    "clause_id": "SPA22.4.3",
+    "spa_source": "19B4MC Gold Mines, Inc",
+    "article": "2",
+    "clause": "2.4.3",
+    "full_text": "2.4.3\tSeller shall have delivered to Share Purchaser evidence as of a date within 10 days prior to the Closing Date\nof the good standing and corporate existence of the Company issued by the Secretary of State of the State of Nevada.",
+    "category": "Closing",
+    "sub_category": "Good Standing Certificate",
+    "jurisdiction": "General",
+    "keywords": "Good standing, corporate existence, Secretary of State, Nevada",
+    "tags": "Corporate Status, Due Diligence",
+    "definitions_used": "",
+    "related_clauses": "2.4",
+    "cross_refs_inline": "Yes",
+    "notes": "Seller must provide recent evidence of Companyâ€™s good standing and corporate existence from Nevada",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Conditions to Closing"
+  },
+  {
+    "clause_id": "SPA22.4.4",
+    "spa_source": "19B4MC Gold Mines, Inc",
+    "article": "2",
+    "clause": "2.4.4",
+    "full_text": "2.4.4\tThe Company Agreement shall have been duly executed and all conditions to the obligations of Share Purchaser thereunder shall have been satisfied or duly waived, and the closing thereunder shall have occurred simultaneously with the Closing.",
+    "category": "Closing",
+    "sub_category": "Company Agreement and Closing",
+    "jurisdiction": "General",
+    "keywords": "Company Agreement, execution, satisfaction of conditions, simultaneous closing",
+    "tags": "Contractual Condition",
+    "definitions_used": "",
+    "related_clauses": "2.4",
+    "cross_refs_inline": "Yes",
+    "notes": "Condition that Company Agreement is duly executed and closed simultaneously with Share Purchase Agreement closing",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Conditions to Closing"
+  },
+  {
+    "clause_id": "SPA22.4.5",
+    "spa_source": "19B4MC Gold Mines, Inc",
+    "article": "2",
+    "clause": "2.4.5",
+    "full_text": "2.4.5\tReceipt not less than 10 prior to the Closing Date of (i) all Records, (ii) a current shareholder list of the Company and (iii) copies of all federal and state tax returns filed by the company for all tax years and periods commencing January 1, 2010.",
+    "category": "Closing",
+    "sub_category": "Delivery of Records and Lists",
+    "jurisdiction": "General",
+    "keywords": "Records, shareholder list, tax returns",
+    "tags": "Due Diligence, Information",
+    "definitions_used": "",
+    "related_clauses": "2.4",
+    "cross_refs_inline": "Yes",
+    "notes": "Seller must deliver corporate records, shareholder list, and tax returns prior to Closing",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Conditions to Closing"
+  },
+  {
+    "clause_id": "SPA22.1",
+    "spa_source": "20INCONTACT, INC.",
+    "article": "2",
+    "clause": "2.1",
+    "full_text": "2.1\nClosing\n. The purchase, sale and issuance of the Shares (the “\nClosing\n”) shall take place at the offices of Wilson SonsiniGoodrich & Rosati, Professional Corporation 650 Page Mill Road, Palo Alto, California 94304, as soon as reasonably practicable, andno later than 5:00 p.m., Salt Lake City, Utah time, on the date hereof provided that all the conditions to the Closing set forth in Section6 are satisfied or, if not, on the second business day after the satisfaction or waiver of all the conditions to the Closing set forth inSection 6, or such later date as the Company and Investor shall mutually agree (the “\nClosing Date\n”).",
+    "category": "Closing",
+    "sub_category": "Closing Mechanics",
+    "jurisdiction": "California/Utah",
+    "keywords": "Closing, Office, Wilson Sonsini, timing, mutual agreement, business day, conditions",
+    "tags": "Closing Procedures, Location",
+    "definitions_used": "Closing Date, Conditions",
+    "related_clauses": "6, 2.2",
+    "cross_refs_inline": "Yes",
+    "notes": "Specifies place, time, and prerequisites for closing, referencing Section 6 for conditions precedent.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Closing & Settlement"
+  },
+  {
+    "clause_id": "SPA22.2",
+    "spa_source": "20INCONTACT, INC.",
+    "article": "2",
+    "clause": "2.2",
+    "full_text": "2.2\nDelivery\n. On the Closing Date, the Company shall deliver the certificates representing the Shares to Investor, which shall beregistered in the name or names and shall be in such denominations as Investor may request at least one (1) business day prior to theClosing Date, which delivery shall be made against payment of the purchase price for the Shares, by check payable to the Company orwire transfer in accordance with the Company’s written instructions delivered to Investor at least one (1) business day prior to theClosing Date.",
+    "category": "Closing",
+    "sub_category": "Delivery of Shares and Payment",
+    "jurisdiction": "General",
+    "keywords": "Closing Date, delivery, certificates, registration, denomination, payment, wire transfer",
+    "tags": "Delivery Obligations, Payment Terms",
+    "definitions_used": "Shares, Purchase Price",
+    "related_clauses": "1.1, 2.1",
+    "cross_refs_inline": "Yes",
+    "notes": "Company must deliver certificates for Shares registered as requested; Investor pays by check or wire at closing.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Closing & Settlement"
+  }
+]

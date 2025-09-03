@@ -1,0 +1,768 @@
+[
+  {
+    "clause_id": "MB-Tekelec-Parties-01",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "Intro",
+    "clause": "Parties - Seller Entity",
+    "full_text": "mBalance Holding B.V., a private limited liability company incorporated in the Netherlands, corporate seat in Amsterdam, address Paasheuvelweg 22b, 1105 BJ Amsterdam Zuidoost (“Seller”).",
+    "category": "Parties",
+    "sub_category": "Seller Entity",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Seller",
+      "corporate entity"
+    ],
+    "tags": [
+      "Parties",
+      "Seller"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Defines Seller company with full legal and address details.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Parties"
+  },
+  {
+    "clause_id": "MB-Tekelec-Parties-02",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "Intro",
+    "clause": "Parties - Individual Shareholder MVO",
+    "full_text": "J.M. van Ouwerkerk, born 25 July 1967 in Utrecht, residing at Hallstein-Nes 15, 1862 AS Bergen, Netherlands (“MVO”).",
+    "category": "Parties",
+    "sub_category": "Individual Shareholder",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Individual shareholder MVO"
+    ],
+    "tags": [
+      "Parties",
+      "Individuals"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Identifies first individual shareholder with personal details.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Parties"
+  },
+  {
+    "clause_id": "MB-Tekelec-Parties-03",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "Intro",
+    "clause": "Parties - Individual Shareholder Nooren",
+    "full_text": "E.J.L. Nooren, born 16 August 1969 in Breda, residing at Burgemeester Passtoorsstraat 58, 4835 KG Breda, Netherlands (“Nooren”), together with MVO the “Individual Shareholders”.",
+    "category": "Parties",
+    "sub_category": "Individual Shareholder",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Individual shareholder Nooren"
+    ],
+    "tags": [
+      "Parties",
+      "Individuals"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Identifies second individual shareholder with personal details; collectively referred to as Individual Shareholders.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Parties"
+  },
+  {
+    "clause_id": "MB-Tekelec-Parties-04",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "Intro",
+    "clause": "Parties - Entity MVO B.V.",
+    "full_text": "MVO Consulting B.V., a private limited liability company incorporated in Netherlands, corporate seat Harmelen, address Hallstein-Nes 15, 1862 AS Bergen, Netherlands (“MVO B.V.”).",
+    "category": "Parties",
+    "sub_category": "Seller Entity",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Seller-related entity MVO B.V."
+    ],
+    "tags": [
+      "Parties",
+      "Seller"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Identifies corporate entity related to MVO individual shareholder.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Parties"
+  },
+  {
+    "clause_id": "MB-Tekelec-Parties-05",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "Intro",
+    "clause": "Parties - Entity Nooren B.V.",
+    "full_text": "Nooren Consulting B.V., a private limited company incorporated in Netherlands, corporate seat Nigtevecht, address Burgemeester Passtoorsstraat 58, 4835 KG Breda, Netherlands (“Nooren B.V.”).",
+    "category": "Parties",
+    "sub_category": "Seller Entity",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Seller-related entity Nooren B.V."
+    ],
+    "tags": [
+      "Parties",
+      "Seller"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Identifies corporate entity related to Nooren individual shareholder.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Parties"
+  },
+  {
+    "clause_id": "MB-Tekelec-Parties-06",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "Intro",
+    "clause": "Parties - Entity WD-IT B.V.",
+    "full_text": "WD-IT Holding B.V., a private limited liability company incorporated in Netherlands, corporate seat Delft, address Van Foreestweg 167, 2614 CG Delft, Netherlands (“WD-IT B.V.”). Collectively with MVO B.V. and Nooren B.V. referred to as “Seller Shareholders”.",
+    "category": "Parties",
+    "sub_category": "Seller Shareholders",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Seller Shareholders entities"
+    ],
+    "tags": [
+      "Parties",
+      "Seller"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Defines key seller shareholder entities collectively designated as Seller Shareholders.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Parties"
+  },
+  {
+    "clause_id": "MB-Tekelec-Parties-07",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "Intro",
+    "clause": "Parties - Purchaser",
+    "full_text": "Tekelec International, SPRL, a private limited liability company incorporated in Belgium, registered address Avenue Louise 149, BTE 24, 1050 Bruxelles, Belgium (“Purchaser”).",
+    "category": "Parties",
+    "sub_category": "Purchaser Entity",
+    "jurisdiction": "Belgium",
+    "keywords": [
+      "Purchaser company",
+      "Tekelec Int’l"
+    ],
+    "tags": [
+      "Parties",
+      "Purchaser"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Identifies Purchaser corporate entity with registered jurisdiction and address.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Parties"
+  },
+  {
+    "clause_id": "MB-Tekelec-Parties-08",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "Intro",
+    "clause": "Parties - Purchaser Parent",
+    "full_text": "Tekelec, a California corporation, with registered address at 5200 Paramount Parkway, Morrisville, North Carolina, 27560, United States (“Purchaser Parent”).",
+    "category": "Parties",
+    "sub_category": "Purchaser Parent",
+    "jurisdiction": "USA",
+    "keywords": [
+      "Purchaser Parent company"
+    ],
+    "tags": [
+      "Parties",
+      "Purchaser"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Defines ultimate parent company of Purchaser Party for the transaction.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Parties"
+  },
+  {
+    "clause_id": "MB-Tekelec-Recital-01",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "Intro",
+    "clause": "Recital (A)",
+    "full_text": "Seller holds all of the issued shares (\"Shares\") in mBalance Group B.V., a limited liability company incorporated in the Netherlands, with corporate seat and address as stated.",
+    "category": "Recitals",
+    "sub_category": "Ownership Foundation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Seller",
+      "Shares",
+      "Company"
+    ],
+    "tags": [
+      "Recitals"
+    ],
+    "definitions_used": [
+      "Shares",
+      "Company"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Establishes ownership of all issued shares in company by Seller.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Recitals"
+  },
+  {
+    "clause_id": "MB-Tekelec-Recital-02",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "Intro",
+    "clause": "Recital (B)",
+    "full_text": "Seller Shareholders and Stichting Administratiekantoor mBalance (\"STAK\") collectively hold all issued shares of Seller. MVO and Nooren each hold 45.89% indirectly through MVO B.V. and Nooren B.V. respectively.",
+    "category": "Recitals",
+    "sub_category": "Shareholder Structure",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Shareholders",
+      "indirect holdings"
+    ],
+    "tags": [
+      "Recitals"
+    ],
+    "definitions_used": [
+      "Seller Shareholders"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Clarifies distribution of shares and shareholder structure within Seller.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Recitals"
+  },
+  {
+    "clause_id": "MB-Tekelec-Recital-03",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "Intro",
+    "clause": "Recital (C)",
+    "full_text": "Company holds, directly or indirectly, all issued shares in the companies listed in Paragraph 1 of Schedule 2 (\"Company Subsidiaries\").",
+    "category": "Recitals",
+    "sub_category": "Group Composition",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Company subsidiaries"
+    ],
+    "tags": [
+      "Recitals"
+    ],
+    "definitions_used": [
+      "Company Subsidiaries"
+    ],
+    "related_clauses": [
+      "Schedule 2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Defines the subsidiaries within the Company group relevant to transaction.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Recitals"
+  },
+  {
+    "clause_id": "MB-Tekelec-Recital-04",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "Intro",
+    "clause": "Recital (D)",
+    "full_text": "Seller and Purchaser executed a Term Sheet on 23 October 2008 setting out the general principles of the Transaction.",
+    "category": "Recitals",
+    "sub_category": "Transaction Background",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Term Sheet"
+    ],
+    "tags": [
+      "Recitals"
+    ],
+    "definitions_used": [
+      "Term Sheet"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Background on negotiation stage captured in Term Sheet.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Recitals"
+  },
+  {
+    "clause_id": "MB-Tekelec-Recital-05",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "Intro",
+    "clause": "Recital (E)",
+    "full_text": "General meeting of shareholders of Seller approved entering into and execution of this Agreement by Seller.",
+    "category": "Recitals",
+    "sub_category": "Corporate Approval",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Shareholder approval"
+    ],
+    "tags": [
+      "Recitals"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirms appropriate corporate governance approval.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Recitals"
+  },
+  {
+    "clause_id": "MB-Tekelec-Recital-06",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "Intro",
+    "clause": "Recital (F)",
+    "full_text": "Purchaser agreed with MVO and Nooren (through respective entities) on continuation of their management services to the Group.",
+    "category": "Recitals",
+    "sub_category": "Management Services",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Management agreements"
+    ],
+    "tags": [
+      "Recitals"
+    ],
+    "definitions_used": [
+      "MVO",
+      "Nooren"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures management continuity post-transaction.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Recitals"
+  },
+  {
+    "clause_id": "MB-Tekelec-Recital-07",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "Intro",
+    "clause": "Recital (G)",
+    "full_text": "Seller wishes to sell, and Purchaser to buy, the Shares subject to the Agreement terms (\"Transaction\").",
+    "category": "Recitals",
+    "sub_category": "Transaction Intent",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Transaction",
+      "Shares"
+    ],
+    "tags": [
+      "Recitals"
+    ],
+    "definitions_used": [
+      "Shares",
+      "Transaction"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Core transactional intent formalized.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Recitals"
+  },
+  {
+    "clause_id": "MB-Tekelec-Recital-08",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "Intro",
+    "clause": "Recital (H)",
+    "full_text": "Seller and Purchaser obtained all internal and external approvals and consents required for the Transaction.",
+    "category": "Recitals",
+    "sub_category": "Approvals & Consents",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Approvals",
+      "Consents"
+    ],
+    "tags": [
+      "Recitals"
+    ],
+    "definitions_used": [
+      "Approvals",
+      "Transaction"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirms regulatory and corporate approvals completed.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Recitals"
+  },
+  {
+    "clause_id": "MB-Tekelec-Recital-09",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "Intro",
+    "clause": "Recital (I)",
+    "full_text": "Notification and consultation pursuant to Netherlands Merger Code (SER-besluit Fusiegedragsregels 2000) with respect to the Transaction has been complied with.",
+    "category": "Recitals",
+    "sub_category": "Regulatory Compliance",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Merger Code compliance"
+    ],
+    "tags": [
+      "Recitals"
+    ],
+    "definitions_used": [
+      "Regulatory Compliance"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Legal requirement confirming merger notification and consultation procedures followed.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Recitals"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.Whereas(a)",
+    "spa_source": "Management Services Agreement",
+    "article": "Intro",
+    "clause": "Whereas(a)",
+    "full_text": "Nooren has substantial expertise in telecommunications and software programming, solution architecture, and development.",
+    "category": "Preamble",
+    "sub_category": "Expertise",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Expertise",
+      "Telecommunications"
+    ],
+    "tags": [
+      "Expertise"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Intro"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Declaration of Nooren’s expertise",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.Whereas(b)",
+    "spa_source": "Management Services Agreement",
+    "article": "Intro",
+    "clause": "Whereas(b)",
+    "full_text": "Nooren is willing to perform the services related to the expertise mentioned under recital (a) for mBalance and mBalance would like to assign the performance of such services.",
+    "category": "Preamble",
+    "sub_category": "Engagement",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Service Offering"
+    ],
+    "tags": [
+      "Expertise"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Intro"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Confirmation of service engagement",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.Whereas(c)",
+    "spa_source": "Management Services Agreement",
+    "article": "Intro",
+    "clause": "Whereas(c)",
+    "full_text": "Parties thereto wish to set out their agreements in this management services agreement (this “Agreement”).",
+    "category": "Preamble",
+    "sub_category": "Agreement Formation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Agreement Declaration"
+    ],
+    "tags": [
+      "Agreement"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Intro"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Mutual agreement to enter the MSA",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "PSA-Intro-Parties",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "Intro",
+    "clause": "Parties",
+    "full_text": "Parties are Seller (individual dealing with separate property) and Buyer (Enterra Energy Corp., Alberta corporation) with relevant addresses noted.",
+    "category": "Introductory",
+    "sub_category": "Parties",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "parties",
+      "seller",
+      "buyer"
+    ],
+    "tags": [
+      "PartiesClause"
+    ],
+    "definitions_used": [
+      "Seller",
+      "Buyer"
+    ],
+    "related_clauses": [
+      "—"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Establishes identities and contact details of SPA parties",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Introductory Clauses"
+  },
+  {
+    "clause_id": "PSA-Recital-A",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "Intro",
+    "clause": "Recital A",
+    "full_text": "Seller desires to sell and Buyer desires to purchase oil and gas interests, leases, wells, related properties and assets, and a majority of stock in Altex II.",
+    "category": "Recitals",
+    "sub_category": "Transaction Description",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "assets",
+      "sale",
+      "purchase",
+      "oil & gas",
+      "stock"
+    ],
+    "tags": [
+      "RecitalTransaction"
+    ],
+    "definitions_used": [
+      "Altex II",
+      "Altex"
+    ],
+    "related_clauses": [
+      "—"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Recital outlining the purpose and scope of the SPA transaction",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Recitals"
+  },
+  {
+    "clause_id": "PSA-Recital-B",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "Intro",
+    "clause": "Recital B",
+    "full_text": "Parties have reached agreement regarding the sale and purchase as detailed in the Agreement.",
+    "category": "Recitals",
+    "sub_category": "Agreement Confirmation",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "agreement",
+      "transaction"
+    ],
+    "tags": [
+      "RecitalAgreement"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "—"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Confirms mutual agreement reached between Parties",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Recitals"
+  },
+  {
+    "clause_id": "PSA-Intro-Parties",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "Intro",
+    "clause": "Parties",
+    "full_text": "Parties are Seller (individual dealing with separate property) and Buyer (Enterra Energy Corp., Alberta corporation) with relevant addresses noted.",
+    "category": "Introductory",
+    "sub_category": "Parties",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "parties",
+      "seller",
+      "buyer"
+    ],
+    "tags": [
+      "PartiesClause"
+    ],
+    "definitions_used": [
+      "Seller",
+      "Buyer"
+    ],
+    "related_clauses": [
+      "—"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Establishes identities and contact details of SPA parties",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Introductory Clauses"
+  },
+  {
+    "clause_id": "PSA-Recital-A",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "Intro",
+    "clause": "Recital A",
+    "full_text": "Seller desires to sell and Buyer desires to purchase oil and gas interests, leases, wells, related properties and assets, and a majority of stock in Altex II.",
+    "category": "Recitals",
+    "sub_category": "Transaction Description",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "assets",
+      "sale",
+      "purchase",
+      "oil & gas",
+      "stock"
+    ],
+    "tags": [
+      "RecitalTransaction"
+    ],
+    "definitions_used": [
+      "Altex II",
+      "Altex"
+    ],
+    "related_clauses": [
+      "—"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Recital outlining the purpose and scope of the SPA transaction",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Recitals"
+  },
+  {
+    "clause_id": "PSA-Recital-B",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "Intro",
+    "clause": "Recital B",
+    "full_text": "Parties have reached agreement regarding the sale and purchase as detailed in the Agreement.",
+    "category": "Recitals",
+    "sub_category": "Agreement Confirmation",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "agreement",
+      "transaction"
+    ],
+    "tags": [
+      "RecitalAgreement"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "—"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Confirms mutual agreement reached between Parties",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Recitals"
+  },
+  {
+    "clause_id": "SPAIntro",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "Intro",
+    "clause": "Intro",
+    "full_text": "SECURITIES PURCHASE AGREEMENT (the “Agreement”), dated as ofMarch 8, 2017, by and among Kadmon Holdings, Inc., a Delaware corporation,with its principal offices in New York, New York (the “Company”), and theinvestors listed on the Schedule of Buyers attached hereto (individually, a“Buyer” and collectively, the “Buyers”).",
+    "category": "Preliminary/Recitals",
+    "sub_category": "Agreement Identification",
+    "jurisdiction": "Delaware/New York",
+    "keywords": "Securities Purchase Agreement, Kadmon Holdings, Inc., Buyers, Schedule of Buyers, date, principal offices, Company, Buyer",
+    "tags": "Agreement Preamble, Parties",
+    "definitions_used": "Company, Buyer, Schedule of Buyers",
+    "related_clauses": "",
+    "cross_refs_inline": "No",
+    "notes": "Establishes the parties to the agreement, date, principal place of business, and identifies definition of â€œBuyer(s)â€ and â€œCompanyâ€.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Principal Agreement Info"
+  },
+  {
+    "clause_id": "SPAIntroRecital (A)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "Intro",
+    "clause": "Recital (A)",
+    "full_text": "WHEREAS:\nA.\nThe Company and each Buyer is executing and delivering thisAgreement in reliance upon the exemption from securities registration affordedby Section 4(a)(2) of the Securities Act of 1933, as amended, and the rules andregulations promulgated thereunder (the “1933 Act”).",
+    "category": "Preliminary/Recitals",
+    "sub_category": "Reliance on Exemption",
+    "jurisdiction": "US Federal (1933 Act)",
+    "keywords": "Exemption, Section 4(a)(2), Securities Act, 1933 Act, rules, regulations, unregistered offering",
+    "tags": "Exempt Offering, Regulation",
+    "definitions_used": "1933 Act, Section 4(a)(2)",
+    "related_clauses": "",
+    "cross_refs_inline": "No",
+    "notes": "States the Agreement relies on private placement exemption from registration under the Securities Act",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Agreement Background"
+  },
+  {
+    "clause_id": "SPAIntroRecital (B)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "Intro",
+    "clause": "Recital (B)",
+    "full_text": "B.\nEach Buyer wishes to purchase, and the Company wishes to sell, uponthe terms and conditions stated in this Agreement, that aggregate number ofshares of the Common Stock, par value $0.001 per share, of the Company (the“Common Stock”), set forth opposite such Buyer’s name in column (4) on theSchedule of Buyers (which aggregate amount for all Buyers together shall be6,767,855 shares of Common Stock and shall collectively be referred to herein asthe “Common Shares”), and (ii) a warrant to acquire up to that number ofadditional shares of Common Stock set forth opposite such Buyer's name incolumn (5) on the Schedule of Buyers (the “Warrants”), in substantially the formattached hereto as Exhibit A (as exercised, collectively, the “Warrant Shares”).",
+    "category": "Preliminary/Recitals",
+    "sub_category": "Purchase and Issuance of Securities",
+    "jurisdiction": "General",
+    "keywords": "Buyer, purchase, sale, Common Stock, Common Shares, Warrants, Warrant Shares, Schedule of Buyers, Exhibit A",
+    "tags": "Share Purchase, Issuance",
+    "definitions_used": "Common Shares, Warrants",
+    "related_clauses": "",
+    "cross_refs_inline": "No",
+    "notes": "Describes the partiesâ€™ agreement to buy/sell specific numbers of common shares and warrants under stated terms",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Agreement Background"
+  },
+  {
+    "clause_id": "SPAIntroRecital (C)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "Intro",
+    "clause": "Recital (C)",
+    "full_text": "C.\nContemporaneously with the execution and delivery of this Agreement,the parties hereto are executing and delivering a Registration Rights Agreement,substantially in the form attached hereto as Exhibit B (the “Registration RightsAgreement”) pursuant to which the Company has agreed to provide certainregistration rights with respect to the Common Shares and the Warrant Sharesunder the 1933 Act, and applicable state securities laws.",
+    "category": "Preliminary/Recitals",
+    "sub_category": "Registration Rights Agreement",
+    "jurisdiction": "General",
+    "keywords": "Registration Rights, Agreement, Exhibit B, registration, 1933 Act, state securities laws, contemporaneous closing",
+    "tags": "Registration Rights",
+    "definitions_used": "Registration Rights Agreement",
+    "related_clauses": "",
+    "cross_refs_inline": "No",
+    "notes": "Confirms simultaneous execution of Registration Rights Agreement for securities registration obligations under law",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Agreement Background"
+  },
+  {
+    "clause_id": "SPAIntroRecital (D)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "Intro",
+    "clause": "Recital (D)",
+    "full_text": "D.\nThe Common Shares, the Warrants and the Warrant Shares collectivelyare referred to herein as the “Securities",
+    "category": "Preliminary/Recitals",
+    "sub_category": "Definition of Securities",
+    "jurisdiction": "General",
+    "keywords": "Common Shares, Warrants, Warrant Shares, Securities",
+    "tags": "Defined Terms",
+    "definitions_used": "Securities, Common Shares, Warrants, Warrant Shares",
+    "related_clauses": "",
+    "cross_refs_inline": "No",
+    "notes": "Defines â€œSecuritiesâ€ as the collective reference to all equity and warrants issued and underlying shares",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Agreement Background"
+  },
+  {
+    "clause_id": "SPAIntroRecital (E)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "Intro",
+    "clause": "Recital (E)",
+    "full_text": "E.\nIn connection with the offering and sale of the Securities, the Companyhas entered into an engagement letter dated February 3, 2017 (the “EngagementLetter”) with Jefferies LLC and Piper Jaffray & Co., who are acting as PlacementAgents for the Securities (the “Agents”).\nNOW, THEREFORE, in consideration of the mutual promises made herein forother good and valuable consideration, the receipt and sufficiency of which arehereby acknowledged, the Company and each Buyer hereby agree as follows:",
+    "category": "Preliminary/Recitals",
+    "sub_category": "Placement Agent Engagement",
+    "jurisdiction": "General",
+    "keywords": "Placement Agents, Jefferies LLC, Piper Jaffray & Co., Engagement Letter, offering, sale",
+    "tags": "Placement Agent, Engagement",
+    "definitions_used": "Engagement Letter, Agents",
+    "related_clauses": "",
+    "cross_refs_inline": "No",
+    "notes": "Details the engagement of placement agents and the relevant engagement letter in respect of the securities offering",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Placement Agent Engagement"
+  }
+]

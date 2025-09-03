@@ -1,0 +1,1640 @@
+[
+  {
+    "clause_id": "MB-Tekelec-Warranties-9.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "9",
+    "clause": "9.1",
+    "full_text": "Seller's Warranties: The Seller represents and warrants to the Purchaser that the statements set out in Schedule 8 are true and accurate as at Closing.",
+    "category": "Warranties",
+    "sub_category": "Seller's Warranties",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Seller warranties"
+    ],
+    "tags": [
+      "Warranties"
+    ],
+    "definitions_used": [
+      "Schedule 8"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Core warranty clause linking Seller warranties to Schedule 8 at Closing.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Warranties"
+  },
+  {
+    "clause_id": "MB-Tekelec-Warranties-9.1.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "9",
+    "clause": "9.1.2",
+    "full_text": "No other warranties: The Purchaser acknowledges and agrees that the Seller makes no representation or warranty as to the accuracy of any forecasts, estimates, projections, statements of intent or statements of opinion howsoever provided to the Purchaser on or prior to the date hereof. The Purchaser acknowledges that no representations or warranties, express or implied, have been given or are given other than the Seller’s Warranties.",
+    "category": "Warranties",
+    "sub_category": "Purchaser's Acknowledgements",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Disclaimer",
+      "no forecasts"
+    ],
+    "tags": [
+      "Warranties"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Limits Seller’s warranties strictly to those expressly stated in Schedule 8, disclaiming forecasts.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Warranties"
+  },
+  {
+    "clause_id": "MB-Tekelec-Warranties-9.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "9",
+    "clause": "9.2",
+    "full_text": "Disclosure Limitations: Subject to Clause 9.6, the Seller's Warranties are limited only by, and the Seller shall not be in breach of or liable for any Seller's Warranty in respect of, the matters disclosed in the Disclosure Letter, the Data Room and the written information referred to in Paragraph 24 of Schedule 8, but only to the extent that such matters are disclosed in such a manner and in such detail and without reference to any other documentation or information (i) as to enable the Purchaser to make an informed and accurate assessment of the matter concerned and (ii) such that it is clear on the face of the document that the matter would make a Seller’s Warranty untrue or inaccurate, provided that:**",
+    "category": "Warranties",
+    "sub_category": "Disclosure",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Disclosure",
+      "warranty limitation"
+    ],
+    "tags": [
+      "Warranties"
+    ],
+    "definitions_used": [
+      "Disclosure Letter",
+      "Schedule 8"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Sets conditions under which disclosed matters limit Seller’s warranty liability.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Warranties"
+  },
+  {
+    "clause_id": "MB-Tekelec-Warranties-9.2.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "9",
+    "clause": "9.2.1",
+    "full_text": "Annex Limitation: if a Seller’s Warranty with respect to such matters makes reference to an Annex to the Disclosure Letter then such Seller’s Warranty shall be limited only by the matters completely and accurately disclosed in such Annex and not by any other Annex to the Disclosure Letter or any other document in the Data Room; and",
+    "category": "Warranties",
+    "sub_category": "Disclosure Annex",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Annex",
+      "warranty limitation"
+    ],
+    "tags": [
+      "Warranties"
+    ],
+    "definitions_used": [
+      "Disclosure Letter"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures warranty limitation applies only to matters disclosed in specific annex referenced.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Warranties"
+  },
+  {
+    "clause_id": "MB-Tekelec-Warranties-9.2.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "9",
+    "clause": "9.2.2",
+    "full_text": "No Limitation Warranty: if the Seller's Warranty states that it shall not be subject to limitations then such Seller's Warranty shall not be limited by matters disclosed in the Disclosure Letter or the Data Room or any other disclosures.",
+    "category": "Warranties",
+    "sub_category": "No Limitation Clause",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Warranty without limitation"
+    ],
+    "tags": [
+      "Warranties"
+    ],
+    "definitions_used": [
+      "Disclosure Letter"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Excludes disclosed matters from limiting any Seller warranty expressly stated as unlimited.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Warranties"
+  },
+  {
+    "clause_id": "MB-Tekelec-References",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "9",
+    "clause": "References",
+    "full_text": "\"Subject to the terms set forth in the Disclosure Letter, references in the Disclosure Letter to Paragraph numbers shall be to the Paragraphs in Schedule 8 to which the disclosure is most likely to relate. Such references are given for convenience only and shall not limit the effect of any of the disclosures, all of which, subject to Clause 9.6, are made against the Seller’s Warranties as a whole.\"",
+    "category": "References",
+    "sub_category": "Disclosure References",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "References",
+      "Disclosure Letter"
+    ],
+    "tags": [
+      "Disclosure"
+    ],
+    "definitions_used": [
+      "Disclosure Letter"
+    ],
+    "related_clauses": [
+      "Schedule 8"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Clarifies how Paragraph number references in Disclosure Letter relate to Schedule 8.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Disclosure References"
+  },
+  {
+    "clause_id": "MB-Tekelec-PurchaserWarranty-9.4",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "9",
+    "clause": "9.4",
+    "full_text": "\"The Purchaser represents and warrants to the Seller that, as of the date of this Agreement:\"",
+    "category": "Warranties",
+    "sub_category": "Purchaser Warranties",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Representations",
+      "Purchaser"
+    ],
+    "tags": [
+      "Warranties"
+    ],
+    "definitions_used": [
+      "Purchaser"
+    ],
+    "related_clauses": [
+      "Clause 9.4.1-3"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Introductory clause for Purchaser’s warranties to Seller.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Purchaser Warranties"
+  },
+  {
+    "clause_id": "MB-Tekelec-PurchaserWarranty-9.4.1a",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "9",
+    "clause": "9.4.1 (a)",
+    "full_text": "\"the Purchaser is validly existing and duly organised under the Laws of its jurisdiction of organisation;\"",
+    "category": "Warranties",
+    "sub_category": "Organizational Status",
+    "jurisdiction": "Relevant Jurisdiction",
+    "keywords": [
+      "Existence",
+      "Validity"
+    ],
+    "tags": [
+      "Warranties"
+    ],
+    "definitions_used": [
+      "Jurisdiction"
+    ],
+    "related_clauses": [
+      "Clause 9.4.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Affirms legal existence and valid organisation of Purchaser.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Purchaser Warranties"
+  },
+  {
+    "clause_id": "MB-Tekelec-PurchaserWarranty-9.4.1b",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "9",
+    "clause": "9.4.1 (b)",
+    "full_text": "\"no public announcements, notices or filings are required by the Purchaser relating to the Transaction except: (i) filing Form 8-K with US SEC including some information excluding confidential items, (ii) a press release, and (iii) customer and employee communication;\"",
+    "category": "Warranties",
+    "sub_category": "Disclosure Requirements",
+    "jurisdiction": "USA",
+    "keywords": [
+      "Filings",
+      "Publicity"
+    ],
+    "tags": [
+      "Warranties"
+    ],
+    "definitions_used": [
+      "Regulatory Filings"
+    ],
+    "related_clauses": [
+      "Clause 9.4.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Details Purchaser’s public filing obligations regarding Transaction.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Purchaser Warranties"
+  },
+  {
+    "clause_id": "MB-Tekelec-PurchaserWarranty-9.4.1c",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "9",
+    "clause": "9.4.1 (c)",
+    "full_text": "\"the Purchaser has the full power and authority to enter into and perform this Agreement and related documents, which when executed will be valid and binding obligations of the Purchaser;\"",
+    "category": "Warranties",
+    "sub_category": "Authority and Capacity",
+    "jurisdiction": "Relevant Jurisdiction",
+    "keywords": [
+      "Authority",
+      "Capacity"
+    ],
+    "tags": [
+      "Warranties"
+    ],
+    "definitions_used": [
+      "Corporate Authority"
+    ],
+    "related_clauses": [
+      "Clause 9.4.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Confirms Purchaser’s capacity and authority to enter Transaction and perform obligations.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Purchaser Warranties"
+  },
+  {
+    "clause_id": "MB-Tekelec-PurchaserWarranty-9.4.1d",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "9",
+    "clause": "9.4.1 (d)",
+    "full_text": "\"the Purchaser is not subject to voluntary or involuntary liquidation, administration, suspension of payments, or insolvency proceedings in any jurisdiction;\"",
+    "category": "Warranties",
+    "sub_category": "Financial Status",
+    "jurisdiction": "Relevant Jurisdiction",
+    "keywords": [
+      "Solvency",
+      "Insolvency"
+    ],
+    "tags": [
+      "Warranties"
+    ],
+    "definitions_used": [
+      "Corporate Status"
+    ],
+    "related_clauses": [
+      "Clause 9.4.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Assures Purchaser’s financial soundness and lack of insolvency.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Purchaser Warranties"
+  },
+  {
+    "clause_id": "MB-Tekelec-PurchaserWarranty-9.4.1e",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "9",
+    "clause": "9.4.1 (e)",
+    "full_text": "\"the Purchaser has taken or will have taken all corporate actions required to authorise entry into and performance of this Agreement and related documents;\"",
+    "category": "Warranties",
+    "sub_category": "Corporate Action",
+    "jurisdiction": "Relevant Jurisdiction",
+    "keywords": [
+      "Corporate authorisation"
+    ],
+    "tags": [
+      "Warranties"
+    ],
+    "definitions_used": [
+      "Corporate Authority"
+    ],
+    "related_clauses": [
+      "Clause 9.4.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Confirms internal corporate approvals for signing and performing Transaction.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Purchaser Warrant"
+  },
+  {
+    "clause_id": "MB-Tekelec-PurchaserWarranty-9.4.1f",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "9",
+    "clause": "9.4.1(f)",
+    "full_text": "\"at the relevant time for payment, Purchaser will be able to pay the Purchase Price from its existing banking facilities and available cash;\"",
+    "category": "Warranties",
+    "sub_category": "Payment Ability",
+    "jurisdiction": "Relevant Jurisdiction",
+    "keywords": [
+      "Payment ability"
+    ],
+    "tags": [
+      "Warranties"
+    ],
+    "definitions_used": [
+      "Purchase Price"
+    ],
+    "related_clauses": [
+      "Clause 9.4"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Purchaser’s warranty of available funds to pay Purchase Price.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Purchaser Warranties"
+  },
+  {
+    "clause_id": "MB-Tekelec-PurchaserWarranty-9.4.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "9",
+    "clause": "9.4.2",
+    "full_text": "\"it has carefully reviewed all written information provided in connection with the due diligence investigation and the documents in the Data Room;\"",
+    "category": "Warranties",
+    "sub_category": "Due Diligence Review",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Due diligence",
+      "review"
+    ],
+    "tags": [
+      "Warranties"
+    ],
+    "definitions_used": [
+      "Data Room"
+    ],
+    "related_clauses": [
+      "Clause 9.4"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Purchaser confirms thorough review of due diligence materials.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Purchaser Warranties"
+  },
+  {
+    "clause_id": "MB-Tekelec-PurchaserWarranty-9.4.3",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "9",
+    "clause": "9.4.3",
+    "full_text": "\"no senior executive or manager of any member or the Purchaser's Group is aware of any breach of the Seller's Warranties, provided that such awareness in relation to any Seller's Warranty set forth in Paragraph 11 of Schedule 8 shall be limited to claims for infringement of third party Intellectual Property rights resulting from the Purchaser's sale of Seller's products prior to the Closing Date.\"",
+    "category": "Warranties",
+    "sub_category": "Awareness of Breach",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Breach awareness"
+    ],
+    "tags": [
+      "Warranties"
+    ],
+    "definitions_used": [
+      "Seller's Warranties"
+    ],
+    "related_clauses": [
+      "Schedule 8"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Purchaser warrants no known breach of Seller warranties except specified IP claims.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Purchaser Warranties"
+  },
+  {
+    "clause_id": "MB-Tekelec-Liability-9.5.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "9",
+    "clause": "9.5.1",
+    "full_text": "\"The Purchaser shall have the right to claim the Losses suffered or incurred by the Purchaser as a result of any breach by the Seller under this Agreement, on a euro for euro basis, it being agreed that a Loss suffered by the relevant Group Company in respect of such breach shall, subject to any other limitations of liability set out in this Agreement, be deemed to be a Loss suffered by the Purchaser.\"",
+    "category": "Liability",
+    "sub_category": "Purchaser Claims",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Indemnity",
+      "breach claims"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [
+      "Group Companies"
+    ],
+    "related_clauses": [
+      "Clause 9.1",
+      "9.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Defines Purchaser’s right to claim losses euro-for-euro relating to breaches by Seller.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Liability"
+  },
+  {
+    "clause_id": "MB-Tekelec-Liability-9.5.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "9",
+    "clause": "9.5.2",
+    "full_text": "\"In the event of any breach by the Purchaser under this Agreement, the Seller shall, as its sole and exclusive remedy, have the right to claim the Losses suffered or incurred by the Seller as a result of such breach.\"",
+    "category": "Liability",
+    "sub_category": "Seller Claims",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Remedies",
+      "breach claims"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 9.4"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Limits Seller’s remedy exclusively to recovering losses resulting from Purchaser breach.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Liability"
+  },
+  {
+    "clause_id": "MB-Tekelec-Liability-9.5.3",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "9",
+    "clause": "9.5.3",
+    "full_text": "\"For purposes of this Agreement and subject to Clause 9.2, it is agreed that a breach of a Seller's Warranty shall occur where same is untrue or inaccurate as at any date on which the same is given.\"",
+    "category": "Liability",
+    "sub_category": "Breach Definition",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Breach definition"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [
+      "Seller's Warranty"
+    ],
+    "related_clauses": [
+      "Clause 9.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Defines when a Seller's Warranty qualifies as a breach (untrue/inaccurate at any time).",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Liability"
+  },
+  {
+    "clause_id": "MB-Tekelec-Liability-9.5.4",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "9",
+    "clause": "9.5.4",
+    "full_text": "\"The applicability of Articles 7:17 and 7:23 of the Netherlands Civil Code is hereby excluded.\"",
+    "category": "Liability",
+    "sub_category": "Exclusion of Law",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Exclusion",
+      "Civil Code"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [
+      "Netherlands Civil Code"
+    ],
+    "related_clauses": [
+      "Articles 7:17",
+      "7:23"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Excludes specific Dutch Civil Code articles from applying to Agreement liabilities.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Liability"
+  },
+  {
+    "clause_id": "MB-Tekelec-IPClause-9.IP",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "9",
+    "clause": "9 IP Clause",
+    "full_text": "\"Nothing in this Clause 9 shall be interpreted to prejudice or reduce any rights of the Purchaser relating to a breach of any of the Seller's Warranties set forth in Paragraph 11 of Schedule 8, including any limitation of any such Seller’s Warranties by the matters disclosed in the Disclosure Letter, the Data Room and the written information referred to in Paragraph 24 of Schedule 8.\"",
+    "category": "Warranties & IP Rights",
+    "sub_category": "Intellectual Property",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "IP rights",
+      "Seller’s warranties"
+    ],
+    "tags": [
+      "Warranties"
+    ],
+    "definitions_used": [
+      "Schedule 8",
+      "Disclosure Letter"
+    ],
+    "related_clauses": [
+      "Clause 9"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Clarifies that IP warranty rights and limitations survive and are not prejudiced by disclosures.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Warranties & Indemnities"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-9",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "9",
+    "clause": "9",
+    "full_text": "The Parties shall not disclose this Agreement or any confidential information in whatever form (including oral, written, visual or electronic form and excluding any information that is or becomes publicly available other than by breach of this Clause 9) obtained by any such Party in connection with this Agreement to any third party, except where disclosure is required pursuant to any statutory provision, the rules of any officially recognised exchange, the 2000 Merger Code (SER-besluit Fusiegedragsregels 2000) or a binding decision of a court or another government authority, provided that the Escrow Agent may disclose this Agreement (i) upon request by the AFM and/or the DNB Dutch regulatory authorities pursuant to regulations applicable to the Escrow Agent and/or (ii) upon request by the Escrow Agent’s external auditors who are subject to a confidentiality obligation with respect to this Agreement in connection with an audit of the Escrow Agent.",
+    "category": "Confidentiality",
+    "sub_category": "Disclosure",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Disclosure",
+      "Confidentiality",
+      "Regulatory Authorities"
+    ],
+    "tags": [
+      "Confidentiality"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Confidentiality and disclosure rights",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Disclosure"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.9.1",
+    "spa_source": "Management Services Agreement",
+    "article": "9",
+    "clause": "9.1",
+    "full_text": "The relationship is that of an independent contractor of mBalance. Nooren, its employees, agents, or subcontractors are not agents or employees of mBalance, have no power to bind mBalance, and mBalance has no control or authority over them. They shall not receive benefits payable to mBalance's employees.",
+    "category": "Management Services",
+    "sub_category": "Relationship",
+    "jurisdiction": "",
+    "keywords": [
+      "Independent Contractor"
+    ],
+    "tags": [
+      "Relationship"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 9.2"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Independent contractor status specified",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.9.2",
+    "spa_source": "Management Services Agreement",
+    "article": "9",
+    "clause": "9.2",
+    "full_text": "Nooren shall maintain its own payroll, tax, and accounting records, pay all applicable taxes, and hold mBalance harmless from any tax or social security liabilities arising from Nooren's business operations.",
+    "category": "Management Services",
+    "sub_category": "Payroll and Tax",
+    "jurisdiction": "",
+    "keywords": [
+      "Payroll",
+      "Taxes",
+      "Indemnity"
+    ],
+    "tags": [
+      "Records"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 9.1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Payroll & tax payment and indemnity",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "PSA-Art9-9.1",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "9",
+    "clause": "9.1",
+    "full_text": "Special Warranty of Title: Seller warrants and will defend title against claims by any person claiming by, through, or under Seller or Affiliate, but not otherwise.",
+    "category": "Warranties",
+    "sub_category": "Title Warranty",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "warranty of title",
+      "defend title"
+    ],
+    "tags": [
+      "Warranty"
+    ],
+    "definitions_used": [
+      "Title"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Seller’s limited warranty protecting Buyers’ title interests conveyed by SPA.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Warranties and Disclaimers"
+  },
+  {
+    "clause_id": "PSA-Art9-9.2",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "9",
+    "clause": "9.2",
+    "full_text": "Disclaimer: Buyer acknowledges that Properties are transferred “AS-IS, WHERE-IS” without any warranty except as expressly stated in Agreement. Seller disclaims all express and implied warranties including habitability, merchantability, fitness for a particular purpose, design, quality, productive capability, environmental claims, geology, reserves, and income derived. Buyer relies solely on Agreement representations and its own inspections and evaluations.",
+    "category": "Disclaimers",
+    "sub_category": "AS-IS Transfer",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "as-is",
+      "disclaimer",
+      "no warranties"
+    ],
+    "tags": [
+      "Disclaimer"
+    ],
+    "definitions_used": [
+      "Properties",
+      "Environmental Claims"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Extensive disclaimer limiting Seller’s liability to Buyer regarding asset condition and value representations.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Warranties and Disclaimers"
+  },
+  {
+    "clause_id": "PSA-Art9-9.1",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "9",
+    "clause": "9.1",
+    "full_text": "Special Warranty of Title: Seller warrants and will defend title against claims by any person claiming by, through, or under Seller or Affiliate, but not otherwise.",
+    "category": "Warranties",
+    "sub_category": "Title Warranty",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "warranty of title",
+      "defend title"
+    ],
+    "tags": [
+      "Warranty"
+    ],
+    "definitions_used": [
+      "Title"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Seller’s limited warranty protecting Buyers’ title interests conveyed by SPA.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Warranties and Disclaimers"
+  },
+  {
+    "clause_id": "PSA-Art9-9.2",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "9",
+    "clause": "9.2",
+    "full_text": "Disclaimer: Buyer acknowledges that Properties are transferred “AS-IS, WHERE-IS” without any warranty except as expressly stated in Agreement. Seller disclaims all express and implied warranties including habitability, merchantability, fitness for a particular purpose, design, quality, productive capability, environmental claims, geology, reserves, and income derived. Buyer relies solely on Agreement representations and its own inspections and evaluations.",
+    "category": "Disclaimers",
+    "sub_category": "AS-IS Transfer",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "as-is",
+      "disclaimer",
+      "no warranties"
+    ],
+    "tags": [
+      "Disclaimer"
+    ],
+    "definitions_used": [
+      "Properties",
+      "Environmental Claims"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Extensive disclaimer limiting Seller’s liability to Buyer regarding asset condition and value representations.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Warranties and Disclaimers"
+  },
+  {
+    "clause_id": "SPA99 (a)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "9",
+    "clause": "9 (a)",
+    "full_text": "9.\nMISCELLANEOUS.\n(a)\nGoverning Law; Jurisdiction; Jury Trial. All questions concerning theconstruction, validity, enforcement and interpretation of this Agreement shall begoverned by the internal laws of the State of New York, without giving effect toany choice of law or conflict of law provision or rule (whether of the State ofNew York or any other jurisdictions) that would cause the application of the lawsof any jurisdictions other than the State of New York. Each party herebyirrevocably submits to the exclusive jurisdiction of the state and federal courtssitting in The City of New York, Borough of Manhattan and each of theirrespective appellate courts for the adjudication of any dispute hereunder or inconnection herewith or with any transaction contemplated hereby or discussedherein, and hereby irrevocably waives, and agrees not to assert in any suit, actionor proceeding, any claim that it is not personally subject to the jurisdiction of anysuch court, that such suit, action or proceeding is brought in an inconvenientforum or that the venue of such suit, action or proceeding is improper. Eachparty hereby irrevocably waives personal service of process and consents toprocess being served in any such suit, action or proceeding by mailing a copythereof to such party at the address for such notices to it under this Agreementand agrees that such service shall constitute good and sufficient service ofprocess and notice thereof. Nothing contained herein shall be deemed to limit inany way any right to serve process in any manner permitted by law. If any partyhereto shall commence an action or proceeding to enforce any provisions of theTransaction Documents, then, in addition to the obligations of the Companyunder Section 9(k), the prevailing party in such action or proceeding shall bereimbursed by the non-prevailing party for its reasonable attorneys’ fees andother costs and expenses incurred with the investigation, preparation andprosecution of such action or proceeding. EACH PARTY HEREBYIRREVOCABLY WAIVES ANY RIGHT IT MAY HAVE, AND AGREES NOTTO REQUEST, A JURY TRIAL FOR THE ADJUDICATION OF ANYDISPUTE HEREUNDER OR IN CONNECTION WITH OR ARISING OUTOF THIS AGREEMENT OR ANY TRANSACTION CONTEMPLATEDHEREBY.\n7/24/25, 9:34 PM 10.1 SPA",
+    "category": "Miscellaneous",
+    "sub_category": "Governing Law & Jurisdiction",
+    "jurisdiction": "New York",
+    "keywords": "governing law, New York, jurisdiction, exclusive jurisdiction, state court, federal court, waiver, service of process, venue, personal jurisdiction, lawyers' fees, jury trial waiver",
+    "tags": "governing law, dispute resolution, venue, waiver, litigation risk",
+    "definitions_used": "State of New York, Transaction Documents, Parties",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Establishes New York law as governing; parties consent to exclusive jurisdiction of NY courts; waives inconvenient forum and jury trial rights; prevailing party entitled to attorneysâ€™ fees and costs.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99 (b)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "9",
+    "clause": "9 (b)",
+    "full_text": "(b)\nCounterparts. This Agreement may be executed in two or moreidentical counterparts, all of which shall be considered one and the sameagreement and shall become effective when counterparts have been signed byeach party and delivered to the other party; provided that a facsimile signatureshall be considered due execution and shall be binding upon the signatory theretowith the same force and effect as if the signature were an original, not a facsimilesignature.",
+    "category": "Miscellaneous",
+    "sub_category": "Counterparts",
+    "jurisdiction": "General",
+    "keywords": "counterparts, execution, facsimile, binding, signature, delivery",
+    "tags": "execution formalities, contract effectiveness",
+    "definitions_used": "Agreement, Parties",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Permits execution in multiple counterparts; facsimile/signatures considered binding and effective as originals.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99 (c)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "9",
+    "clause": "9 (c)",
+    "full_text": "(c)\nHeadings. The headings of this Agreement are for convenience ofreference and shall not form part of, or affect the interpretation of, thisAgreement",
+    "category": "Miscellaneous",
+    "sub_category": "Headings",
+    "jurisdiction": "General",
+    "keywords": "headings, convenience, reference, interpretation",
+    "tags": "contract interpretation, formatting",
+    "definitions_used": "Agreement, Clauses",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Headings are for convenience/reference only and do not affect interpretation of the Agreement.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99 (d)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "9",
+    "clause": "9 (d)",
+    "full_text": "(d)\nSeverability. If any provision of this Agreement shall be invalid orunenforceable in any jurisdiction, such invalidity or unenforceability shall notaffect the validity or enforceability of the remainder of this Agreement in thatjurisdiction or the validity or enforceability of any provision of this Agreement inany other jurisdiction.",
+    "category": "Miscellaneous",
+    "sub_category": "Severability",
+    "jurisdiction": "General",
+    "keywords": "severability, invalid provisions, unenforceable provisions, jurisdiction, remainder, enforceability",
+    "tags": "severability, contract validity",
+    "definitions_used": "Agreement",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Invalid or unenforceable provisions in any jurisdiction do not affect validity or enforceability of remaining provisions in that jurisdiction or elsewhere.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99 (e)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "9",
+    "clause": "9 (e)",
+    "full_text": "(e)\nEntire Agreement; Amendments. This Agreement and the otherTransaction Documents supersede all other prior oral or written agreementsbetween the Buyers, the Company, their affiliates and Persons acting on theirbehalf with respect to the matters discussed herein, and this Agreement, the otherTransaction Documents and the instruments referenced herein and thereincontain the entire understanding of the parties with respect to the matters coveredherein and therein and, except as specifically set forth herein or therein, neitherthe Company nor any Buyer makes any representation, warranty, covenant orundertaking with respect to such matters. No provision of this Agreement maybe amended other than by an instrument in writing signed by the Company andthe holders of Securities representing at least 67% of the amount of theSecurities, or, if prior to the Closing Date, the Buyers listed on the Schedule ofBuyers as being obligated to purchase at least 67% of the amount of theSecurities. No provision hereof may be waived other than by an instrument inwriting signed by the party against whom enforcement is sought. No suchamendment shall be effective to the extent that it applies to less than all of theholders of the Securities then outstanding. No consideration shall be offered orpaid to any Person to amend or consent to a waiver or modification of anyprovision of any of the Transaction Documents unless the same considerationalso is offered to all of the parties to the Transaction Documents, holders ofCommon Shares or holders of the Warrants, as the case may be. The Companyhas not, directly or indirectly, made any agreements with any Buyers relating tothe terms or conditions of the transactions contemplated by the TransactionDocuments except as set forth in the Transaction Documents. Without limitingthe foregoing, the Company confirms that, except as set forth in this Agreement,no Buyer has made any commitment or promise or has any other obligation toprovide any financing to the Company or otherwise. No consideration (includingany modification of any Transaction Document) shall be offered or paid to anyPerson to amend or consent to a modification of any provision of anyTransaction Document unless the same consideration is also offered to all of theparties to the Transaction Documents.",
+    "category": "Miscellaneous",
+    "sub_category": "Entire Agreement & Amendments",
+    "jurisdiction": "General",
+    "keywords": "entire agreement, supersede prior agreements, amendments, written amendments, holders consent, consideration, Transaction Documents, no side agreements, financing commitments",
+    "tags": "integration clause, amendments, waiver, consents",
+    "definitions_used": "Agreement, Transaction Documents, Securities, Buyers, Schedule of Buyers",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "SPA and Transaction Documents supersede prior agreements; amendments only valid if in writing and signed by Company and holders of â‰¥67% Securities or Buyers obligated for â‰¥67% of Securities prior to Closing; no side agreements or undisclosed financing commitments allowed.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99 (f)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "9",
+    "clause": "9 (f)",
+    "full_text": "(f)\nNotices. Any notices, consents, waivers or other communicationsrequired or permitted to be given under the terms of this Agreement must be inwriting and will be deemed to have been delivered: (i) upon receipt, whendelivered personally, (ii) when sent, if sent by email (provided that such sentemail is kept on file (whether electronically or otherwise) by the sending partyand the sending party does not receive an automatically generated message fromthe recipient’s email server that such email could not be delivered to suchrecipient, or (iii) one Business Day after deposit with an overnight courierservice, in each case properly addressed to the party to receive the same. The addresses and facsimile numbers for suchcommunications shall be:\nIf to the Company:\nKadmon Holdings, Inc.\n450 East 29th Street\nNew York, New York 10016\nEmail:\nlegal@kadmon.com\nFacsimile:\n(212) 355-7855\nAttention:\nSteven N. Gordon, Executive Vice President, General Counsel\nwith a copy (for informational purposes only) to:\nDavis Polk & Wardwell LLP\n450 Lexington Avenue\nNew York, New York 10017\nEmail:\nkadmon@dpw.com\nFacsimile:\n212-701-5762\nAttention:\nMichael Kaplan and Sophia Hudson\nIf to the Transfer Agent:\nAmerican Stock Transfer & Trust Company, LLC\n6201 15th Avenue\nBrooklyn, New York 11219\nEmail:\nlkies@amstock.com\nFacsimile:\n718-765-8711\nAttention:\nLindsay Kies\nIf to a Buyer, to its physical or electronic address set forth on the Schedule ofBuyers, with copies to such Buyer’s representatives as set forth on the Scheduleof Buyers.\nWith a copy (for informational purposes only) to:\nJefferies LLC\n520 Madison Avenue\nNew York, New York 10022\nFacsimile: (646) 619-4437\nAttention: General Counsel\nand\nJefferies LLC\n520 Madison Avenue\nNew York, New York 10022\nAttention: Equity Capital Markets\nand\nPiper Jaffray & Co.\n800 Nicollet Mall\nMinneapolis, Minnesota 55402\nFacsimile: (612) 303-1068 Attention: General Counsel\nand\nPiper Jaffray & Co.\n345 Park Avenue, Suite 1200\nNew York, NY 10154\nAttention: Equity Capital Markets\nor to such other physical or electronic address or to the attention of such otherPerson as the recipient party has specified by written notice given to each otherparty five (5) days prior to the effectiveness of such change. Writtenconfirmation of receipt (A) given by the recipient of such notice, consent, waiveror other communication, (B) mechanically or electronically generated by thesender’s email containing the time, date and recipient email address of suchtransmission, or (C) provided by an overnight courier service shall be rebuttableevidence of personal service, receipt by email or receipt from an overnightcourier service in accordance with clause (i), (ii) or (iii) above, respectively. Tothe extent that any notice provided pursuant to any Transaction Documentconstitutes, or contains material nonpublic information regarding the Companyor any of the Subsidiaries, the Company shall simultaneously file such noticewith the SEC pursuant to a Current Report on Form 8-K.",
+    "category": "Miscellaneous",
+    "sub_category": "Notices",
+    "jurisdiction": "General",
+    "keywords": "notices, consents, waivers, communication, delivery, email, courier, addresses, facsimile, parties, confirmations, receipt, SEC filings",
+    "tags": "communication, notices, delivery methods, contact info",
+    "definitions_used": "Parties, SEC, Buyers, Company, Transfer Agent",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Specifies methods and addresses for delivery of notices; defines deemed delivery timings; requires Company to file notices containing material nonpublic info with SEC simultaneously.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99 (g)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "9",
+    "clause": "9 (g)",
+    "full_text": "(g)\nSuccessors and Assigns. This Agreement shall be binding upon andinure to the benefit of the parties and their respective successors and assigns,including any purchasers of the Common Shares or the Warrants. The Companyshall not assign this Agreement or any rights or obligations hereunder without theprior written consent of the holders of at least 67% of the aggregate number ofRegistrable Securities issued and issuable hereunder (other than by merger). ABuyer may assign some or all of its rights hereunder without the consent of theCompany, in which event such assignee shall be deemed to be a Buyer hereunderwith respect to such assigned rights; provided that such assignee agrees inwriting to be bound, with respect to the transferred Securities, by the provisionsof the Transaction Documents that apply to the “Buyers.”",
+    "category": "Miscellaneous",
+    "sub_category": "Successors and Assigns",
+    "jurisdiction": "General",
+    "keywords": "successors, assigns, binding effect, purchasers, consent, transfer, assignees, writing, Buyers",
+    "tags": "succession, assignment rights, transfer",
+    "definitions_used": "Securities, Registrable Securities, Transaction Documents, Buyers",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Agreement binds and benefits parties and permitted successors/assigns; Company needs consent of holders of â‰¥67% Registrable Securities (except mergers); Buyers may assign rights without Company consent if assignee agrees to be bound.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99 (h)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "9",
+    "clause": "9 (h)",
+    "full_text": "(h)\nNo Third Party Beneficiaries. This Agreement is intended for thebenefit of the parties hereto and their respective permitted successors andassigns, and is not for the benefit of, nor may any provision hereof be enforcedby, any other Person, except that each Indemnitee shall have the right to enforcethe obligations of the Company with respect to Section 9(k) below.",
+    "category": "Miscellaneous",
+    "sub_category": "No Third Party Beneficiaries",
+    "jurisdiction": "General",
+    "keywords": "third party beneficiaries, enforcement, rights, Indemnitee",
+    "tags": "third party rights, beneficiaries",
+    "definitions_used": "Parties, Indemnitee",
+    "related_clauses": "9(k)",
+    "cross_refs_inline": "No",
+    "notes": "Only parties and permitted successors/assigns have enforcement rights; no other third parties can enforce Agreement except Indemnitees under Section 9(k).",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99 (i)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "9",
+    "clause": "9 (i)",
+    "full_text": "(i)\nSurvival. Unless this Agreement is terminated under Section 8, therepresentations and warranties of the Company and the Buyers contained inSections 2 and 3, and the agreements and covenants set forth in Sections 4, 8 and9 shall survive the Closing. Each Buyer shall be responsible only for its ownrepresentations, warranties, agreements and covenants hereunder.",
+    "category": "Miscellaneous",
+    "sub_category": "Survival",
+    "jurisdiction": "General",
+    "keywords": "survival, representations, warranties, covenants, Sections 2, 3, 4, 8, 9, Closing, Buyer",
+    "tags": "survival clause, obligations post-closing",
+    "definitions_used": "Agreement, Buyers, Company",
+    "related_clauses": "Sections 2,3,4,8,9",
+    "cross_refs_inline": "No",
+    "notes": "Representations, warranties and certain covenants survive Closing unless Agreement is terminated; Buyers liable only for own reps, warranties and covenants after Closing.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99 (j)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "9",
+    "clause": "9 (j)",
+    "full_text": "(j)\nFurther Assurances. Each party shall do and perform, or cause to bedone and performed, all such further acts and things, and shall execute anddeliver all such other agreements, certificates, instruments and documents, as anyother party may reasonably request in order to carry out the intent andaccomplish the purposes of this Agreement and the consummation of thetransactions contemplated hereby.",
+    "category": "Miscellaneous",
+    "sub_category": "Further Assurances",
+    "jurisdiction": "General",
+    "keywords": "further acts, documents, certificates, instruments, agreements, request, intent, consummation, transactions",
+    "tags": "cooperation clause, further acts",
+    "definitions_used": "Parties, Transaction Documents",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Parties agree to perform further acts and execute documents reasonably necessary to effectuate Agreementâ€™s intent and consummate contemplated transactions.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99 (k)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "9",
+    "clause": "9 (k)",
+    "full_text": "(k)\nIndemnification. In consideration of each Buyer’s execution anddelivery of the Transaction Documents and acquiring the Securities thereunderand in addition to all of the Company’s other obligations under the Transaction Documents, the Companyshall defend, protect, indemnify and hold harmless each Buyer and each otherholder of the Securities and all of their stockholders, partners, members, officers,directors, employees and direct or indirect investors (collectively, the“Indemnitees”) from and against any and all actions, causes of action, suits,claims, losses, costs, penalties, fees, liabilities and damages, and expenses inconnection therewith (irrespective of whether any such Indemnitee is a party tothe action for which indemnification hereunder is sought), and includingreasonable attorneys’ fees and disbursements (the “Indemnified Liabilities”),incurred by any Indemnitee as a result of, or arising out of, or relating to (a) anymisrepresentation or breach of any representation or warranty made by theCompany in the Transaction Documents or any certificate delivered by theCompany hereunder, (b) any breach of any covenant, agreement or obligation ofthe Company contained in the Transaction Documents or any certificatedelivered by the Company hereunder or (c) any cause of action, suit or claimbrought or made against such Indemnitee by a third party (including for thesepurposes a derivative action brought on behalf of the Company) and arising outof or resulting from the execution, delivery, performance or enforcement of theTransaction Documents or any certificate delivered by the Company hereunder,except, in each case, with respect to any Indemnified Liabilities that resultedfrom any Indemnitee’s gross negligence, willful misconduct or fraud or to theextent that a loss, claim, damage or liability is attributable to any Buyer’s breachof any of the representations, warranties, covenants or agreements made by suchBuyer in this Agreement or in the other Transaction Documents. To the extentthat the foregoing undertaking by the Company may be unenforceable for anyreason, the Company shall make the maximum contribution to the payment andsatisfaction of each of the Indemnified Liabilities which is permissible underapplicable law. Except as otherwise set forth herein, the mechanics andprocedures with respect to the rights and obligations under this Section 8(k) shallbe the same as those set forth in Section 6 of the Registration Rights Agreement.",
+    "category": "Indemnification",
+    "sub_category": "Companyâ€™s Indemnity Obligations",
+    "jurisdiction": "General",
+    "keywords": "indemnify, defend, hold harmless, Buyer, holder, stockholders, partners, officers, directors, employees, investors, claims, losses, liabilities, attorneysâ€™ fees, representation, warranty, breach, covenant, fraud, gross negligence, contribution",
+    "tags": "indemnification, liability allocation, risk management",
+    "definitions_used": "Indemnitees, Indemnified Liabilities, Buyers",
+    "related_clauses": "Section 6 (Registration Rights Agreement)",
+    "cross_refs_inline": "Yes",
+    "notes": "Company agrees to indemnify and hold harmless Buyers and related parties against losses arising from Companyâ€™s misrepresentations, breaches, covenants, or third-party claims related to Transaction Documents, except for losses caused by Buyerâ€™s gross negligence, willful misconduct, fraud, or Buyer breach. Contribution clause applies if indemnity unenforceable.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Indemnification and Liability"
+  },
+  {
+    "clause_id": "SPA99 (l)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "9",
+    "clause": "9 (l)",
+    "full_text": "(l)\nNo Strict Construction. The language used in this Agreement will bedeemed to be the language chosen by the parties to express their mutual intent,and no rules of strict construction will be applied against any party.",
+    "category": "General Provisions",
+    "sub_category": "No Strict Construction",
+    "jurisdiction": "General",
+    "keywords": "interpretation, language, intent, strict construction, parties",
+    "tags": "contract interpretation, legal construction",
+    "definitions_used": "Agreement",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Clause confirms contractual language reflects parties' intent, and no strict construction rules will be applied against any party (no ambiguity resolved against drafter).",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Interpretation"
+  },
+  {
+    "clause_id": "SPA99 (m)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "9",
+    "clause": "9 (m)",
+    "full_text": "(m)\nRemedies. Each Buyer and each holder of the Securities shall haveall rights and remedies set forth in the Transaction Documents and all rights andremedies which such holders have been granted at any time under any otheragreement or contract and all of the rights which such holders have under anylaw. Any Person having any rights under any provision of this Agreement shallbe entitled to enforce such rights specifically (without posting a bond or othersecurity), to recover damages by reason of any breach of any provision of thisAgreement and to exercise all other rights granted by law. Furthermore, theCompany recognizes that in the event that it fails to perform, observe, ordischarge any or all of its obligations under the Transaction Documents, anyremedy at law may prove to be inadequate relief to the Buyers. The Companytherefore agrees that the Buyers shall be entitled to seek temporary andpermanent injunctive relief in any such case without the necessity of provingactual damages and without posting a bond or other security.",
+    "category": "Remedies",
+    "sub_category": "Buyerâ€™s Remedies",
+    "jurisdiction": "General",
+    "keywords": "rights, remedies, specific performance, damages, equity, injunctive relief, bond, security, breach, Transaction Documents",
+    "tags": "remedies, enforcement, equity relief",
+    "definitions_used": "Buyers, Company, Transaction Documents",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Buyers have all remedies under Transaction Documents, contracts, and law, including equitable remedies such as injunctive relief without bond requirement; recognizes law remedies may be inadequate, permitting specific enforcement.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Remedies and Enforcement"
+  },
+  {
+    "clause_id": "SPA99 (n)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "9",
+    "clause": "9 (n)",
+    "full_text": "(n)\nRescission and Withdrawal Right. Notwithstanding anything to thecontrary contained in (and without limiting any similar provisions of) theTransaction Documents, whenever any Buyer exercises a right, election, demandor option under a Transaction Document and the Company does not timelyperform its related obligations within the periods therein provided, then suchBuyer may rescind or withdraw, in its sole discretion from time to time uponwritten notice to the Company, any relevant notice, demand or election in whole or inpart without prejudice to its future actions and rights",
+    "category": "Remedies",
+    "sub_category": "Rescission and Withdrawal",
+    "jurisdiction": "General",
+    "keywords": "rescind, withdraw, election, demand, notice, performance, Company, obligations",
+    "tags": "contract remedies, non-performance",
+    "definitions_used": "Buyers, Company",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Buyers may rescind or withdraw any notice, election, or demand made under Transaction Documents if Company fails to timely perform corresponding obligations, without prejudice to future rights.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Remedies and Enforcement"
+  },
+  {
+    "clause_id": "SPA99 (o)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "9",
+    "clause": "9 (o)",
+    "full_text": "(o)\nPayment Set Aside. To the extent that the Company makes a paymentor payments to the Buyers hereunder or pursuant to any of the other TransactionDocuments or the Buyers enforce or exercise their rights hereunder orthereunder, and such payment or payments or the proceeds of such enforcementor exercise or any part thereof are subsequently invalidated, declared to befraudulent or preferential, set aside, recovered from, disgorged by or are requiredto be refunded, repaid or otherwise restored to the Company, a trustee, receiveror any other Person under any law (including, without limitation, any bankruptcylaw, foreign, state or federal law, common law or equitable cause of action), thento the extent of any such restoration the obligation or part thereof originallyintended to be satisfied shall be revived and continued in full force and effect asif such payment had not been made or such enforcement or setoff had notoccurred.",
+    "category": "Remedies",
+    "sub_category": "Payment Set Aside",
+    "jurisdiction": "General",
+    "keywords": "payment, enforcement, invalidation, fraudulent, preference, set aside, recovery, disgorgement, refund, bankruptcy, law, obligation",
+    "tags": "payment recovery, insolvency law",
+    "definitions_used": "Buyers, Company",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "If payments made or rights enforced by Buyers are later invalidated or recovered due to bankruptcy or other laws, corresponding obligations revive as if payments were not made.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Remedies and Enforcement"
+  },
+  {
+    "clause_id": "SPA99 (p)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "9",
+    "clause": "9 (p)",
+    "full_text": "(p)\nIndependent Nature of Buyers’ Obligations and Rights. Theobligations of each Buyer under any Transaction Document are several and notjoint with the obligations of any other Buyer, and no Buyer shall be responsiblein any way for the performance of the obligations of any other Buyer under anyTransaction Document. Nothing contained herein or in any other TransactionDocument, and no action taken by any Buyer pursuant hereto or thereto, shall bedeemed to constitute the Buyers as, and the Company acknowledges that theBuyers do not so constitute, a partnership, an association, a joint venture or anyother kind of entity, or create a presumption that the Buyers are in any wayacting in concert or as a group, and the Company will not assert any such claimwith respect to such obligations or the transactions contemplated by theTransaction Documents and the Company acknowledges that the Buyers are notacting in concert or as a group with respect to such obligations or the transactionscontemplated by the Transaction Documents. The Company acknowledges andeach Buyer confirms that it has independently participated in the negotiation ofthe transaction contemplated hereby with the advice of its own counsel andadvisors. Each Buyer shall be entitled to independently protect and enforce itsrights, including, without limitation, the rights arising out of this Agreement orout of any other Transaction Documents, and it shall not be necessary for anyother Buyer to be joined as an additional party in any proceeding for suchpurpose.",
+    "category": "Buyer Obligations",
+    "sub_category": "Independent and Several Obligations",
+    "jurisdiction": "General",
+    "keywords": "obligations, rights, several, joint, partnership, joint venture, group, concerted action, independent participation, attorneys",
+    "tags": "buyer independence, non-joint liability",
+    "definitions_used": "Buyers, Company",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Buyersâ€™ obligations under Transaction Documents are several, not joint; Buyers are not partners or acting in concert; each Buyer negotiated independently with own counsel; each may enforce rights independently without joining others.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Buyer Obligations"
+  },
+  {
+    "clause_id": "SPA99 (q)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "9",
+    "clause": "9 (q)",
+    "full_text": "(q)\nReliance by the Agents. The parties agree and acknowledge that theAgents may rely on the representations, warranties, agreements and covenants ofthe Company contained in this Agreement and may rely on the representationsand warranties of the respective Buyers contained in this Agreement as if suchrepresentations, warranties, agreements, and covenants, as applicable, were madedirectly to the Agents. The parties further agreement that the Agents may rely onor, if the Agents so request, be specifically named as an addressee of, the legalopinions to be delivered pursuant to Section 6(b) of this Agreement.",
+    "category": "Reliance",
+    "sub_category": "Reliance by Agents",
+    "jurisdiction": "General",
+    "keywords": "Agents, reliance, representations, warranties, covenants, agreements, legal opinions, Transaction Documents",
+    "tags": "agents reliance, third party reliance",
+    "definitions_used": "Agents, Company, Buyers, Transaction Documents",
+    "related_clauses": "Section 6(b)",
+    "cross_refs_inline": "Yes",
+    "notes": "Agents may rely on Companyâ€™s and Buyersâ€™ representations, warranties, and covenants as if made directly to Agents; Agents may be specifically named recipient of legal opinions under Section 6(b).",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Third Party Reliance"
+  },
+  {
+    "clause_id": "SPA99 (r)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "9",
+    "clause": "9 (r)",
+    "full_text": "(r)\nExculpation of Agents. Each party hereto agrees for the expressbenefit of the Agents, their respective affiliates and their respectiverepresentatives that:\n(i)\nNeither Agents nor any of their affiliates or any of their representatives(A) have any duties or obligations other than those specifically set forth herein orin the Engagement Letter, (B) make any representation or warranty, or have anyresponsibilities as to the validity, accuracy, value or genuineness of anyinformation, certificates or documentation delivered by or on behalf of theCompany pursuant to this Agreement or the Transaction Documents or inconnection with any of the transactions contemplated hereby, or (C) shall beliable (I) for any action taken, suffered or omitted by any of them in good faithand reasonably believed to be authorized or within the discretion or rights orpowers conferred upon it by this Agreement or any Tran Document or (II) for anything which any of them may do or refrain from doingin connection with this Agreement or any Transaction Document, except for suchparty’s own gross negligence, willful misconduct or bad faith.\n(ii)\nEach of the Agents, their respective affiliates and their respectiverepresentatives shall be entitled to rely on, and shall be protected in acting upon,any certificate, instrument, opinion, notice, letter or any other document orsecurity delivered to any of them by or on behalf of the Company.\n[Signature Page Follows]\nIN WITNESS WHEREOF, each Buyer and the Company have caused itsrespective signature page to this Securities Purchase Agreement to be dulyexecuted as of the date first written above COMPANY:\nKADMON HOLDINGS, INC.\nBy:\n/s/ Harlan W. Waksal\nName: Harlan W. Waksal\nTitle: President and Chief Executive Officer IN WITNESS WHEREOF, each Buyer and the Company have caused theirrespective signature page to this Securities Purchase Agreement to be dulyexecuted as of the date first written above.\nBUYERS:\nPerceptive Life Sciences Master Fund LTD\nBy:\n/s/ James H. Mannix__________\nName: James H. Mannix\nTitle: C.O.O.\nTitan Perc, Ltd\nBy:\n/s/ Darren Ross____________\nName: Darren Ross\nTitle: Director\nThird Point Loan LLC as nominee for funds managed and/or advised by ThirdPoint LLC\nBy: Third Point LLC, its Attorney-in-Fact\nBy:\n/s/ James P. Gallagher__________\nName: James P. Gallagher\nTitle: CAO\nSabby Healthcare Master Fund, Ltd\nBy:\n/s/ Robert Grundstein__________\nName: Robert Grundstein\nTitle: COO of Investment Manager\nSabby Volatility Warrant Master Fund, Ltd.\nBy:\n/s/ Robert Grundstein__________\nName: Robert Grundstein\nTitle: COO of Investment Manager\nAlexandria Equities, LLC,\na Delaware limited liability company\nBy: Alexandra Real Estate Equities, Inc.\na Maryland corporation, managing member\nBy:\n/s/ Jackie Clem____________\nName: Jackie Clem\nTitle: Senior Vice President, RE Legal\nAffairs NexPoint Capital, Inc.\nBy:\n/s/ James Dondero _____\nName: James Dondero\nTitle: President and Principal Executive\nOfficer\nHighland Funds I, on behalf of its sub-trust, Highland Long/Short HealthcareFund\nBy:\n/s/ Brad Ross _______\nName: Brad Ross\nTitle: President and Principal Executive\nOfficer\nEmpery Asset Master, LTD\nBy: Empery Asset Management, LP, its authorized agent\nBy:\n/s/ Brett Director____________\nName: Brett Director\nTitle: General Counsel of Empery Asset\nManagement, LP\nEmpery Tax Efficient, LP\nBy: Empery Asset Management, LP, its authorized agent\nBy:\n/s/ Brett Director____________\nName: Brett Director\nTitle: General Counsel of Empery Asset\nManagement, LP\nEmpery Tax Efficient II, LP\nBy: Empery Asset Management, LP, its authorized agent\nBy:\n/s/ Brett Director____________\nName: Brett Director\nTitle: General Counsel of Empery Asset\nManagement, LP\nIntracoastal Capital, LLC\nBy:\n/s/ Keith A. Goodman_______\nName: Keith A. Goodman\nTitle: Authorized Signatory",
+    "category": "Exculpation",
+    "sub_category": "Exculpation of Agents",
+    "jurisdiction": "General",
+    "keywords": "Agents, affiliates, representatives, duties, obligations, liability, good faith, gross negligence, willful misconduct, bad faith, certificate, instrument, opinion, notice",
+    "tags": "agent liability limitations, indemnity, reliance",
+    "definitions_used": "Agents, Affiliates, Representatives",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Agents and affiliates have no duties beyond those set forth; no warranty of accuracy or validity of info provided; not liable for actions taken in good faith except for gross negligence or willful misconduct; protected when relying on documents delivered by Company.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Exculpation and Liability"
+  },
+  {
+    "clause_id": "SPA99.1.1 (a)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.1.1 (a)",
+    "full_text": "9.1.1 Governance and Business Plan\n(a)\nAfter the Closing, Buyer shall have the sole right to nominate the members of the board of directors of the Company, provided that untilthe occurrence of the Subsequent Closing Ilkka Teppo shall be appointed as a regular member to the board of directors as the ManagementSellers’ representative.",
+    "category": "Governance",
+    "sub_category": "Board Nomination",
+    "jurisdiction": "General",
+    "keywords": "board nomination, Buyerâ€™s control, Management Sellersâ€™ representative Ilkka Teppo",
+    "tags": "board composition, management control",
+    "definitions_used": "Buyer, Management Sellers",
+    "related_clauses": "5, 9.1.2",
+    "cross_refs_inline": "Yes",
+    "notes": "Buyer solely controls board nominations post-Closing, but Ilkka Teppo shall remain a board member as the Management Sellersâ€™ representative until Subsequent Closing.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.1.1 (b)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.1.1 (b)",
+    "full_text": "(b)\nSubject to the business plan for the period between the Closing and the Subsequent Closing set out in\nSchedule 9.1.1(b)(i)\n(the\nBusinessPlan\n) and the Managing Director’s authorization limits set out in\nSchedule 9.1.1(b)(ii)\n(the\nAuthorization Limits\n) (in case of adiscrepancy between the Business Plan and the Authorization Limits related to user acquisition activities or salaries, the Business Planshall prevail), the Management Sellers shall have the primary responsibility for the\nday-to-day\noperations and management of theCompany and the Business, however, under the ultimate control of the board of directors nominated by Buyer. Unless otherwise agreedwith Buyer as part of the Business Plan, the Authorization Limits or otherwise, the Management Sellers shall conduct the operations of theCompany in a manner consistent in all material respects with the Company’s operating model prior to the Closing.",
+    "category": "Governance",
+    "sub_category": "Business Plan & Management Authority",
+    "jurisdiction": "General",
+    "keywords": "Business Plan, Authorization Limits, day-to-day operations, board control, operating model",
+    "tags": "business plan, operational control",
+    "definitions_used": "Buyer, Management Sellers, Business Plan",
+    "related_clauses": "9.1.1(a), Schedule 9.1.1",
+    "cross_refs_inline": "Yes",
+    "notes": "Management Sellers control day-to-day operations per Business Plan and Authorization Limits, under Buyer-controlled board oversight, with Business Plan prevailing over conflicting Authorization Limits.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.1.1 (c)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.1.1 (c)",
+    "full_text": "(c)\nIlkka Teppo shall continue to act as the Managing Director of the Company upon the Closing in accordance with the managing directorservice agreement entered into on the date of this Agreement and it is contemplated that Ilkka Teppo shall serve in this role until theSubsequent Closing unless his service relationship is terminated for Cause, material failure to meet reasonable performance standards orcontinuous incapability to fulfil the duties of the Managing Director (it being understood that any termination of the services of IlkkaTeppo without Cause shall not in any way restrict his right to receive the Subsequent Closing Purchase Price).",
+    "category": "Governance",
+    "sub_category": "Managing Director Appointment",
+    "jurisdiction": "General",
+    "keywords": "Managing Director, Ilkka Teppo, service agreement, termination reasons, Subsequence Closing",
+    "tags": "executive appointment, service contract",
+    "definitions_used": "Buyer, Ilkka Teppo",
+    "related_clauses": "9.1.1(a),(b)",
+    "cross_refs_inline": "Yes",
+    "notes": "Ilkka Teppo continues as Managing Director until Subsequent Closing unless terminated for Cause, material poor performance, or incapacity; termination without Cause does not affect his earn-out rights.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.1.2 (a)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.1.2 (a)",
+    "full_text": "9.1.2 Buyer’s Covenants\nWithout limiting the generality of Section 9.1.1, between the Closing and the Subsequent Closing, Buyer undertakes, and shall procure that itsAffiliates (including the Company) undertake, to:\n(a)\nenable the Management Sellers to operate the Business in accordance with Section 9.1.1;",
+    "category": "Covenants",
+    "sub_category": "Management Operation Support",
+    "jurisdiction": "General",
+    "keywords": "enable management, business operation, Buyer obligations",
+    "tags": "operational support, Buyer covenants",
+    "definitions_used": "Buyer, Affiliates",
+    "related_clauses": "9.1.1",
+    "cross_refs_inline": "Yes",
+    "notes": "Buyer agrees to enable Management Sellers to operate the business consistent with Section 9.1.1.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.1.2 (b)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.1.2 (b)",
+    "full_text": "(b)\noperate the Business in all material respects in accordance with applicable Laws;",
+    "category": "Covenants",
+    "sub_category": "Lawful Operation",
+    "jurisdiction": "General",
+    "keywords": "compliance, applicable laws",
+    "tags": "legal compliance, operational covenants",
+    "definitions_used": "Buyer, Company",
+    "related_clauses": "9.1",
+    "cross_refs_inline": "Yes",
+    "notes": "Buyer and Affiliates must operate company in material compliance with applicable laws between Closing and Subsequent Closing.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.1.2 (c)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.1.2 (c)",
+    "full_text": "(c)\nmaintain sufficient working capital in the Company to allow it to operate in a manner consistent with the Ordinary Course of Business andthe Business Plan",
+    "category": "Covenants",
+    "sub_category": "Working Capital Maintenance",
+    "jurisdiction": "General",
+    "keywords": "working capital, business continuation, ordinary course, business plan",
+    "tags": "financial stability, operational covenants",
+    "definitions_used": "Company, Buyer",
+    "related_clauses": "9.1",
+    "cross_refs_inline": "Yes",
+    "notes": "Buyer shall maintain sufficient working capital for the company to operate consistent with Ordinary Course and Business Plan until Subsequent Closing.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.1.2 (d)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.1.2 (d)",
+    "full_text": "(d)\nnot take any act with the purpose of frustrating or causing any harm to the goodwill of the Company or impairing or diminishing anySubsequent Closing Purchase Price",
+    "category": "Covenants",
+    "sub_category": "Goodwill and Price Protection",
+    "jurisdiction": "General",
+    "keywords": "goodwill preservation, Subsequent Closing Purchase Price, no harm",
+    "tags": "protection, goodwill, purchase price",
+    "definitions_used": "Buyer",
+    "related_clauses": "9.1",
+    "cross_refs_inline": "Yes",
+    "notes": "Buyer covenants not to frustrate goodwill or cause harm diminishing Subsequent Closing Price.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.1.2 (e)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.1.2 (e)",
+    "full_text": "(e)\nnot take, in each case without the prior written consent of the Management Sellers (such consent not to be unreasonably denied, delayed,or conditioned), any of the following acts:\n(i)\ntransfer any Shares or Options or other ownership interest in the Company to any person other than any Affiliate of Buyer that isbound by the obligations hereunder;\n(ii)\nprocure the Company to acquire or divest any businesses or business assets, or any shares or other securities;\n(iii)\nengage the Company in a new business or discontinue the Business, or carry on the Business in a manner materially deviating fromthe Ordinary Course of Business;\n(iv)\ncease to operate the Company as a stand-alone company operating under its “Reworks” brand;\n(v)\nenter into or make any agreement, commitment or undertaking that is not at arm’s length and involving the Company, save forintercompany arrangements where other Affiliates of Buyer provide services to the Company at cost;\n(vi)\ndivert or inhibit any Management Seller from spending substantially all of their working time on the Business and affairs of theCompany, save for cases where a Management Seller’s employment or service relationship with the Company is terminated withCause;\n(vii)\nsell, license or dispose of Intellectual Property Rights of the Company;\n(viii)\nchange any material accounting practices of the Company (unless required by Law or Buyer’s groupwide practices (it beingunderstood that any such change in accounting practices shall not impair or diminish any part of the Subsequent Closing PurchasePrice hereunder);\n(ix)\nassume any liabilities which were accrued liabilities of Buyer or any of its Affiliates, which could impair or diminish any part of theSubsequent Closing Purchase Price; or\n(x)\ndissolve or liquidate the Company or cause it to participate in a merger or demerger.",
+    "category": "Covenants",
+    "sub_category": "Buyer Restrictions",
+    "jurisdiction": "General",
+    "keywords": "transfer restrictions, acquisition limitation, business continuity, brand preservation, intercompany agreements, key personnel, IP disposition, accounting practices, liabilities, corporate structure",
+    "tags": "operational restrictions, governance",
+    "definitions_used": "Buyer, Affiliates",
+    "related_clauses": "9.1",
+    "cross_refs_inline": "Yes",
+    "notes": "Buyer restricted without Management Sellersâ€™ consent from transferring Shares/Options (except to Affiliates), acquiring/divesting business/assets, changing business operations or brand, licensing IP, altering accounting or liabilities, or corporate dissolution.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.1.3 (a)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.1.3 (a)",
+    "full_text": "9.1.3 Buyer’s Breach\n(a)\nIf any Seller, acting in good faith, reasonably believe that Buyer or any of its Affiliates has breached its obligations under Section 9.1.1 or9.1.2 (the\nBuyer\n’\ns Breach\n), the Sellers’ Representative shall notify Buyer in writing thereof (the\nNotice of Breach\n). The Notice of Breachmust indicate (on the basis of the information reasonably available to the Sellers’ Representative at the time he gives such Notice ofBreach) the nature of the Buyer’s Breach and Seller’s view on how the Buyer’s Breach is likely to reduce the Subsequent Closing PurchasePrice",
+    "category": "Remedies",
+    "sub_category": "Buyer Breach Notification",
+    "jurisdiction": "General",
+    "keywords": "breach notification, Buyer obligations, Sellersâ€™ Representative, Subsequent Closing Purchase Price impact",
+    "tags": "breach notification, remedy coordination",
+    "definitions_used": "Buyer, Sellersâ€™ Representative, Subsequent Closing Purchase Price",
+    "related_clauses": "9.1.2",
+    "cross_refs_inline": "Yes",
+    "notes": "Sellersâ€™ Representative to notify Buyer in writing of Buyerâ€™s breach of obligations and anticipated impact on Subsequent Closing Purchase Price.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.1.3 (b)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.1.3 (b)",
+    "full_text": "(b)\nThe Sellers’ Representative and the Buyer’s Representative shall in good faith discuss the Buyer’s Breach and its impact on theSubsequent Closing Purchase Price, and endeavor in good faith to agree an adjustment to the basis on which the Subsequent ClosingPurchase Price is calculated or such other variation to this Agreement to put Sellers in the position they would have been in had suchBuyer’s Breach not occurred. This Section is without prejudice to any other claim or remedy Sellers may have against Buyer in relation tothe Buyer’s Breach or Buyer’s obligation to pay the Subsequent Closing Purchase Price, in each case, save to the extent that the Sellers’Representative and the Buyer’s Representative agree on a resolution in relation to the Buyer’s Breach in writing and which waives suchclaim or remedy or amends Buyer’s obligations under Section 9.1.1 or 9.1.2.",
+    "category": "Remedies",
+    "sub_category": "Good Faith Resolution Efforts",
+    "jurisdiction": "General",
+    "keywords": "discussion, good faith, breach resolution, price adjustment, claim waiver",
+    "tags": "remedy negotiation, breach resolution",
+    "definitions_used": "Buyer, Sellersâ€™ Representative",
+    "related_clauses": "9.1.3(a)",
+    "cross_refs_inline": "Yes",
+    "notes": "Parties to discuss in good faith to agree on adjustments or variations to compensate Sellers for breach impact on Subsequent Closing Purchase Price; without prejudice to other claims.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.1.3 (c)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.1.3 (c)",
+    "full_text": "(c)\nIf the Sellers’ Representative and the Buyer’s Representative fail to agree on the Buyer’s Breach in accordance with 9.1.3(b) within(60) Business Days from the receipt of the Notice of Breach by Buyer, then the dispute shall be resolved in accordance with Section 10.12(Arbitration), in which arbitration it will be determined (i) if Buyer or its Affiliate has breached any of the obligations under Section 9.1.1or 9.1.2, and (ii) if such breach is established, the amount by which Buyer shall compensate Sellers for any reduction in the SubsequentClosing Purchase Price as a result of such a breach by Buyer of Section 9.1.1 or 9.1.2.",
+    "category": "Remedies",
+    "sub_category": "Arbitration for Buyer Breach Disputes",
+    "jurisdiction": "General",
+    "keywords": "arbitration, dispute resolution, breach determination, compensation",
+    "tags": "arbitration, dispute resolution",
+    "definitions_used": "Buyer, Sellersâ€™ Representative",
+    "related_clauses": "10.12",
+    "cross_refs_inline": "Yes",
+    "notes": "Failing agreement, dispute to be resolved by arbitration to decide breach existence and compensation amount for Subsequent Closing Purchase Price impact.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.1.4 (a)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.1.4 (a)",
+    "full_text": "9.1.4 Sellers’ Rights and Covenants\n(a)\nThe Parties hereby acknowledge that as of Closing, the Shareholders’ Agreement is terminated and as of Closing, a Seller who afterClosing continues to own Shares and/or Options, is a minority shareholder and/or option holder in the Company. Between the Closing andthe Subsequent Closing, certain statutory rights of minority shareholders under the Companies Act may become applicable to such Sellers.",
+    "category": "Governance",
+    "sub_category": "Shareholder Status Post-Closing",
+    "jurisdiction": "General",
+    "keywords": "Shareholdersâ€™ Agreement termination, minority shareholder rights",
+    "tags": "shareholder rights, governance",
+    "definitions_used": "Sellers, Companies Act",
+    "related_clauses": "5",
+    "cross_refs_inline": "Yes",
+    "notes": "Shareholdersâ€™ Agreement terminated at Closing; Sellers who keep Shares/Options are minority shareholders subject to statutory minority rights.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.1.4 (b)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.1.4 (b)",
+    "full_text": "(b)\nEach Seller hereby waives any of its minority rights under the Companies Act, including but not limited to:\n(i)\npre-emptive\nright to subscribe for new shares issued by the Company under Chapter 9 of the Companies Act; (ii)\nright to postpone certain matters to be decided by the annual general meeting to an extended annual general meeting held at a laterstage under Section 24 of Chapter 5 of the Companies Act;\n(iii)\nright to demand an extraordinary general meeting to be held under Section 4 of Chapter 5 of the Companies Act;\n(iv)\nright to request an appointment of an additional auditor under Section 5 of Chapter 7 of the Companies Act;\n(v)\nright to demand a special audit under Section 7 of Chapter 7 of the Companies Act;\n(vi)\nright to demand the Company to make a dividend distribution to shareholders of the Company under Section 7 of Chapter 13 of theCompanies Act;\n(vii)\nright to demand a shareholder holding more than nine-tenths of all the issued and outstanding shares to redeem the Company sharesheld by a minority shareholder under Section 1 of Chapter 18 of the Companies Act; and\n(viii)\nright to bring a claim against the Company or Buyer by virtue of the minority rights under the Companies Act.\nprovided that there has not occurred any material breach by Buyer of any of its obligations under this Agreement (which breach has notbeen cured (to the extent curable) by Buyer within thirty (30) Business Days from the receipt of a written notice thereof by Buyer) (the\nBuyer’s Material Breach\n).",
+    "category": "Governance",
+    "sub_category": "Waiver of Minority Rights",
+    "jurisdiction": "General",
+    "keywords": "minority rights, waiver, pre-emptive rights, general meetings, auditors, special audits, dividends, redemption, claims",
+    "tags": "shareholder waivers",
+    "definitions_used": "Companies Act, Sellers",
+    "related_clauses": "9.1.4(a)",
+    "cross_refs_inline": "Yes",
+    "notes": "Sellers waive various minority rights under Companies Act, except if Buyer breaches material obligations and fails to cure within 30 Business Days.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.1.4 (c)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.1.4 (c)",
+    "full_text": "(c)\nAt Closing, each Seller who after Closing continues to own Shares, undertakes to deliver a duly executed power of attorney, in the form of\nSchedule 9.1.4(c)\n, giving a full right to Buyer to exercise, at its sole discretion and subject to the general principles of the Companies Actand the terms of this Agreement, the voting rights of the respective Seller in any shareholder meeting of the Company between the Closingand the Subsequent Closing. Such power of attorney will be considered revoked upon a Buyer’s Material Breach for as long as suchbreach continues.",
+    "category": "Governance",
+    "sub_category": "Voting Power Proxy",
+    "jurisdiction": "General",
+    "keywords": "power of attorney, voting rights, shareholder meetings, revocation",
+    "tags": "voting control, proxy, shareholder proxy",
+    "definitions_used": "Sellers, Buyer, Companies Act",
+    "related_clauses": "9.1.4(b)",
+    "cross_refs_inline": "Yes",
+    "notes": "Sellers continuing to own Shares post-Closing grant Buyer proxy over voting rights until Subsequent Closing, revocable upon Buyerâ€™s uncured material breach.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.1.5",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.1.5",
+    "full_text": "9.1.5 Information Rights\nBuyer shall at the request of the Sellers’ Representative provide within a reasonable timeframe the Management Sellers and Venture Sellersmonthly and quarterly data on the revenue, marketing and user acquisition spend and Company EBITDA for the\nEarn-Out\nPeriod; provided thatsuch monthly data will be interim calculations without adjustments or other accounting entries. Such data shall be provided by Buyer on an\nas-is\nbasis, unaudited and subject to the confidentiality obligations set out in Section 9.3.",
+    "category": "Reporting",
+    "sub_category": "Information Rights",
+    "jurisdiction": "General",
+    "keywords": "data, revenue, marketing spend, EBITDA, Earn-Out Period, interim data, confidentiality",
+    "tags": "information rights, reporting",
+    "definitions_used": "Buyer, Sellersâ€™ Representative",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Buyer to provide monthly and quarterly unaudited management data (Revenue, marketing/user acquisition, EBITDA) on an as-is basis to Sellersâ€™ representatives, subject to confidentiality.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.2 (a)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.2 (a)",
+    "full_text": "9.2 Post-Closing Items\n(a)\nThe Parties undertake that the notifications and other actions with respect to the authorities required after the Closing, including traderegister notices, shall be made without undue delay and in any case within the specified time required for each act.",
+    "category": "Post-Closing",
+    "sub_category": "Regulatory Notifications",
+    "jurisdiction": "General",
+    "keywords": "post-closing notifications, actions, authorities, trade register",
+    "tags": "post-closing compliance",
+    "definitions_used": "Parties",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Parties agree to timely perform all necessary post-closing regulatory filings and notifications.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.2 (b)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.2 (b)",
+    "full_text": "(b)\nAt the following annual general meetings of the Company, Buyer shall procure that, unless otherwise recommended by the Company’sauditor, those members of the board of directors of the Company who have resigned or been replaced in connection with the transactionscontemplated herein are granted discharge from liability at Closing (or without undue delay after the Closing) for their management andadministration until the Closing Date (or, as applicable, until the Subsequent Closing Date), or an earlier date of their resignation orreplacement. Furthermore, Buyer and its Affiliates shall not, and shall cause that the Company does not, make any claims against suchdirectors (including in relation to their participation in the transactions contemplated herein) and shall hold each of them harmless againstany such claims, save for situations where such individual is guilty of fraud, willful misconduct (in Finnish:\ntahallisuus\n) or grossnegligence (in Finnish:törke\nähuolimattomuus).",
+    "category": "Post-Closing",
+    "sub_category": "Director Discharge at AGM",
+    "jurisdiction": "General",
+    "keywords": "director discharge, annual general meeting, liability release, management, fraud, willful misconduct, gross negligence",
+    "tags": "director protection",
+    "definitions_used": "Directors, AGM",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Buyer to procure discharge and hold harmless directors replaced or resigned at Closing from claims except for fraud, wilful misconduct or gross negligence.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.3 (a)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.3 (a)",
+    "full_text": "9.3\nConfidentiality and Announcements\n(a)\nThe Parties shall keep, and shall cause their respective Affiliates and advisors to keep, the contents of this Agreement and the transactionscontemplated herein as well as any negotiations and possible proceedings in relation hereto confidential indefinitely, except as required forthe consummation of this Agreement or by any applicable Laws, rulings of competent courts or authorities, or any applicable stockexchange rules",
+    "category": "Confidentiality",
+    "sub_category": "Confidentiality Obligations",
+    "jurisdiction": "General",
+    "keywords": "confidentiality, information, transactions, negotiations, indefinite duration, law, court, stock exchange rules",
+    "tags": "confidentiality, information management",
+    "definitions_used": "Parties, Affiliates",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Parties and their affiliates/advisors must keep transaction details and negotiations confidential indefinitely, except as required by law or stock exchange norms.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.3 (b)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.3 (b)",
+    "full_text": "(b)\nEach Seller undertakes, on behalf of itself and of its Affiliates, not to disclose or use for any other purpose than the purposes of thisAgreement any Confidential Information regarding Buyer or any of its Affiliates or, after the Closing, the Business or the Company, whichSellers have received or obtained prior to, or in connection with this Agreement. Buyer undertakes, on behalf of itself and of its Affiliates,not to disclose or use for any other purpose than the purposes of this Agreement any Confidential Information regarding Sellers or any oftheir Affiliates or, until and including the Closing, any Confidential Information regarding the Business or the Company, which Buyer orits Affiliate has received or obtained in connection with this Agreement. Notwithstanding the above, the Parties are not restricted fromdisclosing Confidential Information to the extent required by applicable Law, ruling of a competent court or authorities, or applicable stockexchange rules",
+    "category": "Confidentiality",
+    "sub_category": "Use and Non-Disclosure of Confidential Information",
+    "jurisdiction": "General",
+    "keywords": "confidential information, use limitations, non-disclosure, affiliates, purpose",
+    "tags": "confidentiality, non-disclosure",
+    "definitions_used": "Parties, Affiliates",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Sellers and Buyer agree to use confidential information only for Agreement purposes and not disclose, except as required by law; applies during and after Closing.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.3 (c)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.3 (c)",
+    "full_text": "(c)\nIf disclosure or use of Confidential Information is required by applicable Law, ruling of competent court or authority, or applicable stockexchange rule, the Party concerned shall promptly notify, if legally permitted, the other Party of such requirement with a view to providingthat other Party with the opportunity to contest such disclosure or use or otherwise agree to the timing and content of such disclosure oruse.",
+    "category": "Confidentiality",
+    "sub_category": "Legal Requirement to Disclose",
+    "jurisdiction": "General",
+    "keywords": "legal requirement, disclosure, notice, contest, timing, content",
+    "tags": "legal exceptions, confidentiality",
+    "definitions_used": "Parties",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "When legally compelled to disclose confidential info, Party must promptly notify other Party (if permitted) to allow challenge or arrangement of disclosure.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.3 (d)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.3 (d)",
+    "full_text": "(d)\nAll non-mandatory press releases and other public relations activities of the Parties or their Affiliates with regard to this Agreement or thetransactions contemplated herein shall be mutually approved in writing by Buyer and the Sellers’ Representative in advance.",
+    "category": "Confidentiality",
+    "sub_category": "Press Releases / Public Statements",
+    "jurisdiction": "General",
+    "keywords": "press releases, public statements, mutual approval, transaction",
+    "tags": "publicity, mutual consent",
+    "definitions_used": "Parties, Sellersâ€™ Representative, Buyer",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Non-mandatory public statements re: transaction require mutual written approval of Buyer and Sellersâ€™ representative.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.4 (a)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.4 (a)",
+    "full_text": "9.4\nRestrictive Covenants\n(a)\nWithout the prior written consent of Buyer, each Employee Seller, covenants and agrees on his own behalf not to, and shall procure that itsAffiliates will not, directly or indirectly prepare, launch, establish, engage in, conduct, assist or have any active interest in, own any assetsor shares in corporation or entity, which is engaged in business or activity that competes with the Business. Competing activity includes participating directly or indirectly in such activities asboard member (including deputy membership), financier, advisor, service provider or employee. The applicable restrictive period is(i) with respect to the Management Sellers, 36 months; (ii) with respect to other Key Employees, 24 months; and (iii) with respect to anyother Employee Seller, twelve (12) months from the Closing Date.",
+    "category": "Restrictive Covenants",
+    "sub_category": "Non-Compete",
+    "jurisdiction": "General",
+    "keywords": "Non-competition, Employee Seller, Affiliates, Business, competing activities, board member, restrictive period",
+    "tags": "Employee Seller, Management Sellers, Key Employees, Affiliates, Business, Closing Date, Gross Salary",
+    "definitions_used": "9.4(f), 9.4(i)",
+    "related_clauses": "Yes",
+    "cross_refs_inline": "Prohibits Employee Sellers and Affiliates from competing with Business post-closing; period: 36m Management, 24m Key Employees, 12m others",
+    "notes": "3",
+    "hierarchy_depth": "Restrictive Covenants",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.4 (b)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.4 (b)",
+    "full_text": "(b)\nSection 9.4(a) does not prevent an Employee Seller from:\n(i)\ninvesting in any publicly listed entity or in any equity or financial instruments of such entity, provided that such investments do notexceed five percent (5%) of the outstanding shares of the relevant entity; or\n(ii)\nholding any of the investments such Employee Seller has made prior the Closing Date or holding any of the positions they hold onthe Closing Date, in each case as set out in\nSchedule 9.4(b)\n, provided that the target entities of such investments or the entitieswhere the relevant Employee Seller holds such positions do not become competing in accordance with Section 9.4(a).",
+    "category": "Restrictive Covenants",
+    "sub_category": "Non-Compete Exceptions",
+    "jurisdiction": "General",
+    "keywords": "Exception, investment, equity instruments, prior investments, positions, Schedule 9.4(b)",
+    "tags": "Employee Seller, Closing Date",
+    "definitions_used": "9.4(a)",
+    "related_clauses": "Yes",
+    "cross_refs_inline": "Allows certain minority passive investments and pre-closing positions, subject to limits and schedule reference",
+    "notes": "3",
+    "hierarchy_depth": "Restrictive Covenants",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.4 (c)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.4 (c)",
+    "full_text": "(c)\nWithout the written consent of Buyer, each Seller, covenants and agrees not to, and shall procure that its Affiliates will not, directly orindirectly employ or solicit the employment or service of any employee or director of the Company, or take any other measures to enticeany of the employees or directors of the Company away from the employment or service of the Company, provided that nothing hereinrestricts or precludes the employment of any person (i) resulting from\nnon-targeted\nhiring practices in the ordinary course of business;(ii) whose employment or service has been terminated by the Company at least six months prior to the commencement of employmentdiscussions between the relevant Seller and such employee, or (iii) if such person approaches any Seller on an unsolicited basis. Theapplicable restrictive period is 36 months from Closing Date. For purposes of this Section 9.4(c), any portfolio or investee companies, inwhich the relevant Seller does not own the majority of the outstanding shares and votes, of Sellers that are private equity or venture fundsshall not be deemed to constate “Affiliates” of such Seller (it being understood that representatives of such fund may not take steps toactively encourage or advance solicitation activities of restricted individuals by such portfolio or investee companies)",
+    "category": "Restrictive Covenants",
+    "sub_category": "Non-Solicit",
+    "jurisdiction": "General",
+    "keywords": "Non-solicitation, Seller, Affiliates, employment, recruitment, portfolio companies, restrictive period",
+    "tags": "Seller, Affiliates, Company, Closing Date",
+    "definitions_used": "9.4(g)",
+    "related_clauses": "Yes",
+    "cross_refs_inline": "Sellers and Affiliates may not solicit/hire Company staff for 36m post-closing, subject to exceptions (e.g., non-targeted hiring, terminations)",
+    "notes": "3",
+    "hierarchy_depth": "Restrictive Covenants",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.4 (d)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.4 (d)",
+    "full_text": "(d)\nWithout the written consent of Buyer, each Seller, covenants and agrees not to, and shall procure that its Affiliates will not, at any timeafter the Closing Date in the course of any business (for the avoidance of doubt, other than in the course of, or in relation to, or referencingto, the Business) use the words “\nREDECOR\n” or “\nReworks\n” or any other trade, business or domain name, trademark or logo previouslyused in the Business by the Company.",
+    "category": "Restrictive Covenants",
+    "sub_category": "Non-Use (Trade Name)",
+    "jurisdiction": "General",
+    "keywords": "Non-use, trade name, business name, trademark, domain, logo, post-closing",
+    "tags": "Seller, Affiliates, Business",
+    "definitions_used": "9.4(h)",
+    "related_clauses": "Yes",
+    "cross_refs_inline": "Prohibits Sellers and Affiliates from using former Business trade names, trademarks, or domains after Closing, except in specified circumstances",
+    "notes": "3",
+    "hierarchy_depth": "Restrictive Covenants",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.4 (e)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.4 (e)",
+    "full_text": "(e)\nEach relevant Seller gives the undertakings in this Section 9.4 on its own behalf, and no Seller can be held liable for a breach of anotherSeller.",
+    "category": "Restrictive Covenants",
+    "sub_category": "Liability of Seller",
+    "jurisdiction": "General",
+    "keywords": "Undertakings, liability, breach",
+    "tags": "Seller",
+    "definitions_used": "9.4",
+    "related_clauses": "Yes",
+    "cross_refs_inline": "Each Seller only liable for its own breaches of 9.4, not for those of other Sellers",
+    "notes": "3",
+    "hierarchy_depth": "Restrictive Covenants",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.4 (f)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.4 (f)",
+    "full_text": "(f)\nIf a Management Seller or Key Employee (or any of its Affiliates) breaches the\nnon-competition\nobligation in Section 9.4(a) above, suchbreaching Employee Seller shall pay to Buyer as liquidated damages (i) in case of a Management Seller, USD 1,000,000; and (ii) in caseof a Key Employee (other than Management Seller) a USD amount corresponding to twelve (12) times the Key Employee’s Gross Salary, for each breach. If any such liquidated damagesreferred to above have become payable, and the relevant Employee Seller has not ceased the competing activities within a\n30-day\nperiodthereafter, the breaching Employee Seller shall be required to pay (i) in case of a Management Seller, another USD 500,000; and (ii) incase of a Key Employee (other than Management Seller), a USD amount corresponding to three (3) times such Employee Seller’s GrossSalary, for each full\n30-day\nperiod during which the breach continues. Ceasing the competing activities after the liquidated damages havebecome payable, does not relieve the breaching Key Employee from paying such liquidated damages already triggered in accordance withthis Section.",
+    "category": "Restrictive Covenants",
+    "sub_category": "Non-Compete Remedies",
+    "jurisdiction": "General",
+    "keywords": "Liquidated damages, breach, Management Seller, Key Employee, USD penalty, continued breach",
+    "tags": "Management Seller, Key Employee, Gross Salary",
+    "definitions_used": "9.4(a)",
+    "related_clauses": "Yes",
+    "cross_refs_inline": "Specifies penalties for breaches of non-compete; USD 1M/Management, 12x or 3x Gross Salary/Key Employee, with further penalties for ongoing breaches",
+    "notes": "3",
+    "hierarchy_depth": "Restrictive Covenants",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.4 (g)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.4 (g)",
+    "full_text": "(g)\nIf a Seller (or any of its Affiliates) breaches the\nnon-solicitation\nobligation in Section 9.4(c), the Seller shall pay to Buyer as liquidateddamages a USD amount corresponding to 24 times the Gross Salary of such targeted employee for each breach",
+    "category": "Restrictive Covenants",
+    "sub_category": "Non-Solicit Remedies",
+    "jurisdiction": "General",
+    "keywords": "Non-solicitation, liquidated damages, breach, targeted employee, salary multiplier",
+    "tags": "Seller, Gross Salary",
+    "definitions_used": "9.4(c)",
+    "related_clauses": "Yes",
+    "cross_refs_inline": "Establishes penalty for non-solicitation breach: 24x salary of targeted employee for each breach",
+    "notes": "3",
+    "hierarchy_depth": "Restrictive Covenants",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.4 (h)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.4 (h)",
+    "full_text": "(h)\nIf a Seller (or any of its Affiliates) breaches the\nnon-use\nobligation in Section 9.4(d), the Seller shall pay to Buyer as liquidated damagesUSD 100,000. If any such liquidated damages referred to above have become payable, and the Seller has not ceased the breachingactivities within a\n30-day\nperiod thereafter, the Employee Seller shall be required to pay another USD 100,000 for each full\n30-day\nperiodduring which the breach continues (it being understood that a Seller shall not be deemed to have continued such breach if the restrictedname continues to appear in an electronic or online website, forum or platform from which it is not reasonably feasible for a Seller toremove such name). Ceasing the breaching activities after the liquidated damages have become payable, does not relieve the breachingKey Employee from paying such liquidated damages already triggered in accordance with this Section.",
+    "category": "Restrictive Covenants",
+    "sub_category": "Non-Use Remedies",
+    "jurisdiction": "General",
+    "keywords": "Non-use, liquidated damages, breach, continued breach, trade name, penalty, online use exception",
+    "tags": "Seller",
+    "definitions_used": "9.4(d)",
+    "related_clauses": "Yes",
+    "cross_refs_inline": "USD 100k penalty for breach, further USD 100k for each 30 days until cease, with exception for certain online references not feasibly removable",
+    "notes": "3",
+    "hierarchy_depth": "Restrictive Covenants",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.4 (i)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.4 (i)",
+    "full_text": "(i)\nThe payment of liquidated damages does not relieve the Sellers from obligation to indemnify Buyer for any losses and expenses sufferedby Buyer or the Company, which may exceed the amount of the liquidated damages.",
+    "category": "Restrictive Covenants",
+    "sub_category": "Indemnity Beyond Damages",
+    "jurisdiction": "General",
+    "keywords": "Liquidated damages, indemnity, Buyer losses, excess over damages",
+    "tags": "Sellers, Buyer, Company",
+    "definitions_used": "9.4(f), 9.4(g), 9.4(h)",
+    "related_clauses": "Yes",
+    "cross_refs_inline": "Liquidated damages for breach do not limit Sellers' indemnity obligations for Buyer/Company losses exceeding such damages",
+    "notes": "3",
+    "hierarchy_depth": "Restrictive Covenants",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.5",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "9",
+    "clause": "9.5",
+    "full_text": "9.5\nRelease\nEffective as of the Closing, each Seller, for itself and on behalf of its Affiliates, irrevocably releases all claims of whatever kind or nature and,whether known or unknown, asserted or unasserted, which the Seller or its Affiliates may have against the Company, the Company’s Affiliates,insurers, successors or assigns, current and former employees, attorneys, officers, directors and agents, arising out of, based upon or resulting fromany contract, transaction, failure to act or occurrence of any sort or type, and which occurred, existed, was taken, or begun prior to the ClosingDate, except for any claims arising under this Agreement or employment or service relationship related salary, benefits or compensation claimsarising in the Ordinary Course of Business",
+    "category": "Release",
+    "sub_category": "Release of Claims",
+    "jurisdiction": "General",
+    "keywords": "Release, claims, affiliates, prior to Closing Date, employment claims",
+    "tags": "Affiliates, Closing Date",
+    "definitions_used": "",
+    "related_clauses": "No",
+    "cross_refs_inline": "Seller releases all claims against the Company and related parties except for claims under the Agreement or ordinary course employment claims",
+    "notes": "2",
+    "hierarchy_depth": "Release",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA99.1",
+    "spa_source": "18Celcuity Inc",
+    "article": "9",
+    "clause": "9.1",
+    "full_text": "9.1.\nSurvival\n. The representations, warranties, covenants, and agreements contained in this Agreement shallsurvive the Closing for a period of three hundred sixty five (365) days after the date hereof and thereafter shall have no furtherforce and effect; provided that the terms of Section 8.6 shall survive beyond such period until such time as no Investor holds anyRegistrable Securities (as defined in the Registration Rights Agreement).",
+    "category": "Survival",
+    "sub_category": "Survival of Representations and Warranties",
+    "jurisdiction": "General",
+    "keywords": "Representations, warranties, covenants, survival period, Registration Rights Agreement, Registrable Securities",
+    "tags": "Survival Clauses",
+    "definitions_used": "Registration Rights Agreement",
+    "related_clauses": "8",
+    "cross_refs_inline": "Yes",
+    "notes": "Reps, warranties, covenants survive for 365 days after date of Agreement; legend removal obligations survive longer",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Post-Closing Covenants"
+  },
+  {
+    "clause_id": "SPA99.2",
+    "spa_source": "18Celcuity Inc",
+    "article": "9",
+    "clause": "9.2",
+    "full_text": "9.2.\nIndemnification by the Company\n. The Company agrees to indemnify and hold harmless each of theInvestors, the officers, directors, partners, members, managers, trustees, employees and agents and other representatives, successorsand assigns of each Investor, each Person who controls any such Investor (within the meaning of Section 15 of the 1933 Act orSection 20 of the 1934 Act) and the officers, directors, partners, members, managers, trustees and employees of each suchcontrolling Person (each, an “\nIndemnified Party\n”), against any losses, claims, damages, liabilities or expenses, joint or several, towhich such Indemnified Party may become subject under the 1933 Act, the 1934 Act, or any other federal or state statutory law orregulation (including in settlement of any litigation, if such settlement is effected with the written consent of the Company,provided that such consent shall not be unreasonably withheld, conditioned, or delayed), insofar as such losses, claims, damages,liabilities or expenses (or actions in respect thereof as contemplated below) arise out of or are based in whole or in part on theinaccuracy in the representations and warranties of the Company contained in this Agreement or the failure of the Company toperform its obligations hereunder, and will reimburse each Indemnified Party for legal and other expenses reasonably incurred assuch expenses are reasonably incurred by such Indemnified Party in connection with investigating, defending, settling,compromising or paying such loss, claim, damage, liability, expense or action;\nprovided\n,\nhowever,\nthat the Company will not beliable in any such case to the extent that any such loss, claim, damage, liability or expense arises out of or is based upon (i) thefailure of such Indemnified Party (or its related parties) to comply with the covenants and agreements contained herein, or (ii) theinaccuracy of any representations made by such Indemnified Party (or its related parties) herein.",
+    "category": "Indemnification",
+    "sub_category": "Indemnification by Company",
+    "jurisdiction": "General",
+    "keywords": "Indemnity, losses, claims, damages, liabilities, expenses, 1933 Act, 1934 Act, controlling persons, settlements",
+    "tags": "Indemnity",
+    "definitions_used": "1933 Act, 1934 Act",
+    "related_clauses": "9.3",
+    "cross_refs_inline": "Yes",
+    "notes": "Company indemnifies Investors and related persons for losses arising from Companyâ€™s misrepresentations or breaches",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Indemnification"
+  },
+  {
+    "clause_id": "SPA99.3",
+    "spa_source": "18Celcuity Inc",
+    "article": "9",
+    "clause": "9.3",
+    "full_text": "9.3.\nIndemnification Procedure\n. Promptly after any Indemnified Party has received notice of any indemnifiableclaim hereunder, or the commencement of any action, suit or proceeding by a third Person, which the Indemnified Party believes ingood faith is an indemnifiable claim under this Agreement, the Indemnified Party shall give the Company written notice of suchclaim or the commencement of such action, suit or proceeding, but failure to so notify the Company will not relieve the Companyfrom any liability it may have to such Indemnified Party hereunder except to the extent that the Company is materially prejudicedby such failure. Such notice shall state the nature and the basis of such claim to the extent then known. The Company shall have theright to defend and settle, at its own expense and by its own counsel who shall be reasonably acceptable to the Indemnified Party,any such matter as long as the Company pursues the same diligently and in good faith. If the Company undertakes to defend orsettle, it shall promptly notify the Indemnified Party of its intention to do so, and the Indemnified Party shall cooperate with theCompany and its counsel in all commercially reasonable respects in the defense thereof and the settlement thereof. Suchcooperation shall include, but shall not be limited to, furnishing the Company with any books, records and other informationreasonably requested by the Company and in the Indemnified Party’s possession or control. Such cooperation of the IndemnifiedParty shall be at the cost of the Company. After the Company has notified the Indemnified Party of its intention to undertake todefend or settle any such asserted liability, and for so long as the Company diligently pursues such defense, the Company shall notbe liable for any additional legal expenses incurred by the Indemnified Party in connection with any defense or settlement of suchasserted liability;\nprovided\n,\nhowever,\nthat the Indemnified Party shall be entitled (a) at its expense, to participate in the defense ofsuch asserted liability and the negotiations of the settlement thereof and (b) if (i) the Company has failed to assume the defense oremploy counsel reasonably acceptable to the Indemnified Party or (ii) if the defendants in any such action include both theIndemnified Party and the Company and counsel to the Indemnified Party shall have concluded that there may be reasonabledefenses available to the Indemnified Party that are different from or in addition to those available to the Company or if theinterests of the Indemnified Party reasonably may be deemed to conflict with the interests of the Company, then the IndemnifiedParty shall have the right to select a separate counsel and to assume such legal defense and otherwise to participate in the defenseof such action, with the expenses and fees of such separate counsel and other expenses related to such participation to bereimbursed by the Company as incurred. Notwithstanding any other provision of this Agreement, the Company shall not settle anyindemnified claim without the written consent of the Indemnified Party, unless the settlement thereof imposes no liability orobligation on, and includes a complete release from liability of, and does not include any admission of wrongdoing or malfeasanceby, the Indemnified Party.",
+    "category": "Indemnification",
+    "sub_category": "Indemnification Procedures",
+    "jurisdiction": "General",
+    "keywords": "Notice, claims, action, defense, counsel, cooperation, settlement, consent, separate counsel, expenses",
+    "tags": "Indemnity Procedure",
+    "definitions_used": "Indemnified Party",
+    "related_clauses": "9.2",
+    "cross_refs_inline": "Yes",
+    "notes": "Sets out procedural steps for indemnification claims, including notice, defense, cooperation, and rights to select counsel",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Indemnification"
+  }
+]

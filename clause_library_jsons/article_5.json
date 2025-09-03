@@ -1,0 +1,4894 @@
+[
+  {
+    "clause_id": "MB-Tekelec-Statements-5.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "5",
+    "clause": "5.1",
+    "full_text": "\"As soon as practicable, and in any event within sixty (60) Business Days after the date hereof, the Purchaser shall, in consultation with the Company, determine and deliver to the Seller a consolidated statement, prepared in the form of Schedule 5, setting forth the Working Capital as per the date hereof (the 'Working Capital Statement').\"",
+    "category": "Adjustments",
+    "sub_category": "Working Capital Statement",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Working Capital"
+    ],
+    "tags": [
+      "Adjustments"
+    ],
+    "definitions_used": [
+      "Schedule 5"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Establishes timing and preparation of Working Capital Statement.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Working Capital"
+  },
+  {
+    "clause_id": "MB-Tekelec-Statements-5.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "5",
+    "clause": "5.2",
+    "full_text": "\"The Working Capital Statement shall be prepared on a going concern basis in accordance with Dutch GAAP consistently applied and in accordance with the past practices of the Company as at the date hereof.\"",
+    "category": "Adjustments",
+    "sub_category": "Preparation Principles",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Preparation principles"
+    ],
+    "tags": [
+      "Adjustments"
+    ],
+    "definitions_used": [
+      "Dutch GAAP"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Defines accounting basis and consistency for preparation of Statement.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Working Capital"
+  },
+  {
+    "clause_id": "MB-Tekelec-Statements-5.3.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "5",
+    "clause": "5.3.1",
+    "full_text": "\"The Working Capital Statement shall become final and binding upon the Parties unless the Seller presents the Purchaser, within forty-five (45) Business Days after its receipt of the Working Capital Statement from the Purchaser, written notice of disagreement specifying in reasonable detail the nature and extent of the disagreement.\"",
+    "category": "Adjustments",
+    "sub_category": "Agreement or Disagreement",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Finality",
+      "objection"
+    ],
+    "tags": [
+      "Adjustments"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "States process and deadline for Seller to object to the Statement.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Working Capital"
+  },
+  {
+    "clause_id": "MB-Tekelec-Statements-5.3.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "5",
+    "clause": "5.3.2",
+    "full_text": "\"In the event that the Seller does object to any of the calculations shown in the Working Capital Statement within such forty-five (45) Business Day period, the Seller and the Purchaser shall attempt in good faith to resolve any such objections within forty-five (45) Business Days after the receipt by the Purchaser of the Seller’s objections. If the Seller and the Purchaser are unable to resolve any disagreement with respect to the Working Capital Statement within such forty-five (45) Business Day period, the items of disagreement alone will be promptly referred for final determination to the Reporting Accountants in accordance with the terms of Schedule 6.\"",
+    "category": "Adjustments",
+    "sub_category": "Dispute Resolution",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Dispute",
+      "resolution"
+    ],
+    "tags": [
+      "Adjustments"
+    ],
+    "definitions_used": [
+      "Reporting Accountants"
+    ],
+    "related_clauses": [
+      "Schedule 6"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Provides timeline and process to resolve disputes and referral to accountants.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Working Capital"
+  },
+  {
+    "clause_id": "MB-Tekelec-Statements-5.3.3",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "5",
+    "clause": "5.3.3",
+    "full_text": "\"The Working Capital Statement will be deemed to be final and binding on the Parties upon:\"",
+    "category": "Adjustments",
+    "sub_category": "Finality Conditions",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Finality",
+      "binding"
+    ],
+    "tags": [
+      "Adjustments"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "5.3.1",
+      "5.3.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Introduces conditions for finality and binding effect of Statement.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Working Capital"
+  },
+  {
+    "clause_id": "MB-Tekelec-Statements-5.3.3(a)",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "5",
+    "clause": "5.3.3(a)",
+    "full_text": "\"(a) the Seller’s failure to deliver to the Purchaser a notice of disagreement within forty-five (45) Business Days after its receipt of the Working Capital Statement;\"",
+    "category": "Adjustments",
+    "sub_category": "Finality Conditions",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "No Objection",
+      "deadline"
+    ],
+    "tags": [
+      "Adjustments"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "5.3.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Final if Seller fails to object within 45 Business Days of receipt.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Working Capital"
+  },
+  {
+    "clause_id": "MB-Tekelec-Statements-5.3.3(b)",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "5",
+    "clause": "5.3.3(b)",
+    "full_text": "\"(b) resolution of any disagreement by mutual agreement of the Seller and the Purchaser after a timely notice of disagreement has been delivered to the Purchaser;\"",
+    "category": "Adjustments",
+    "sub_category": "Finality Conditions",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Mutual Agreement"
+    ],
+    "tags": [
+      "Adjustments"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "5.3.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Final upon mutual resolution of disagreements after objection.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Working Capital"
+  },
+  {
+    "clause_id": "MB-Tekelec-Statements-5.3.3(c)",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "5",
+    "clause": "5.3.3(c)",
+    "full_text": "\"(c) notification by the Reporting Accountants of their final determination of the items of disagreement submitted to them;\"",
+    "category": "Adjustments",
+    "sub_category": "Finality Conditions",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Accountant Determination"
+    ],
+    "tags": [
+      "Adjustments"
+    ],
+    "definitions_used": [
+      "Reporting Accountants"
+    ],
+    "related_clauses": [
+      "Schedule 6"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Final upon accountants' determination on disputed items.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Working Capital"
+  },
+  {
+    "clause_id": "MB-Tekelec-Statements-5.3.3(d)",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "5",
+    "clause": "5.3.3(d)",
+    "full_text": "\"(d) acceptance by the Seller of the Working Capital Statement as submitted by the Purchaser.\"",
+    "category": "Adjustments",
+    "sub_category": "Finality Conditions",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Acceptance"
+    ],
+    "tags": [
+      "Adjustments"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "5.3.1",
+      "5.3.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Final once Seller accepts the Statement as issued by Purchaser.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Working Capital"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.1",
+    "full_text": "Payments to the Seller",
+    "category": "Payments",
+    "sub_category": "Payment Overview",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Seller",
+      "Payment"
+    ],
+    "tags": [
+      "Payment Intro"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clauses 5.1.X"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Header to subclauses",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Payments from the Escrow Account"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.1.1",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.1.1",
+    "full_text": "The Escrow Agent shall pay to the Seller from the Escrow Balance the Seller’s Amount referred to in any of Clauses 5.1.2, 5.1.3, 5.1.4 and 5.1.5 ultimately within one (1) Business Day after receipt by the Escrow Agent of:",
+    "category": "Payments",
+    "sub_category": "Payment Conditions",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Escrow Agent",
+      "Seller's Amount",
+      "Payment"
+    ],
+    "tags": [
+      "Payment Rule"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clauses 5.1.2-5.1.5"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Payment timing requirement",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Payments from the Escrow Account"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.1.1(a)",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.1.1(a)",
+    "full_text": "a Title of Enforcement evidencing that the Seller is entitled to payment of such Seller's Amount;",
+    "category": "Payments",
+    "sub_category": "Payment Trigger",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Title of Enforcement",
+      "Seller’s Amount"
+    ],
+    "tags": [
+      "Payment Trigger"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.1.1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Payment condition (enforcement)",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Payments from the Escrow Account"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.1.1(b)",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.1.1(b)",
+    "full_text": "a duly executed Joint Notice from the Seller and the Purchaser.",
+    "category": "Payments",
+    "sub_category": "Payment Trigger",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Joint Notice",
+      "Seller",
+      "Purchaser"
+    ],
+    "tags": [
+      "Payment Trigger"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.1.1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Payment condition (joint notice)",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Payments from the Escrow Account"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.1.2",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.1.2",
+    "full_text": "On Payment Date 1, the Escrow Agent shall pay to the Seller from the Escrow Balance an amount equal to an aggregate of the following amounts:",
+    "category": "Payments",
+    "sub_category": "Payment Calculation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Escrow Agent",
+      "Seller",
+      "Payment Date 1"
+    ],
+    "tags": [
+      "Payment Calc"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clauses 5.1.2(a)-(d)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Introduction to payment calculation",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Payments from the Escrow Account"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.1.2(a)",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.1.2(a)",
+    "full_text": "the Escrow Balance as it stands at the Payment Date 1;",
+    "category": "Payments",
+    "sub_category": "Payment Calculation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Escrow Balance",
+      "Payment Date 1"
+    ],
+    "tags": [
+      "Payment Part"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.1.2"
+    ],
+    "cross_refs_inline": true,
+    "notes": "First element of calculation",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Payments from the Escrow Account"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.1.2(b)",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.1.2(b)",
+    "full_text": "EUR 3,360,000 (three million three hundred sixty thousand euro);",
+    "category": "Payments",
+    "sub_category": "Payment Calculation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "EUR 3",
+      "360",
+      "000"
+    ],
+    "tags": [
+      "Deduction"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.1.2"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Fixed amount deduction",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Payments from the Escrow Account"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.1.2(c)",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.1.2(c)",
+    "full_text": "the aggregate amount of the outstanding Requests for Payment submitted by the Purchaser in accordance with Clause 5.2 prior to Payment Date 1, but only to the extent that such amounts have not been paid to the Purchaser prior to Payment Date 1;",
+    "category": "Payments",
+    "sub_category": "Payment Calculation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Requests for Payment",
+      "Purchaser"
+    ],
+    "tags": [
+      "Requests"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.2"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Deduction of unpaid Purchaser requests",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Payments from the Escrow Account"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.1.2(d)",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.1.2(d)",
+    "full_text": "the aggregate amount of the outstanding requests submitted by the Purchaser for payments pursuant to Clause 5.3 prior to Payment Date 1, but only to the extent such amounts have not been paid to the Purchaser prior to Payment Date 1;",
+    "category": "Payments",
+    "sub_category": "Payment Calculation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Requests for Payment",
+      "Purchaser"
+    ],
+    "tags": [
+      "Requests"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.3"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Deduction of further unpaid Purchaser requests",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Payments from the Escrow Account"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.1.2",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.1.2",
+    "full_text": "but only if this calculation results in a positive amount (\"Seller's Amount 1\").",
+    "category": "Payments",
+    "sub_category": "Payment Calculation Condition",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Positive amount",
+      "Seller's Amount 1"
+    ],
+    "tags": [
+      "Condition"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.1.2"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Positive amount condition",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Payments from the Escrow Account"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.1.3",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.1.3",
+    "full_text": "On Payment Date 2, the Escrow Agent shall pay to the Seller from the Escrow Balance an amount equal to an aggregate of the following amounts:",
+    "category": "Payments",
+    "sub_category": "Payment Calculation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Escrow Agent",
+      "Seller",
+      "Payment Date 2"
+    ],
+    "tags": [
+      "Payment Calculation"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clauses 5.2",
+      "5.3"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Intro to Payment Date 2 calculation",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Payments from the Escrow Account"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.1.3(a)",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.1.3(a)",
+    "full_text": "(a) the Escrow Balance as it stands at Payment Date 2;",
+    "category": "Payments",
+    "sub_category": "Payment Calculation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Escrow Balance",
+      "Payment Date 2"
+    ],
+    "tags": [
+      "Payment Component"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.1.3"
+    ],
+    "cross_refs_inline": true,
+    "notes": "First element of Payment Date 2 calculation",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Payments from the Escrow Account"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.1.3(b)",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.1.3(b)",
+    "full_text": "(b) the aggregate amount of the outstanding Requests for Payment submitted by the Purchaser in accordance with Clause 5.2 prior to Payment Date 2, but only to the extent that such amounts have not been paid to the Purchaser prior to Payment Date 2;",
+    "category": "Payments",
+    "sub_category": "Payment Calculation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Purchaser",
+      "Requests for Payment"
+    ],
+    "tags": [
+      "Outstanding Requests"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.2"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Deduct unpaid Purchaser requests for Payment Date 2",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Payments from the Escrow Account"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.1.3(c)",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.1.3(c)",
+    "full_text": "(c) the aggregate amount of the outstanding requests submitted by the Purchaser for payments pursuant to Clause 5.3 prior to Payment Date 2, but only to the extent that such amounts have not been paid to the Purchaser prior to Payment Date 2;",
+    "category": "Payments",
+    "sub_category": "Payment Calculation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Purchaser",
+      "Requests",
+      "Clause 5.3"
+    ],
+    "tags": [
+      "Outstanding Requests"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.3"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Deduct further unpaid requests for Payment Date 2",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Payments from the Escrow Account"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.1.3",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.1.3",
+    "full_text": "but only if this calculation results in a positive amount (\"Seller's Amount 2\").",
+    "category": "Payments",
+    "sub_category": "Payment Calculation Condition",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Positive amount",
+      "Seller's Amount 2"
+    ],
+    "tags": [
+      "Condition"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.1.3"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Payment only if positive amount for Payment Date 2",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Payments from the Escrow Account"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.1.4",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.1.4",
+    "full_text": "If Seller's Amount 1 or Seller's Amount 2, as the case may be, is reduced pursuant to Clause 5.1.2(c) or Clause 5.1.3(b), respectively, and the relevant Request for Payment is deemed to be withdrawn pursuant to Clause 5.2.3, an amount equal to the amount of such deemed withdrawn request (a \"Postponed Seller's Amount\") shall be paid by the Escrow Agent to the Seller from the Escrow Balance on the Business Day following the date such request is deemed withdrawn.",
+    "category": "Payments",
+    "sub_category": "Payment Condition",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Seller's Amount 1",
+      "Seller's Amount 2",
+      "Requests",
+      "Withdrawn"
+    ],
+    "tags": [
+      "Payment Adjustment"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clauses 5.1.2(c)",
+      "5.1.3(b)",
+      "5.2.3"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Payment of Postponed Seller’s Amount on request withdrawal",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Payments from the Escrow Account"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.1.5",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.1.5",
+    "full_text": "On the Final Payment Date, the Escrow Agent shall pay the Escrow Balance (the \"Final Seller's Amount\") to the Seller without any instruction from the Purchaser and/or the Seller being required.",
+    "category": "Payments",
+    "sub_category": "Final Payment",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Final Payment Date",
+      "Escrow Balance",
+      "Final Seller's Amount"
+    ],
+    "tags": [
+      "Final Payment"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Payment of full remaining balance without instruction",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Payments from the Escrow Account"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.2",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.2",
+    "full_text": "Payments to the Purchaser in connection with a Seller's Breach",
+    "category": "Payments",
+    "sub_category": "Payment Conditions",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Purchaser",
+      "Seller's Breach",
+      "Request for Payment"
+    ],
+    "tags": [
+      "Payment to Purchaser"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clauses 5.2.X"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Header for clause 5.2",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Payments to the Purchaser in connection with a Seller's Breach"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.2.1",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.2.1",
+    "full_text": "During the Guarantee Period, the Purchaser may submit to the Escrow Agent requests for payment (by means of submitting duly executed Request for Payment Notice(s)) from the Escrow Balance of amounts the Purchaser claims to be entitled to in connection with a Seller's Breach (a \"Request for Payment\").",
+    "category": "Payments",
+    "sub_category": "Request for Payment Submission",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Purchaser",
+      "Request for Payment",
+      "Seller's Breach"
+    ],
+    "tags": [
+      "Payment Request"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Definitions: Request for Payment"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Process for submitting requests",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Payments to the Purchaser in connection with a Seller's Breach"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.2.2",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.2.2",
+    "full_text": "Within eight (8) months as from the date on which the Purchaser submits a Request for Payment, the Purchaser shall submit to the Escrow Agent any one of the following:",
+    "category": "Payments",
+    "sub_category": "Time Limit & Documentation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Purchaser",
+      "Request for Payment",
+      "Deadline"
+    ],
+    "tags": [
+      "Documentation"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause references 5.2.2(a)-(c)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Deadline and options of documents",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Payments to the Purchaser in connection with a Seller's Breach"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.2.2(a)",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.2.2(a)",
+    "full_text": "a duly executed Joint Notice from the Seller and the Purchaser evidencing that the Seller and the Purchaser have reached agreement with respect to the claim;",
+    "category": "Payments",
+    "sub_category": "Documentation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Joint Notice",
+      "Seller",
+      "Purchaser"
+    ],
+    "tags": [
+      "Evidence"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.2.2"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Joint agreement documentation",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Payments to the Purchaser in connection with a Seller's Breach"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.2.2(b)",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.2.2(b)",
+    "full_text": "a copy of a request for arbitration in connection with the claim;",
+    "category": "Payments",
+    "sub_category": "Documentation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Arbitration request"
+    ],
+    "tags": [
+      "Evidence"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.2.2"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Arbitration request documentation",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Payments to the Purchaser in connection with a Seller's Breach"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.2.2(c)",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.2.2(c)",
+    "full_text": "in connection with a potential third-party claim, a copy of a letter or demand by the third party with respect to such claim.",
+    "category": "Payments",
+    "sub_category": "Documentation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Third-party claim",
+      "Letter or demand"
+    ],
+    "tags": [
+      "Evidence"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.2.2"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Third-party claim documentation",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Payments to the Purchaser in connection with a Seller's Breach"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.2.3",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.2.3",
+    "full_text": "If the Purchaser fails to comply with Clause 5.2.2, the relevant Request for Payment is deemed to be withdrawn.",
+    "category": "Payments",
+    "sub_category": "Withdrawal Condition",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Request for Payment",
+      "Withdrawal"
+    ],
+    "tags": [
+      "Withdrawal Condition"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.2.2"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Withdrawal of non-compliant requests",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Payments to the Purchaser in connection with a Seller's Breach"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.2.4",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.2.4",
+    "full_text": "The Escrow Agent shall pay to the Purchaser from the Escrow Balance:",
+    "category": "Payments",
+    "sub_category": "Payment Authorization",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Escrow Agent",
+      "Payment to Purchaser"
+    ],
+    "tags": [
+      "Payment Obigation"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clauses 5.2.2(a)-(c)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Escrow Agent’s obligations",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Payments to the Purchaser in connection with a Seller's Breach"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.2.4(a)",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.2.4(a)",
+    "full_text": "the amount set forth in the Joint Notice submitted pursuant to Clause 5.2.2(a) ultimately within one (1) Business Day following receipt of such Joint Notice;",
+    "category": "Payments",
+    "sub_category": "Payment Timing & Conditions",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Joint Notice",
+      "Payment timing"
+    ],
+    "tags": [
+      "Payment Condition"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.2.2(a)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Payment on receipt of joint notice",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Payments to the Purchaser in connection with a Seller's Breach"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.2.4(b)",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.2.4(b)",
+    "full_text": "the amount set forth in any Title of Enforcement submitted to the Escrow Agent by the Purchaser in relation to the request for arbitration submitted pursuant to Clause 5.2.2(b) within one (1) Business Day following receipt of such Title of Enforcement;",
+    "category": "Payments",
+    "sub_category": "Payment Timing & Conditions",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Title of Enforcement",
+      "Arbitration"
+    ],
+    "tags": [
+      "Payment Condition"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.2.2(b)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Payment on receipt of enforcement title",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Payments to the Purchaser in connection with a Seller's Breach"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.2.4(c)",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.2.4(c)",
+    "full_text": "the amount set forth in any certified copy of a final, binding and non-appealable judgment or award submitted to the Escrow Agent by the Purchaser in relation to the letter or demand submitted pursuant to Clause 5.2.2(c) within one (1) Business Day following receipt of such certified copy of such judgment or award.",
+    "category": "Payments",
+    "sub_category": "Payment Timing & Conditions",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Certified copy",
+      "Judgment",
+      "Award"
+    ],
+    "tags": [
+      "Payment Condition"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.2.2(c)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Payment on receipt of final judgment",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Payments to the Purchaser in connection with a Seller's Breach"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.2.5",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.2.5",
+    "full_text": "After expiration of the Guarantee Period, the Purchaser shall remain entitled to payments from the Escrow Balance of any amount specified in any outstanding Request for Payment submitted to the Escrow Agent prior to expiration of the Guarantee Period that has not been paid, withdrawn by the Purchaser or deemed to be withdrawn pursuant to Clause 5.2.3.",
+    "category": "Payments",
+    "sub_category": "Post-Guarantee Period Rights",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Guarantee Period",
+      "Outstanding Requests"
+    ],
+    "tags": [
+      "Post-Guarantee Rights"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.2.3"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Rights to payment post guarantee period",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Payments to the Purchaser in connection with a Seller's Breach"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.2.6",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.2.6",
+    "full_text": "The Purchaser may withdraw any previously submitted Request for Payment Notice by written request to the Escrow Agent.",
+    "category": "Payments",
+    "sub_category": "Withdrawal Process",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Purchaser",
+      "Withdrawal",
+      "Request for Payment"
+    ],
+    "tags": [
+      "Withdrawal Process"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.2.6"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Purchaser’s right to withdraw request",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Payments to the Purchaser in connection with a Seller's Breach"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.3",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.3",
+    "full_text": "Payments to the Purchaser in connection with a Working Capital Adjustment",
+    "category": "Payments",
+    "sub_category": "Working Capital Adjustment",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Working Capital Adjustment",
+      "Purchaser"
+    ],
+    "tags": [
+      "Payment Overview"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 6 Purchase Agreement"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Header for clause 5.3",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Payments to the Purchaser in connection with a Working Capital Adjustment"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.3.1",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.3.1",
+    "full_text": "Any amounts payable by the Seller to the Purchaser pursuant to the Working Capital Adjustment as contemplated by Clause 6 of the Purchase Agreement, shall, at the Purchaser's option, be paid by the Escrow Agent to the Purchaser from the Escrow Balance.",
+    "category": "Payments",
+    "sub_category": "Payment Condition",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Seller",
+      "Purchaser",
+      "Working Capital Adjustment"
+    ],
+    "tags": [
+      "Payment Condition"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 6 Purchase Agreement"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Payment option on Working Capital Adjustment",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Payments to the Purchaser in connection with a Working Capital Adjustment"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.3.2",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.3.2",
+    "full_text": "The Escrow Agent shall pay the amounts referred to in Clause 5.3.1 within one (1) Business Day following receipt of a duly executed Working Capital Adjustment Notice from the Purchaser and the Seller for payment to the Purchaser.",
+    "category": "Payments",
+    "sub_category": "Payment Timing",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Escrow Agent",
+      "Working Capital Adjustment Notice"
+    ],
+    "tags": [
+      "Payment Timing"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.3.1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Payment timing after notice submission",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Payments to the Purchaser in connection with a Working Capital Adjustment"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.4",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.4",
+    "full_text": "Any claims by the Seller and/or the Purchaser for payment from the Escrow Balance shall be limited to the amount of the Escrow Balance at the time of the payment.",
+    "category": "Payments",
+    "sub_category": "Claim Limitation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Claim Limitation",
+      "Escrow Balance"
+    ],
+    "tags": [
+      "Limitation"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Limits claims to then Escrow Balance",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Payment Limitations"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.5",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.5",
+    "full_text": "Notwithstanding Clauses 5.1, 5.2 and 5.3, the Escrow Agent shall pay to the Purchaser and/or the Seller ultimately within one (1) Business Day following receipt by the Escrow Agent of a duly executed Joint Notice from the Purchaser and the Seller, provided that,",
+    "category": "Payments",
+    "sub_category": "Payment on Joint Request",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Escrow Agent",
+      "Joint Notice"
+    ],
+    "tags": [
+      "Joint Payment"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clauses 5.1",
+      "5.2",
+      "5.3"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Payment on joint instruction",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Payment on Joint Request"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.5(a)",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.5(a)",
+    "full_text": "if any amount in such Joint Notice is to be made in settlement of any Request for Payment previously submitted pursuant to Clause 5.2.1, such request for payment shall refer to the applicable Request for Payment to be settled and such Request for Payment shall no longer be outstanding following the payment of such amount in accordance with this Clause 5.5;",
+    "category": "Payments",
+    "sub_category": "Settlement of Requests",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Joint Notice",
+      "Settlement",
+      "Request for Payment"
+    ],
+    "tags": [
+      "Settlement Condition"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.2.1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Effects of joint settlement on requests",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Payment on Joint Request"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.5(b)",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.5(b)",
+    "full_text": "if any amount in such Joint Notice is to be made in settlement of any dispute or disagreement or otherwise relating to payment of the Seller's Amount pursuant to 5.1.2, 5.1.3, 5.1.4 and 5.1.5, the Seller shall no longer be entitled to the Seller's Amount following the payment of such amount in accordance with this Clause 5.5.",
+    "category": "Payments",
+    "sub_category": "Settlement of Seller Claims",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Joint Notice",
+      "Seller's Amount",
+      "Settlement"
+    ],
+    "tags": [
+      "Settlement Condition"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clauses 5.1.2-5.1.5"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Effect of joint settlement on Seller’s Amount",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Payment on Joint Request"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.6",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.6",
+    "full_text": "Immediately following submission of any requests or other documentation to the Escrow Agent, the Seller or the Purchaser, as the case may be, shall provide each other with copies of such requests or documentation.",
+    "category": "Administrative",
+    "sub_category": "Requests and Documentation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Requests",
+      "Documentation",
+      "Seller",
+      "Purchaser"
+    ],
+    "tags": [
+      "Documentation Sharing"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Obligation to share documentation",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Requests and Documentation"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.7",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.7",
+    "full_text": "Payments by Escrow Agent; conflicting requests",
+    "category": "Payments",
+    "sub_category": "Conflicting Requests",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Escrow Agent",
+      "Payment Request",
+      "Conflicting Requests"
+    ],
+    "tags": [
+      "Conflict Resolution"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Header for clause 5.7",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Payments by Escrow Agent"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.7.1",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.7.1",
+    "full_text": "The Escrow Agent may only refrain from making a payment as required by this Clause 5 if the relevant payment request has not been made in accordance with Clause 5. In particular, the Escrow Agent may not verify whether the request was made on good grounds. If the Purchaser or the Seller makes a payment request to the Escrow Agent and the other Party makes a conflicting payment request to the Escrow Agent before the Escrow Agent has paid in accordance with the first request, the Title of Enforcement containing the most recent award shall take priority.",
+    "category": "Payments",
+    "sub_category": "Payment Conditions",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Escrow Agent",
+      "Payment Request",
+      "Title of Enforcement"
+    ],
+    "tags": [
+      "Payment Priority"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Conditions on Escrow Agent’s discretion",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Payments by Escrow Agent"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-5.7.2",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "5",
+    "clause": "5.7.2",
+    "full_text": "All payments under this Clause 5 shall be made by way of transfer to such bank account as most recently notified in writing to the Escrow Agent by the entitled Party, such notification to be effected in time before payment. The Escrow Agent may not set off any payment to be made under this Agreement against any claim on the entitled Party or suspend such payment on any ground.",
+    "category": "Payments",
+    "sub_category": "Payment Execution",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Payments",
+      "Bank Account",
+      "Escrow Agent",
+      "Notification",
+      "Set-off"
+    ],
+    "tags": [
+      "Payment Procedure"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Payment instructions and restrictions",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Payments by Escrow Agent"
+  },
+  {
+    "clause_id": "MB-Nooren-SA.5.1",
+    "spa_source": "Management Services Agreement",
+    "article": "5",
+    "clause": "5.1",
+    "full_text": "The Agreement is for a fixed period of 24 months commencing on the date hereof, ending automatically on 16 December 2010. MVO shall not be entitled to terminate during this period except as provided under Clause 5.3.",
+    "category": "Management Services",
+    "sub_category": "Duration & Termination",
+    "jurisdiction": "",
+    "keywords": [
+      "Fixed Term",
+      "Termination"
+    ],
+    "tags": [
+      "Duration"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.3"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Fixed term and limitation on termination rights",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.5.2",
+    "spa_source": "Management Services Agreement",
+    "article": "5",
+    "clause": "5.2",
+    "full_text": "mBalance has the right to terminate the Agreement at any time at its discretion, upon six (6) months prior written notice.",
+    "category": "Management Services",
+    "sub_category": "Termination Rights",
+    "jurisdiction": "",
+    "keywords": [
+      "Termination",
+      "Notice"
+    ],
+    "tags": [
+      "Termination"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "mBalance’s right to terminate with six months notice",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.5.3",
+    "spa_source": "Management Services Agreement",
+    "article": "5",
+    "clause": "5.3",
+    "full_text": "The Parties shall have the right to terminate this Agreement with immediate effect if: (a) the other Party is in material or persistent breach of its obligations and fails to remedy the same within fourteen (14) days after written notice specifying the breach; or (b) the other Party applies for suspension of payments, is declared bankrupt, or is dissolved.",
+    "category": "Management Services",
+    "sub_category": "Immediate Termination",
+    "jurisdiction": "",
+    "keywords": [
+      "Termination",
+      "Breach",
+      "Bankruptcy"
+    ],
+    "tags": [
+      "Termination"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clauses 5.2",
+      "5.4"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Grounds and procedures for immediate termination",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.5.4",
+    "spa_source": "Management Services Agreement",
+    "article": "5",
+    "clause": "5.4",
+    "full_text": "Unless otherwise agreed in writing, Nooren shall be entitled to terminate this Agreement with one (1) month prior written notice if mBalance requests services less than forty (40) days per calendar quarter.",
+    "category": "Management Services",
+    "sub_category": "Termination Rights",
+    "jurisdiction": "",
+    "keywords": [
+      "Termination",
+      "Service Level"
+    ],
+    "tags": [
+      "Termination"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.3"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Nooren’s right to terminate for low service volume",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "STERI-5.1-CompletionTiming",
+    "spa_source": "Stericycle SPA",
+    "article": "5",
+    "clause": "5.1",
+    "full_text": "Completion shall take place immediately after signature of this Agreement at the offices of the Vendors’ Solicitor… or as otherwise agreed in writing. Upon Completion, the matters referred to in the following Clauses of this Section shall take place.",
+    "category": "Completion",
+    "sub_category": "Timing & Location",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "completion",
+      "timing",
+      "location"
+    ],
+    "tags": [
+      "CompletionTiming"
+    ],
+    "definitions_used": [
+      "Purchaser",
+      "Vendors"
+    ],
+    "related_clauses": [
+      "Section 5.2–5.5"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Establishes when and where Completion will take place",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Completion"
+  },
+  {
+    "clause_id": "STERI-5.2-CompletionDeliveries",
+    "spa_source": "Stericycle SPA",
+    "article": "5",
+    "clause": "5.2",
+    "full_text": "At Completion, the Vendors shall deliver to the Purchaser: (a) executed share transfer forms; (b) statutory books and records; (c) certified copy of constitution; (d) recent bank statements and mandates; (e) credit cards; (f) title documents not on premises still used.",
+    "category": "Completion",
+    "sub_category": "Deliverables",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "share transfers",
+      "documentation",
+      "statutory records"
+    ],
+    "tags": [
+      "VendorDeliverables"
+    ],
+    "definitions_used": [
+      "Purchaser",
+      "Vendors",
+      "Company"
+    ],
+    "related_clauses": [
+      "Clause 5.1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Lists documents Vendors must provide at Completion",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Completion"
+  },
+  {
+    "clause_id": "STERI-5.3(a)-BoardMeetingEvents",
+    "spa_source": "Stericycle SPA",
+    "article": "5",
+    "clause": "5.3(a)",
+    "full_text": "At Completion board meetings are held to: (i) retire Non-Executive Directors; (ii) appoint Purchaser’s nominees; (iii) amend banking mandates.",
+    "category": "Completion",
+    "sub_category": "Board Resolutions",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "board meeting",
+      "resignations",
+      "appointments"
+    ],
+    "tags": [
+      "BoardActions"
+    ],
+    "definitions_used": [
+      "Group Company",
+      "Directors"
+    ],
+    "related_clauses": [
+      "Clause 5.3(b)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Sets board actions required at Completion",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Completion"
+  },
+  {
+    "clause_id": "STERI-5.3(b)-ShareTransferApproval",
+    "spa_source": "Stericycle SPA",
+    "article": "5",
+    "clause": "5.3(b)",
+    "full_text": "Board to approve Purchaser/designees for membership upon production of duly stamped share transfers.",
+    "category": "Completion",
+    "sub_category": "Share Transfer Approval",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "registration",
+      "share transfers",
+      "approval"
+    ],
+    "tags": [
+      "ShareTransferApproval"
+    ],
+    "definitions_used": [
+      "Purchaser",
+      "Board"
+    ],
+    "related_clauses": [
+      "Clause 5.2(a)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Ensures Company board approves share registration at Completion",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Completion"
+  },
+  {
+    "clause_id": "STERI-5.4-CompletionPayments",
+    "spa_source": "Stericycle SPA",
+    "article": "5",
+    "clause": "5.4",
+    "full_text": "Subject to compliance with prior clauses: (a) Purchaser pays Completion Payment as per Section 2.0; (b) Purchaser funds Company to pay Executives their bonuses.",
+    "category": "Completion",
+    "sub_category": "Payments",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "completion payment",
+      "executive bonuses"
+    ],
+    "tags": [
+      "CompletionPayment"
+    ],
+    "definitions_used": [
+      "Section 2.0"
+    ],
+    "related_clauses": [
+      "Clause 2.0"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Addresses Purchaser’s payment and bonus funding obligations at Completion",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Completion"
+  },
+  {
+    "clause_id": "STERI-5.5(a)-StampDuty",
+    "spa_source": "Stericycle SPA",
+    "article": "5",
+    "clause": "5.5(a)",
+    "full_text": "Purchaser to promptly submit share transfer forms to Revenue for stamp duty assessment and make payment.",
+    "category": "Completion",
+    "sub_category": "Stamp Duty",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "stamp duty",
+      "Revenue Commissioners"
+    ],
+    "tags": [
+      "StampDuty"
+    ],
+    "definitions_used": [
+      "Purchaser"
+    ],
+    "related_clauses": [
+      "Clause 5.2(a)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Purchaser obligation to handle and pay stamp duty",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Completion"
+  },
+  {
+    "clause_id": "STERI-5.5(b)-PostCompletionControl",
+    "spa_source": "Stericycle SPA",
+    "article": "5",
+    "clause": "5.5(b)",
+    "full_text": "Vendors, after Completion but before registration, shall cooperate with Purchaser's actions as nominee in respect of Shares including voting and meetings — with noted exceptions (e.g., Section 60 Companies Act, 1963).",
+    "category": "Completion",
+    "sub_category": "Interim Share Control",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "proxy",
+      "nominee",
+      "voting rights",
+      "share control"
+    ],
+    "tags": [
+      "VendorPostCompletionRole"
+    ],
+    "definitions_used": [
+      "Vendors",
+      "Purchaser",
+      "Company"
+    ],
+    "related_clauses": [
+      "Clause 5.5(a)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Vendors must support share voting/control pre-registration (with carve-out)",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Completion"
+  },
+  {
+    "clause_id": "PSA-Art5-5.1",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.1",
+    "full_text": "Access to Records and Properties: Seller shall provide Buyer and authorized agents access to the Properties and all Records (including geological, production, technical, environmental, title, lease, accounting and other related records), at Buyer’s risk and cost from Agreement date until Feb 21, 2006 (“Examination Period”) during normal business hours. Buyer may copy such data at its expense. Access excludes data Seller legally cannot provide due to third-party restrictions; Seller will use reasonable efforts to assist in obtaining third-party consents. Buyer must have confidentiality agreements with third parties; materials must be kept confidential and returned or destroyed if Closing does not occur.",
+    "category": "Inspection",
+    "sub_category": "Access to Data",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "access",
+      "examination period",
+      "records",
+      "confidentiality"
+    ],
+    "tags": [
+      "Inspection"
+    ],
+    "definitions_used": [
+      "Examination Period",
+      "Records"
+    ],
+    "related_clauses": [
+      "Confidentiality Agreement"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Protects Buyer’s right to examine property data prior to Closing while safeguarding confidential and restricted information.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Due Diligence"
+  },
+  {
+    "clause_id": "PSA-Art5-5.2",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.2",
+    "full_text": "Special Warranty of Title: Seller warrants and will defend title to the Properties against claims by persons claiming title through Seller but not otherwise. Warranty given through Assignment and Bill of Sale at Closing.",
+    "category": "Warranty",
+    "sub_category": "Title Warranty",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "warranty",
+      "title",
+      "defense",
+      "Assignment & Bill of Sale"
+    ],
+    "tags": [
+      "Title Warranty"
+    ],
+    "definitions_used": [
+      "Assignment and Bill of Sale"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Seller’s limited warranty protecting Buyer against title claims deriving from Seller’s ownership line.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Title Protection"
+  },
+  {
+    "clause_id": "PSA-Art5-5.3",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.3",
+    "full_text": "Definition of Acceptable Title: Acceptable Title means the Properties must: (a) entitle Seller to net revenue interests as per Exhibit \"B\"; (b) limit Seller’s operational costs to no more than working interests unless matched by increased revenue interest; (c) entitle Altex to net revenue interests per Exhibit “B-1”; (d) limit Altex’s operational costs similarly; (e) be free and clear of all liens/claims/encumbrances except Permitted Encumbrances; and (f) be free of Title Defects.",
+    "category": "Definition",
+    "sub_category": "Title Definition",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "acceptable title",
+      "net revenue interests",
+      "costs",
+      "liens",
+      "encumbrances"
+    ],
+    "tags": [
+      "Title Definition"
+    ],
+    "definitions_used": [
+      "Acceptable Title",
+      "Permitted Encumbrances",
+      "Title Defect"
+    ],
+    "related_clauses": [
+      "Exhibits B",
+      "B-1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Establishes standards Properties must meet for title acceptability, crossreferencing exhibits.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Title Definitions"
+  },
+  {
+    "clause_id": "PSA-Art5-5.4(a)(1)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.4(a)(1)",
+    "full_text": "Title Defect Definition — Liens: Title Defect includes situations where Seller, SAGO, Altex, or Altex II hold title subject to outstanding or delinquent mortgages, liens, or encumbrances, or where there is an unpaid mortgage/lien created post-acquisition, and amounts are liquidated or reasonably estimable.",
+    "category": "Title Defect",
+    "sub_category": "Liens",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "liens",
+      "mortgages",
+      "delinquency",
+      "encumbrances"
+    ],
+    "tags": [
+      "Title Defect"
+    ],
+    "definitions_used": [
+      "Title Defect"
+    ],
+    "related_clauses": [
+      "PSA-Art5-5.3"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Critical definition of unacceptable lien-based defects impacting title quality and value.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Title Protection"
+  },
+  {
+    "clause_id": "PSA-Art5-5.4(a)(2)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.4(a)(2)",
+    "full_text": "Title Defect Definition — Interest Mismatch: Title Defect arises if Seller, SAGO, Altex, or Altex II own less than net revenue interests shown on Exhibits “B” or “B-1” or bear operational costs beyond working interests without proportionate revenue increase.",
+    "category": "Title Defect",
+    "sub_category": "Interest Discrepancy",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "net revenue interest",
+      "working interest",
+      "discrepancies"
+    ],
+    "tags": [
+      "Title Defect"
+    ],
+    "definitions_used": [
+      "Title Defect"
+    ],
+    "related_clauses": [
+      "Exhibits B",
+      "B-1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Ensures ownership and cost burdens conform to agreed data in exhibits; key for valuation.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Title Protection"
+  },
+  {
+    "clause_id": "PSA-Art5-5.4(a)(3)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.4(a)(3)",
+    "full_text": "Title Defect Definition — Reduction by Contractual Rights: Title Defect occurs if Properties are reduced by exercise of contractual rights (reversionary, back-in, pay-out, farmout, lessor approvals) not reflected in net revenue interests on Exhibits “B” or “B-1”.",
+    "category": "Title Defect",
+    "sub_category": "Contractual Rights",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "reversionary rights",
+      "farmout",
+      "net revenue interest"
+    ],
+    "tags": [
+      "Title Defect"
+    ],
+    "definitions_used": [
+      "Title Defect"
+    ],
+    "related_clauses": [
+      "Exhibits B",
+      "B-1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Identifies impact of unrecorded contractual reductions on acceptable title status.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Title Protection"
+  },
+  {
+    "clause_id": "PSA-Art5-5.4(a)(4)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.4(a)(4)",
+    "full_text": "Title Defect Definition — Contract Default: Title Defect also includes Seller, SAGO, Altex, or Altex II default under a material contractual provision.",
+    "category": "Title Defect",
+    "sub_category": "Contractual Default",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "contract default",
+      "material breach"
+    ],
+    "tags": [
+      "Title Defect"
+    ],
+    "definitions_used": [
+      "Title Defect"
+    ],
+    "related_clauses": [
+      "Contracts"
+    ],
+    "cross_refs_inline": false,
+    "notes": "A default on key contracts affecting the Properties amounts to Title Defect under the Agreement.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Title Protection"
+  },
+  {
+    "clause_id": "PSA-Art5-5.4(b)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.4(b)",
+    "full_text": "Materially Adverse Agreements: If Buyer discovers, before the Examination Period ends, valid but undisclosed contracts or agreements materially interfering with Property operation/use and not listed on Exhibit “E,” Buyer may classify these as Materially Adverse Agreements and treat them like Defects per Section 5.7.",
+    "category": "Contractual",
+    "sub_category": "Material Adverse Agreements",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "materially adverse",
+      "undisclosed agreements"
+    ],
+    "tags": [
+      "Contractual"
+    ],
+    "definitions_used": [
+      "Materially Adverse Agreements"
+    ],
+    "related_clauses": [
+      "Exhibit E",
+      "Section 5.7"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Allows Buyer relief against undisclosed critical contracts affecting operations.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Contractual Defects"
+  },
+  {
+    "clause_id": "PSA-Art5-5.5",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.5",
+    "full_text": "Title Assessment by Buyer: During Examination Period, Seller will provide or arrange access to title and contract info in Seller’s or Altex’s possession. Seller is not required to do new title work or update abstracts/opinions. Buyer accepts responsibility for independent review and judgment of title data.",
+    "category": "Inspection",
+    "sub_category": "Title Assessment",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "title assessment",
+      "independent review"
+    ],
+    "tags": [
+      "Inspection"
+    ],
+    "definitions_used": [
+      "Title Data"
+    ],
+    "related_clauses": [
+      "Examination Period"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Limits Seller’s obligation; Buyer must perform own due diligence and risk assumptions.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Due Diligence"
+  },
+  {
+    "clause_id": "PSA-Art5-5.6(a)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.6(a)",
+    "full_text": "Environmental Assessment — Consultant: Buyer may at its sole risk/expense conduct environmental and physical assessments during Examination Period. Buyer must disclose consultant identity to Seller; Seller may object, barring that consultant’s use.",
+    "category": "Environmental",
+    "sub_category": "Assessment Consultant",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "environmental assessment",
+      "consultant",
+      "objection"
+    ],
+    "tags": [
+      "Environmental"
+    ],
+    "definitions_used": [
+      "Examination Period"
+    ],
+    "related_clauses": [
+      "Confidentiality Agreement"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Protects Seller from unsuitable consultants; Buyer controls assessment subject to Seller approval.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Environmental Reviews"
+  },
+  {
+    "clause_id": "PSA-Art5-5.6(b)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.6(b)",
+    "full_text": "Environmental Assessment — Access & Testing: Buyer/Agents may enter Properties during normal hours subject to Seller’s efforts to obtain third-party permission for others’ properties; may inspect, sample, conduct tests (soil, water, borings) except destructive tests Seller reasonably objects to. Buyer must give Seller prior written notice of Agents, scope and protocols. Seller may witness tests, receive equal samples, and prohibit damaging testing. Buyer must notify Seller 48 hours before expanded scope testing.",
+    "category": "Environmental",
+    "sub_category": "Physical Assessment",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "inspections",
+      "testing",
+      "notification",
+      "access"
+    ],
+    "tags": [
+      "Environmental"
+    ],
+    "definitions_used": [
+      "Agents",
+      "Examination Period"
+    ],
+    "related_clauses": [
+      "Confidentiality Agreement"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Balances Buyer’s access and investigation rights with Seller’s operational concerns and property protection.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Environmental Reviews"
+  },
+  {
+    "clause_id": "PSA-Art5-5.6(c)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.6(c)",
+    "full_text": "Environmental Assessment — Compliance: Buyer and its Agents must comply with Third-Party restrictions and Seller’s safety/hygiene/drug policies while on Properties. Buyer responsible for enforcing compliance by Agents.",
+    "category": "Environmental",
+    "sub_category": "Compliance",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "safety",
+      "industrial hygiene",
+      "compliance"
+    ],
+    "tags": [
+      "Environmental"
+    ],
+    "definitions_used": [
+      "Agents"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures Buyer’s parties adhere to all safety and operational protocols while on Properties.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Environmental Reviews"
+  },
+  {
+    "clause_id": "PSA-Art5-5.6(d)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.6(d)",
+    "full_text": "Confidentiality of Environmental Data: Buyer and Agents must keep data and analyses confidential and shall only disclose as required by law after notifying Seller of intended disclosure/law enforcement details.",
+    "category": "Environmental",
+    "sub_category": "Confidentiality",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "confidentiality",
+      "data",
+      "environmental reports"
+    ],
+    "tags": [
+      "Confidentiality"
+    ],
+    "definitions_used": [
+      "Confidentiality Agreement"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Protects Seller’s proprietary environmental and investigation data from unauthorized disclosure.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Environmental Reviews"
+  },
+  {
+    "clause_id": "PSA-Art5-5.7",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.7",
+    "full_text": "Notice of Defects: Buyer may issue a written Notice of Defects if it discovers Title or Environmental Defects exceeding confidential individual values (“Defect”) and total Defects exceed a confidential “Threshold.” Notice must be delivered by noon on first Business Day after Examination Period. Notice must detail each Defect’s identity, value, affected Property, basis for existence and value, and measures to cure or minimize, and shall be kept confidential except as legally required.",
+    "category": "Notification",
+    "sub_category": "Defects Notification",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "notice of defects",
+      "defect values",
+      "threshold",
+      "confidentiality"
+    ],
+    "tags": [
+      "Defect Notice"
+    ],
+    "definitions_used": [
+      "Title Defect",
+      "Environmental Defect"
+    ],
+    "related_clauses": [
+      "Sections 5.4",
+      "5.6"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Formalizes Buyer’s right and procedure for reporting breaches of title or environmental standards.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8",
+    "full_text": "Remedy for Title and Environmental Defects: Seller may cure/minimize Defects at its cost. If Seller declines or fails to cure and Purchase Price is claimed to be reduced, parties must meet to discuss validity and amount of adjustments.",
+    "category": "Remedy",
+    "sub_category": "Defect Cure / Price Adj",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "cure",
+      "remediation",
+      "price adjustment",
+      "negotiation"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects"
+    ],
+    "related_clauses": [
+      "Sections 5.4",
+      "5.7"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Balances Seller’s right to fix defects with Buyer’s right to price adjustment or alternative remedy.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8(a)(1)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8(a)(1)",
+    "full_text": "Title Defect Remedies — Delay: Prior to Closing, Seller may delay Closing up to thirty (30) days without penalty to cure noticed Title Defect if Buyer does not waive it or parties have not agreed on remedy.",
+    "category": "Remedy",
+    "sub_category": "Title Defect Delay",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "title defect",
+      "cure",
+      "delay",
+      "closing"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects"
+    ],
+    "related_clauses": [
+      "Closing"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Provides Seller limited right to delay Closing to cure title problems.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8(a)(2)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8(a)(2)",
+    "full_text": "Title Defect Remedies — Removal of Property: Seller may remove affected Property and adjust Purchase Price accordingly if unable/unwilling to cure.",
+    "category": "Remedy",
+    "sub_category": "Title Defect Removal",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "title defect",
+      "property removal",
+      "price adjustment"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects"
+    ],
+    "related_clauses": [
+      "Closing"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Allows exclusion of problematic assets from deal to avoid defect impact.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8(a)(3)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8(a)(3)",
+    "full_text": "Title Defect Remedies — Dispute Resolution: Seller may invoke dispute resolution procedures under Section 16.11 if cure or removal remedies not pursued/agreed.",
+    "category": "Remedy",
+    "sub_category": "Title Defect Dispute",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "title defect",
+      "dispute resolution",
+      "Section 16.11"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects"
+    ],
+    "related_clauses": [
+      "Section 16.11"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Provides formal dispute mechanism for outstanding title defect matters.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8(b)(1)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8(b)(1)",
+    "full_text": "Environmental Defect Remedies — Delay: Seller may delay Closing up to thirty (30) days to cure or decide whether to cure Environmental Defect if Buyer does not waive it or parties disagree on adjustments.",
+    "category": "Remedy",
+    "sub_category": "Environmental Defect Delay",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "environmental defect",
+      "cure",
+      "delay",
+      "closing"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects"
+    ],
+    "related_clauses": [
+      "Closing"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Similar delay right for Environmental Defects as for Title Defects.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8(b)(2)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8(b)(2)",
+    "full_text": "Environmental Defect Remedies — Price Adjustment: Seller may reduce Purchase Price by mutual agreement reflecting Seller’s proportionate share of reasonably estimated remediation costs based on working interest.",
+    "category": "Remedy",
+    "sub_category": "Environmental Price Adj",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "remediation cost",
+      "price adjustment"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects"
+    ],
+    "related_clauses": [
+      "Closing"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Allows price adjustment reflecting environmental remediation expenses.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8(b)(3)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8(b)(3)",
+    "full_text": "Environmental Defect Remedies — Removal of Property: Seller may remove affected Property from Agreement and adjust Purchase Price by Allocated Value for such Property.",
+    "category": "Remedy",
+    "sub_category": "Environmental Removal",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "environmental defect",
+      "property removal",
+      "price adjustment"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects"
+    ],
+    "related_clauses": [
+      "Closing"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Allows exclusion of environmentally impaired assets from deal.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8(b)(4)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8(b)(4)",
+    "full_text": "Environmental Defect Remedies — Dispute Resolution: Disputes unresolved by Seller’s remedies may be referred to dispute resolution per Section 16.11.",
+    "category": "Remedy",
+    "sub_category": "Environmental Dispute",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "environmental defect",
+      "dispute resolution",
+      "Section 16.11"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects"
+    ],
+    "related_clauses": [
+      "Section 16.11"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Formalized resolution mechanism for environmental defect disputes.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8(c)(1)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8(c)(1)",
+    "full_text": "Environmental Defect Remediation Procedures — Seller’s Responsibility: Seller controls all communications and negotiations with governmental agencies related to Defect/remediation. Buyer may not independently contact agencies and must keep all info confidential except as legally required. Seller must provide Buyer with final remediation report and 48 hour notice of onsite remediation; Buyer may attend remediation at own risk/cost.",
+    "category": "Remedy",
+    "sub_category": "Environmental Remediation",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "remediation",
+      "government agencies",
+      "confidentiality"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects",
+      "Confidentiality Agreement"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures Seller manages remediation process and controls external communications with regulatory bodies.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8(c)(2)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8(c)(2)",
+    "full_text": "Seller will remediate Environmental Defect to agreed level with Buyer or as required by law/regulatory authorities.",
+    "category": "Remedy",
+    "sub_category": "Environmental Remediation",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "remediation obligations",
+      "regulatory compliance"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures remediation meets Buyer’s agreement or legal requirements.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8(c)(3)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8(c)(3)",
+    "full_text": "Seller will conduct remediation post-Closing with commercially reasonable efforts to avoid disrupting Buyer’s operations/properties.",
+    "category": "Remedy",
+    "sub_category": "Environmental Remediation",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "remediation timing",
+      "disruption minimization"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Minimizes operational disruptions caused by remediation after Closing.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8(c)(4)(a)-(b)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8(c)(4)(a)-(b)",
+    "full_text": "Seller’s remediation continues until (a) government issues no further remediation notice or (b) Seller reasonably concludes remediation is complete as per law or agreed terms. Upon completion notice, Seller is released from further liability related to the Environmental Defect.",
+    "category": "Remedy",
+    "sub_category": "Environmental Remediation Completion",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "remediation completion",
+      "liability release"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Provides formal closure of remediation obligations and liability release certification.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8(c)(5)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8(c)(5)",
+    "full_text": "Seller and Buyer must promptly notify each other of any pending or threatened claims or actions related to the environmental condition, assessment, or remediation of affected Properties until remediation is satisfactorily completed.",
+    "category": "Remedy",
+    "sub_category": "Environmental Notices",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "claims",
+      "notices",
+      "environmental condition",
+      "remediation"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures mutual timely disclosure of any claims or actions impacting remediation efforts.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "SIPA-5.1a",
+    "spa_source": "SIPA",
+    "article": "5",
+    "clause": "5.1(a)",
+    "full_text": "The Purchaser will defend and promptly indemnify and hold harmless the Seller and Seller Indemnified Parties from all Losses arising out of any breach of any representation, warranty, covenant or agreement of the Purchaser contained in this Agreement or any Transfer Documents.",
+    "category": "Indemnification",
+    "sub_category": "Seller: Breach by Purch",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "indemnification",
+      "seller",
+      "breach",
+      "purchaser"
+    ],
+    "tags": [
+      "IndemnifySeller"
+    ],
+    "definitions_used": [
+      "Purchaser",
+      "Seller",
+      "Losses"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Indemnification"
+  },
+  {
+    "clause_id": "SIPA-5.1b",
+    "spa_source": "SIPA",
+    "article": "5",
+    "clause": "5.1(b)",
+    "full_text": "Indemnity covers enforcement by any Seller Indemnified Party of rights under this Section 5.1 or any other covenant contained in this Agreement or any Transfer Documents.",
+    "category": "Indemnification",
+    "sub_category": "Seller: Enforcement",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "indemnification",
+      "enforcement",
+      "rights"
+    ],
+    "tags": [
+      "IndemnifySeller"
+    ],
+    "definitions_used": [
+      "Seller",
+      "Seller Indemnified"
+    ],
+    "related_clauses": [
+      "5.1",
+      "Transfer Documents"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Indemnification"
+  },
+  {
+    "clause_id": "SIPA-5.1c",
+    "spa_source": "SIPA",
+    "article": "5",
+    "clause": "5.1(c)",
+    "full_text": "Indemnity extends to any Other Taxes or any Liability for Taxes per Section 5.3(b).",
+    "category": "Indemnification",
+    "sub_category": "Seller: Tax Liability",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "other taxes",
+      "seller",
+      "indemnity",
+      "5.3(b)"
+    ],
+    "tags": [
+      "IndemnifySeller"
+    ],
+    "definitions_used": [
+      "Taxes",
+      "Section 5.3(b)"
+    ],
+    "related_clauses": [
+      "5.3(b)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Indemnification"
+  },
+  {
+    "clause_id": "SIPA-5.1d",
+    "spa_source": "SIPA",
+    "article": "5",
+    "clause": "5.1(d)",
+    "full_text": "Indemnity covers Losses from the operations of the Company following the Closing.",
+    "category": "Indemnification",
+    "sub_category": "Seller: Post-close Ops",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "seller",
+      "post-close",
+      "company operations"
+    ],
+    "tags": [
+      "IndemnifySeller"
+    ],
+    "definitions_used": [
+      "Company",
+      "Losses"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Indemnification"
+  },
+  {
+    "clause_id": "SIPA-5.2a",
+    "spa_source": "SIPA",
+    "article": "5",
+    "clause": "5.2(a)",
+    "full_text": "The Seller will defend, indemnify, and hold harmless the Purchaser Indemnified Parties for all Losses arising from any breach of any representation, warranty, covenant or agreement of the Seller in this Agreement or Transfer Documents.",
+    "category": "Indemnification",
+    "sub_category": "Purchaser: Breach by Seller",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "indemnification",
+      "purchaser",
+      "breach",
+      "seller"
+    ],
+    "tags": [
+      "IndemnifyPurchaser"
+    ],
+    "definitions_used": [
+      "Seller",
+      "Purchaser",
+      "Losses"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Indemnification"
+  },
+  {
+    "clause_id": "SIPA-5.2b",
+    "spa_source": "SIPA",
+    "article": "5",
+    "clause": "5.2(b)",
+    "full_text": "Covers enforcement by Purchaser Indemnified Party of rights under this Section 5.2 or any other indemnification covenant in this Agreement or the Transfer Documents.",
+    "category": "Indemnification",
+    "sub_category": "Purchaser: Enforcement",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "indemnification",
+      "enforcement",
+      "rights"
+    ],
+    "tags": [
+      "IndemnifyPurchaser"
+    ],
+    "definitions_used": [
+      "Purchaser Indemnified"
+    ],
+    "related_clauses": [
+      "5.2",
+      "Transfer Documents"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Indemnification"
+  },
+  {
+    "clause_id": "SIPA-5.2c",
+    "spa_source": "SIPA",
+    "article": "5",
+    "clause": "5.2(c)",
+    "full_text": "Covers any Transfer Taxes or Liability for Taxes as per Section 5.3(a).",
+    "category": "Indemnification",
+    "sub_category": "Purchaser: Tax Liability",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "transfer taxes",
+      "taxes",
+      "indemnity",
+      "5.3(a)"
+    ],
+    "tags": [
+      "IndemnifyPurchaser"
+    ],
+    "definitions_used": [
+      "Taxes",
+      "Section 5.3(a)"
+    ],
+    "related_clauses": [
+      "5.3(a)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Indemnification"
+  },
+  {
+    "clause_id": "SIPA-5.3a",
+    "spa_source": "SIPA",
+    "article": "5",
+    "clause": "5.3(a)",
+    "full_text": "Seller is liable for, and must indemnify Purchaser for, all Taxes imposed on the Company for any taxable year or period ending on or before the Closing Date, and pro rata for periods ending on or including the Closing Date arising from actions before Closing. Seller is entitled to refunds for pre-closing periods.",
+    "category": "Indemnification",
+    "sub_category": "Tax - Seller Liability",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "pre-closing taxes",
+      "seller refunds",
+      "indemnity"
+    ],
+    "tags": [
+      "TaxIndemnity"
+    ],
+    "definitions_used": [
+      "Seller",
+      "Purchaser",
+      "Taxes"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Indemnification"
+  },
+  {
+    "clause_id": "SIPA-5.3b",
+    "spa_source": "SIPA",
+    "article": "5",
+    "clause": "5.3(b)",
+    "full_text": "Purchaser is liable for, and must indemnify Seller for, all Company Taxes for periods after Closing and, for periods straddling the Closing Date, except for taxes covered under 5.3(a).",
+    "category": "Indemnification",
+    "sub_category": "Tax - Purchaser Liability",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "tax liability",
+      "post-closing",
+      "purchaser"
+    ],
+    "tags": [
+      "TaxIndemnity"
+    ],
+    "definitions_used": [
+      "Purchaser",
+      "Seller",
+      "Taxes"
+    ],
+    "related_clauses": [
+      "5.3(a)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Indemnification"
+  },
+  {
+    "clause_id": "SIPA-5.4",
+    "spa_source": "SIPA",
+    "article": "5",
+    "clause": "5.4",
+    "full_text": "Claim procedure: Prompt written notice of claims specifying reasonable detail; failure to promptly notify only limits indemnity if defense of a third party claim is materially prejudiced; notice is condition precedent to indemnity.",
+    "category": "Indemnification",
+    "sub_category": "Procedure",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "notice",
+      "claim process",
+      "prejudice"
+    ],
+    "tags": [
+      "IndemnityProcedure"
+    ],
+    "definitions_used": [
+      "Indemnified",
+      "Indemnifying"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Indemnification"
+  },
+  {
+    "clause_id": "SIPA-5.5a",
+    "spa_source": "SIPA",
+    "article": "5",
+    "clause": "5.5(a)",
+    "full_text": "For any third party claim, Indemnifying Party controls defense with counsel reasonably acceptable to Indemnified Party; exceptions apply for criminal liability or equitable relief. Indemnified Party may participate at own expense; cooperation required.",
+    "category": "Indemnification",
+    "sub_category": "Third-Party Claims",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "third party claims",
+      "defense",
+      "participation"
+    ],
+    "tags": [
+      "3rdPartyClaims"
+    ],
+    "definitions_used": [
+      "Indemnified",
+      "Indemnifying"
+    ],
+    "related_clauses": [
+      "5.5(b)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Indemnification"
+  },
+  {
+    "clause_id": "SIPA-5.5b",
+    "spa_source": "SIPA",
+    "article": "5",
+    "clause": "5.5(b)",
+    "full_text": "Indemnifying Party may settle/agree to judgment with Indemnified’s consent (not unreasonably withheld), or without consent if: (A) covers all Losses, (B) complete release, (C) no injunction/restriction or adverse business impact.",
+    "category": "Indemnification",
+    "sub_category": "Third-Party Settlement",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "settlement",
+      "release",
+      "restrictions",
+      "business impact"
+    ],
+    "tags": [
+      "3rdPartyClaims"
+    ],
+    "definitions_used": [
+      "Indemnified",
+      "Indemnifying"
+    ],
+    "related_clauses": [
+      "5.5(a)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Indemnification"
+  },
+  {
+    "clause_id": "SIPA-5.6a",
+    "spa_source": "SIPA",
+    "article": "5",
+    "clause": "5.6(a)",
+    "full_text": "Seller’s Liability is capped at Purchase Price paid; but for Taxes (5.3) capped at US$1,000,000; for breach of 2.8 at US$250,000; exceptions: encumbrances on Company’s real property, breach of 2.6, cash impairment by loans/advances, Seller covenant breach.",
+    "category": "Indemnification",
+    "sub_category": "Cap/Exceptions",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "liability cap",
+      "taxes",
+      "exceptions",
+      "breach"
+    ],
+    "tags": [
+      "IndemnityCap"
+    ],
+    "definitions_used": [
+      "Seller",
+      "Purchaser",
+      "Section 2.8",
+      "2.6",
+      "5.3"
+    ],
+    "related_clauses": [
+      "Section 2.6",
+      "2.8",
+      "5.3"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Indemnification"
+  },
+  {
+    "clause_id": "SIPA-5.6b",
+    "spa_source": "SIPA",
+    "article": "5",
+    "clause": "5.6(b)",
+    "full_text": "No liability limit for intentional fraud or willful misconduct.",
+    "category": "Indemnification",
+    "sub_category": "Fraud/Misconduct",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "fraud",
+      "willful misconduct",
+      "unlimited liability"
+    ],
+    "tags": [
+      "IndemnityFraud"
+    ],
+    "definitions_used": [
+      "Seller",
+      "Purchaser",
+      "Indemnifying"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Indemnification"
+  },
+  {
+    "clause_id": "SIPA-5.6c",
+    "spa_source": "SIPA",
+    "article": "5",
+    "clause": "5.6(c)",
+    "full_text": "Indemnified Party must take all commercially reasonable steps to mitigate Losses; failure to do so relieves Indemnifying Party of indemnity for avoidable Losses.",
+    "category": "Indemnification",
+    "sub_category": "Mitigation Requirement",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "mitigate",
+      "loss",
+      "indemnification"
+    ],
+    "tags": [
+      "IndemnityMitigate"
+    ],
+    "definitions_used": [
+      "Indemnified",
+      "Losses"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Indemnification"
+  },
+  {
+    "clause_id": "SIPA-5.7a",
+    "spa_source": "SIPA",
+    "article": "5",
+    "clause": "5.7(a)",
+    "full_text": "Reps/warranties survive Closing and expire on the first anniversary; claims for indemnification must be made before expiration, subject to carve-outs.",
+    "category": "Indemnification",
+    "sub_category": "Survival",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "survival",
+      "time period",
+      "reps/warranties"
+    ],
+    "tags": [
+      "Survival"
+    ],
+    "definitions_used": [
+      "Seller",
+      "Purchaser"
+    ],
+    "related_clauses": [
+      "5.3(b)",
+      "5.7(b)",
+      "5.7(c)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Indemnification"
+  },
+  {
+    "clause_id": "SIPA-5.7b",
+    "spa_source": "SIPA",
+    "article": "5",
+    "clause": "5.7(b)",
+    "full_text": "Obligations in Section 5.3 (taxes) survive for the statute of limitations relevant to the Taxes.",
+    "category": "Indemnification",
+    "sub_category": "Survival - Tax",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "taxes",
+      "survival",
+      "statute limitations"
+    ],
+    "tags": [
+      "Survival"
+    ],
+    "definitions_used": [
+      "Taxes",
+      "Section 5.3"
+    ],
+    "related_clauses": [
+      "5.3"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Indemnification"
+  },
+  {
+    "clause_id": "SIPA-5.7c",
+    "spa_source": "SIPA",
+    "article": "5",
+    "clause": "5.7(c)",
+    "full_text": "Covenants survive per their terms/statute of limitations; breaches survive until relevant statute expires.",
+    "category": "Indemnification",
+    "sub_category": "Survival - Covenants",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "survival",
+      "covenants",
+      "tolling"
+    ],
+    "tags": [
+      "Survival"
+    ],
+    "definitions_used": [
+      "Seller",
+      "Purchaser"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Indemnification"
+  },
+  {
+    "clause_id": "SIPA-5.8",
+    "spa_source": "SIPA",
+    "article": "5",
+    "clause": "5.8",
+    "full_text": "The sole and exclusive remedy of any Indemnified Party for Losses relating to this Agreement is the indemnification obligations set forth in Article 5, subject to stated limitations.",
+    "category": "Indemnification",
+    "sub_category": "Exclusive Remedy",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "exclusive remedy",
+      "indemnity"
+    ],
+    "tags": [
+      "ExclusiveRemedy"
+    ],
+    "definitions_used": [
+      "Indemnified",
+      "Indemnifying"
+    ],
+    "related_clauses": [
+      "Article 5"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Indemnification"
+  },
+  {
+    "clause_id": "SIPA-5.9",
+    "spa_source": "SIPA",
+    "article": "5",
+    "clause": "5.9",
+    "full_text": "No Indemnified Party (except Parties or their successors/assignees) may assert indemnification or exercise any other remedy, unless with the express consent of the Seller or Purchaser as applicable.",
+    "category": "Indemnification",
+    "sub_category": "Assertion/Assignee",
+    "jurisdiction": "US/India",
+    "keywords": [
+      "indemnity claim",
+      "assignment",
+      "consent"
+    ],
+    "tags": [
+      "IndemnityAssignees"
+    ],
+    "definitions_used": [
+      "Seller",
+      "Purchaser"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Indemnification"
+  },
+  {
+    "clause_id": "STERI-5.1-CompletionTiming",
+    "spa_source": "Stericycle SPA",
+    "article": "5",
+    "clause": "5.1",
+    "full_text": "Completion shall take place immediately after signature of this Agreement at the offices of the Vendors’ Solicitor… or as otherwise agreed in writing. Upon Completion, the matters referred to in the following Clauses of this Section shall take place.",
+    "category": "Completion",
+    "sub_category": "Timing & Location",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "completion",
+      "timing",
+      "location"
+    ],
+    "tags": [
+      "CompletionTiming"
+    ],
+    "definitions_used": [
+      "Purchaser",
+      "Vendors"
+    ],
+    "related_clauses": [
+      "Section 5.2–5.5"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Establishes when and where Completion will take place",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Completion"
+  },
+  {
+    "clause_id": "STERI-5.2-CompletionDeliveries",
+    "spa_source": "Stericycle SPA",
+    "article": "5",
+    "clause": "5.2",
+    "full_text": "At Completion, the Vendors shall deliver to the Purchaser: (a) executed share transfer forms; (b) statutory books and records; (c) certified copy of constitution; (d) recent bank statements and mandates; (e) credit cards; (f) title documents not on premises still used.",
+    "category": "Completion",
+    "sub_category": "Deliverables",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "share transfers",
+      "documentation",
+      "statutory records"
+    ],
+    "tags": [
+      "VendorDeliverables"
+    ],
+    "definitions_used": [
+      "Purchaser",
+      "Vendors",
+      "Company"
+    ],
+    "related_clauses": [
+      "Clause 5.1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Lists documents Vendors must provide at Completion",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Completion"
+  },
+  {
+    "clause_id": "STERI-5.3(a)-BoardMeetingEvents",
+    "spa_source": "Stericycle SPA",
+    "article": "5",
+    "clause": "5.3(a)",
+    "full_text": "At Completion board meetings are held to: (i) retire Non-Executive Directors; (ii) appoint Purchaser’s nominees; (iii) amend banking mandates.",
+    "category": "Completion",
+    "sub_category": "Board Resolutions",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "board meeting",
+      "resignations",
+      "appointments"
+    ],
+    "tags": [
+      "BoardActions"
+    ],
+    "definitions_used": [
+      "Group Company",
+      "Directors"
+    ],
+    "related_clauses": [
+      "Clause 5.3(b)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Sets board actions required at Completion",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Completion"
+  },
+  {
+    "clause_id": "STERI-5.3(b)-ShareTransferApproval",
+    "spa_source": "Stericycle SPA",
+    "article": "5",
+    "clause": "5.3(b)",
+    "full_text": "Board to approve Purchaser/designees for membership upon production of duly stamped share transfers.",
+    "category": "Completion",
+    "sub_category": "Share Transfer Approval",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "registration",
+      "share transfers",
+      "approval"
+    ],
+    "tags": [
+      "ShareTransferApproval"
+    ],
+    "definitions_used": [
+      "Purchaser",
+      "Board"
+    ],
+    "related_clauses": [
+      "Clause 5.2(a)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Ensures Company board approves share registration at Completion",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Completion"
+  },
+  {
+    "clause_id": "STERI-5.4-CompletionPayments",
+    "spa_source": "Stericycle SPA",
+    "article": "5",
+    "clause": "5.4",
+    "full_text": "Subject to compliance with prior clauses: (a) Purchaser pays Completion Payment as per Section 2.0; (b) Purchaser funds Company to pay Executives their bonuses.",
+    "category": "Completion",
+    "sub_category": "Payments",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "completion payment",
+      "executive bonuses"
+    ],
+    "tags": [
+      "CompletionPayment"
+    ],
+    "definitions_used": [
+      "Section 2.0"
+    ],
+    "related_clauses": [
+      "Clause 2.0"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Addresses Purchaser’s payment and bonus funding obligations at Completion",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Completion"
+  },
+  {
+    "clause_id": "STERI-5.5(a)-StampDuty",
+    "spa_source": "Stericycle SPA",
+    "article": "5",
+    "clause": "5.5(a)",
+    "full_text": "Purchaser to promptly submit share transfer forms to Revenue for stamp duty assessment and make payment.",
+    "category": "Completion",
+    "sub_category": "Stamp Duty",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "stamp duty",
+      "Revenue Commissioners"
+    ],
+    "tags": [
+      "StampDuty"
+    ],
+    "definitions_used": [
+      "Purchaser"
+    ],
+    "related_clauses": [
+      "Clause 5.2(a)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Purchaser obligation to handle and pay stamp duty",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Completion"
+  },
+  {
+    "clause_id": "STERI-5.5(b)-PostCompletionControl",
+    "spa_source": "Stericycle SPA",
+    "article": "5",
+    "clause": "5.5(b)",
+    "full_text": "Vendors, after Completion but before registration, shall cooperate with Purchaser's actions as nominee in respect of Shares including voting and meetings — with noted exceptions (e.g., Section 60 Companies Act, 1963).",
+    "category": "Completion",
+    "sub_category": "Interim Share Control",
+    "jurisdiction": "Ireland",
+    "keywords": [
+      "proxy",
+      "nominee",
+      "voting rights",
+      "share control"
+    ],
+    "tags": [
+      "VendorPostCompletionRole"
+    ],
+    "definitions_used": [
+      "Vendors",
+      "Purchaser",
+      "Company"
+    ],
+    "related_clauses": [
+      "Clause 5.5(a)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Vendors must support share voting/control pre-registration (with carve-out)",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Completion"
+  },
+  {
+    "clause_id": "SPSPA-5.1",
+    "spa_source": "SPSPA",
+    "article": "5",
+    "clause": "5.1",
+    "full_text": "Seller shall not, and shall not permit any of its subsidiaries to, in each case without the prior written consent of Purchaser, declare or pay any dividend (preferred or otherwise) or make any other distribution (by reduction of capital or otherwise), whether in cash, property, securities or a combination thereof, with respect to any of Seller’s Equity Interests (other than with respect to the Senior Preferred Stock or the Warrant) or directly or indirectly redeem, purchase, retire or otherwise acquire for value any of Seller’s Equity Interests (other than the Senior Preferred Stock or the Warrant), or set aside any amount for any such purpose.",
+    "category": "Covenant",
+    "sub_category": "Restricted Payments",
+    "jurisdiction": "US",
+    "keywords": [
+      "restricted payments",
+      "dividends",
+      "equity",
+      "consent"
+    ],
+    "tags": [
+      "RestrictedPay"
+    ],
+    "definitions_used": [
+      "Equity Interests",
+      "Senior Preferred Stock",
+      "Warrant"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Covenants"
+  },
+  {
+    "clause_id": "SPSPA-5.2",
+    "spa_source": "SPSPA",
+    "article": "5",
+    "clause": "5.2",
+    "full_text": "Seller shall not, and shall not permit any of its subsidiaries to, in each case without the prior written consent of Purchaser, sell or issue Equity Interests of Seller or any of its subsidiaries of any kind or nature, in any amount, other than the sale and issuance of the Senior Preferred Stock and Warrant on the Effective Date and the common stock subject to the Warrant upon exercise thereof, and other than as required by (and pursuant to) the terms of any binding agreement as in effect on the date hereof.",
+    "category": "Covenant",
+    "sub_category": "Issuance of Capital Stock",
+    "jurisdiction": "US",
+    "keywords": [
+      "issuance of capital",
+      "equity",
+      "subsidiaries",
+      "warrant"
+    ],
+    "tags": [
+      "IssuanceCap"
+    ],
+    "definitions_used": [
+      "Equity Interests",
+      "Senior Preferred Stock",
+      "Warrant"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Covenants"
+  },
+  {
+    "clause_id": "SPSPA-5.3",
+    "spa_source": "SPSPA",
+    "article": "5",
+    "clause": "5.3",
+    "full_text": "Seller shall not (and Conservator, by its signature below, agrees that it shall not), without the prior written consent of Purchaser, terminate, seek termination of or permit to be terminated the conservatorship of Seller pursuant to Section 1367 of the FHE Act, other than in connection with a receivership pursuant to Section 1367 of the FHE Act.",
+    "category": "Covenant",
+    "sub_category": "Conservatorship",
+    "jurisdiction": "US",
+    "keywords": [
+      "conservatorship",
+      "FHE Act",
+      "termination",
+      "consent"
+    ],
+    "tags": [
+      "Conservatorship"
+    ],
+    "definitions_used": [
+      "Conservator",
+      "FHE Act"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Covenants"
+  },
+  {
+    "clause_id": "SPSPA-5.4",
+    "spa_source": "SPSPA",
+    "article": "5",
+    "clause": "5.4",
+    "full_text": "Seller shall not, and shall not permit any of its subsidiaries to, in each case without the prior written consent of Purchaser, sell, transfer, lease or otherwise dispose of (in one transaction or a series of related transactions) all or any portion of its assets (including Equity Interests in other persons, including subsidiaries), whether now owned or hereafter acquired (any such sale, transfer, lease or disposition, a “Disposition”), other than Dispositions for fair market value: (a) to a limited life regulated entity (“LLRE”) pursuant to Section 1367(i) of the FHE Act; (b) of assets and properties in the ordinary course of business, consistent with past practice; (c) in connection with a liquidation of Seller by a receiver appointed pursuant to Section 1367(a) of the FHE Act; (d) of cash or cash equivalents for cash or cash equivalents; or (e) to the extent necessary to comply with the covenant set forth in Section 5.7 below.",
+    "category": "Covenant",
+    "sub_category": "Transfer of Assets",
+    "jurisdiction": "US",
+    "keywords": [
+      "asset transfer",
+      "disposition",
+      "LLRE",
+      "FHE Act"
+    ],
+    "tags": [
+      "AssetTransfer"
+    ],
+    "definitions_used": [
+      "Equity Interests",
+      "LLRE",
+      "FHE Act"
+    ],
+    "related_clauses": [
+      "Section 5.7"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Covenants"
+  },
+  {
+    "clause_id": "SPSPA-5.5",
+    "spa_source": "SPSPA",
+    "article": "5",
+    "clause": "5.5",
+    "full_text": "Seller shall not, and shall not permit any of its subsidiaries to, in each case without the prior written consent of Purchaser, incur, assume or otherwise become liable for (a) any Indebtedness if, after giving effect to the incurrence thereof, the aggregate Indebtedness of Seller and its subsidiaries on a consolidated basis would exceed 110.0% of the aggregate Indebtedness of Seller and its subsidiaries on a consolidated basis as of June 30, 2008 or (b) any Indebtedness if such Indebtedness is subordinated by its terms to any other Indebtedness of Seller or the applicable subsidiary. For purposes of this covenant the acquisition of a subsidiary with Indebtedness will be deemed to be the incurrence of such Indebtedness at the time of such acquisition.",
+    "category": "Covenant",
+    "sub_category": "Indebtedness",
+    "jurisdiction": "US",
+    "keywords": [
+      "indebtedness",
+      "cap",
+      "subordination",
+      "consent"
+    ],
+    "tags": [
+      "IndebtCovenant"
+    ],
+    "definitions_used": [
+      "Indebtedness"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Covenants"
+  },
+  {
+    "clause_id": "SPSPA-5.6",
+    "spa_source": "SPSPA",
+    "article": "5",
+    "clause": "5.6",
+    "full_text": "Seller shall not, and shall not permit any of its subsidiaries to, in each case without the prior written consent of Purchaser, (i) merge into or consolidate or amalgamate with any other Person, or permit any other Person to merge into or consolidate or amalgamate with it, (ii) effect a reorganization or recapitalization involving the common stock of Seller, a reclassification of the common stock of Seller or similar corporate transaction or event or (iii) purchase, lease or otherwise acquire (in one transaction or a series of transactions) all or substantially all of the assets of any other Person or any division, unit or business of any Person.",
+    "category": "Covenant",
+    "sub_category": "Fundamental Changes",
+    "jurisdiction": "US",
+    "keywords": [
+      "merger",
+      "consolidation",
+      "reorganization",
+      "acquisition"
+    ],
+    "tags": [
+      "FundChange"
+    ],
+    "definitions_used": [
+      "Person"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Covenants"
+  },
+  {
+    "clause_id": "SPSPA-5.7",
+    "spa_source": "SPSPA",
+    "article": "5",
+    "clause": "5.7",
+    "full_text": "Seller shall not own, as of any applicable date, Mortgage Assets in excess of (i) on December 31, 2009, $850 billion, or (ii) on December 31 of each year thereafter, 90.0% of the aggregate amount of Mortgage Assets of Seller as of December 31 of the immediately preceding calendar year; provided, that in no event shall Seller be required under this Section 5.7 to own less than $250 billion in Mortgage Assets.",
+    "category": "Covenant",
+    "sub_category": "Mortgage Assets Cap",
+    "jurisdiction": "US",
+    "keywords": [
+      "mortgage assets",
+      "cap",
+      "billion dollars",
+      "limit"
+    ],
+    "tags": [
+      "MortgageAssetsCap"
+    ],
+    "definitions_used": [
+      "Mortgage Assets"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Covenants"
+  },
+  {
+    "clause_id": "SPSPA-5.8",
+    "spa_source": "SPSPA",
+    "article": "5",
+    "clause": "5.8",
+    "full_text": "Seller shall not, and shall not permit any of its subsidiaries to, without the prior written consent of Purchaser, engage in any transaction of any kind or nature with an Affiliate of Seller unless such transaction is (i) pursuant to this Agreement, the Senior Preferred Stock or the Warrant, (ii) upon terms no less favorable to Seller than would be obtained in a comparable arm’s-length transaction with a Person that is not an Affiliate of Seller or (iii) a transaction undertaken in the ordinary course or pursuant to a contractual obligation or customary employment arrangement in existence as of the date hereof.",
+    "category": "Covenant",
+    "sub_category": "Affiliate Transactions",
+    "jurisdiction": "US",
+    "keywords": [
+      "affiliate",
+      "transactions",
+      "arm's length"
+    ],
+    "tags": [
+      "AffiliateTrans"
+    ],
+    "definitions_used": [
+      "Affiliate",
+      "Senior Preferred Stock",
+      "Warrant"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Covenants"
+  },
+  {
+    "clause_id": "SPSPA-5.9a",
+    "spa_source": "SPSPA",
+    "article": "5",
+    "clause": "5.9(a)",
+    "full_text": "Seller shall provide to Purchaser: not later than the time period specified in the SEC’s rules and regulations with respect to issuers as to which Section 13 and 15(d) of the Exchange Act apply, annual reports on Form 10-K (or any successor or comparable form) containing the information required to be contained therein (or required in such successor or comparable form);",
+    "category": "Covenant",
+    "sub_category": "Reporting - Annual",
+    "jurisdiction": "US",
+    "keywords": [
+      "reporting",
+      "10-K",
+      "annual report",
+      "SEC"
+    ],
+    "tags": [
+      "Reporting"
+    ],
+    "definitions_used": [
+      "SEC",
+      "Exchange Act"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Covenants"
+  },
+  {
+    "clause_id": "SPSPA-5.9b",
+    "spa_source": "SPSPA",
+    "article": "5",
+    "clause": "5.9(b)",
+    "full_text": "Seller shall provide to Purchaser: not later than the time period specified in the SEC’s rules and regulations with respect to issuers as to which Section 13 and 15(d) of the Exchange Act apply, reports on Form 10-Q (or any successor or comparable form) containing the information required to be contained therein (or required in such successor or comparable form);",
+    "category": "Covenant",
+    "sub_category": "Reporting - Quarterly",
+    "jurisdiction": "US",
+    "keywords": [
+      "reporting",
+      "10-Q",
+      "quarterly report",
+      "SEC"
+    ],
+    "tags": [
+      "Reporting"
+    ],
+    "definitions_used": [
+      "SEC",
+      "Exchange Act"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Covenants"
+  },
+  {
+    "clause_id": "SPSPA-5.9c",
+    "spa_source": "SPSPA",
+    "article": "5",
+    "clause": "5.9(c)",
+    "full_text": "Seller shall provide to Purchaser: promptly from time to time after the occurrence of an event required to be therein reported (and in any event within the time period specified in the SEC’s rules and regulations), such other reports on Form 8-K (or any successor or comparable form);",
+    "category": "Covenant",
+    "sub_category": "Reporting - 8K/Event-Driven",
+    "jurisdiction": "US",
+    "keywords": [
+      "reporting",
+      "8-K",
+      "event-driven",
+      "SEC"
+    ],
+    "tags": [
+      "Reporting"
+    ],
+    "definitions_used": [
+      "SEC",
+      "Exchange Act"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Covenants"
+  },
+  {
+    "clause_id": "SPSPA-5.9d",
+    "spa_source": "SPSPA",
+    "article": "5",
+    "clause": "5.9(d)",
+    "full_text": "Seller shall provide to Purchaser: concurrently with any delivery of financial statements under paragraphs (a) or (b) above, a certificate of the Designated Representative, (i) certifying that Seller is (and since the last such certificate has at all times been) in compliance with each of the covenants contained herein and that no representation made by Seller herein or in any document delivered pursuant hereto or in connection herewith was false or misleading in any material respect when made, or, if the foregoing is not true, specifying the nature and extent of the breach of covenant and/or representation and any corrective action taken or proposed to be taken with respect thereto, and (ii) setting forth computations in reasonable detail and satisfactory to the Purchaser of the Deficiency Amount, if any;",
+    "category": "Covenant",
+    "sub_category": "Reporting - Compliance Cert",
+    "jurisdiction": "US",
+    "keywords": [
+      "compliance",
+      "certificate",
+      "reporting",
+      "covenants"
+    ],
+    "tags": [
+      "Reporting"
+    ],
+    "definitions_used": [
+      "Designated Representative",
+      "Deficiency Amount"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Covenants"
+  },
+  {
+    "clause_id": "SPSPA-5.9e",
+    "spa_source": "SPSPA",
+    "article": "5",
+    "clause": "5.9(e)",
+    "full_text": "Seller shall provide to Purchaser: promptly, from time to time, such other information regarding the operations, business affairs, plans, projections and financial condition of Seller, or compliance with the terms of this Agreement, as Purchaser may reasonably request;",
+    "category": "Covenant",
+    "sub_category": "Reporting - Other Info",
+    "jurisdiction": "US",
+    "keywords": [
+      "information",
+      "operations",
+      "requests",
+      "compliance"
+    ],
+    "tags": [
+      "Reporting"
+    ],
+    "definitions_used": [
+      "Purchaser"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Covenants"
+  },
+  {
+    "clause_id": "SPSPA-5.9f",
+    "spa_source": "SPSPA",
+    "article": "5",
+    "clause": "5.9(f)",
+    "full_text": "Seller shall provide to Purchaser: as promptly as reasonably practicable, written notice of the following: (i) the occurrence of the Liquidation End Date; (ii) the filing or commencement of, or any written threat or notice of intention of any Person to file or commence, any action, suit or proceeding, whether at law or in equity or by or before any governmental authority or in arbitration, against Conservator, Seller or any other Person which, if adversely determined, would reasonably be expected to have a Material Adverse Effect; (iii) any other development that is not a matter of general public knowledge and that has had, or would reasonably be expected to have, a Material Adverse Effect.",
+    "category": "Covenant",
+    "sub_category": "Reporting - Event Notice",
+    "jurisdiction": "US",
+    "keywords": [
+      "event notice",
+      "litigation",
+      "liquid. end date",
+      "MAE"
+    ],
+    "tags": [
+      "Reporting"
+    ],
+    "definitions_used": [
+      "Liquidation End Date",
+      "Material Adverse Effect"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Covenants"
+  },
+  {
+    "clause_id": "SPSPA-5.10",
+    "spa_source": "SPSPA",
+    "article": "5",
+    "clause": "5.1",
+    "full_text": "Seller shall not, without the consent of the Director, in consultation with the Secretary of the Treasury, enter into any new compensation arrangements with, or increase amounts or benefits payable under existing compensation arrangements of, any Named Executive Officer of Seller.",
+    "category": "Covenant",
+    "sub_category": "Executive Compensation",
+    "jurisdiction": "US",
+    "keywords": [
+      "compensation",
+      "executive",
+      "consultation",
+      "director"
+    ],
+    "tags": [
+      "ExecComp"
+    ],
+    "definitions_used": [
+      "Director",
+      "Named Executive Officer"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Covenants"
+  },
+  {
+    "clause_id": "AIGSCPA-5.1",
+    "spa_source": "AIGSCPA",
+    "article": "5",
+    "clause": "5.1",
+    "full_text": "The Trust acknowledges that the Shares and the Underlying Shares have not been registered under the Securities Act or under any U.S. federal or state securities laws. The Trust (a) is acquiring the Shares pursuant to an exemption from registration under the Securities Act and with no present intention to distribute them to any person in violation of the Securities Act or any applicable U.S. federal or state securities laws, (b) will not sell or otherwise dispose of any of the Shares or the Underlying Shares, except in compliance with the registration requirements or exemption provisions of the Securities Act and any applicable U.S. federal or state securities laws, and (c) including through such advisors that it may retain or consult, has such knowledge and experience in financial and business matters and in investments of this type that it is capable of evaluating the merits and risks of the Purchase and of making an informed investment decision.",
+    "category": "Acknowledgment",
+    "sub_category": "Restricted Shares/Transfer",
+    "jurisdiction": "US",
+    "keywords": [
+      "restricted securities",
+      "transfer",
+      "exemption",
+      "registration"
+    ],
+    "tags": [
+      "RestrictShares"
+    ],
+    "definitions_used": [
+      "Securities Act",
+      "Shares",
+      "Underlying Shares"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Trust Acknowledgment"
+  },
+  {
+    "clause_id": "AIGSCPA-5.2a",
+    "spa_source": "AIGSCPA",
+    "article": "5",
+    "clause": "5.2(a)",
+    "full_text": "The Trust agrees that all certificates or other instruments representing the Series C Preferred Stock will bear a legend substantially to the following effect: “THIS SECURITY AND THE SHARES OF COMMON STOCK ISSUABLE UPON CONVERSION OF THIS SECURITY HAVE NOT BEEN REGISTERED UNDER THE SECURITIES ACT OF 1933, AS AMENDED (THE “SECURITIES ACT”), OR ANY STATE SECURITIES LAWS. NEITHER THIS SECURITY OR THE SHARES OF COMMON STOCK ISSUABLE UPON CONVERSION OF THIS SECURITY NOR ANY INTEREST OR PARTICIPATION HEREIN OR THEREIN MAY BE REOFFERED, SOLD, ASSIGNED, TRANSFERRED, PLEDGED, ENCUMBERED OR OTHERWISE DISPOSED OF IN THE ABSENCE OF SUCH REGISTRATION OR UNLESS SUCH TRANSACTION IS EXEMPT FROM, OR NOT SUBJECT TO, REGISTRATION.”",
+    "category": "Acknowledgment",
+    "sub_category": "Securities Legend/Preferred",
+    "jurisdiction": "US",
+    "keywords": [
+      "securities legend",
+      "certificates",
+      "preferred stock"
+    ],
+    "tags": [
+      "Legend"
+    ],
+    "definitions_used": [
+      "Securities Act",
+      "Series C Preferred Stock"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Trust Acknowledgment"
+  },
+  {
+    "clause_id": "AIGSCPA-5.2b",
+    "spa_source": "AIGSCPA",
+    "article": "5",
+    "clause": "5.2(b)",
+    "full_text": "In addition, the Trust agrees that all certificates or other instruments representing the Underlying Shares will bear a legend substantially to the following effect: “THE SECURITIES REFERRED TO HEREIN HAVE NOT BEEN REGISTERED UNDER THE SECURITIES ACT OF 1933, AS AMENDED (THE “SECURITIES ACT”), OR ANY STATE SECURITIES LAWS. NEITHER SUCH SECURITIES NOR ANY INTEREST OR PARTICIPATION THEREIN MAY BE REOFFERED, SOLD, ASSIGNED, TRANSFERRED, PLEDGED, ENCUMBERED OR OTHERWISE DISPOSED OF IN THE ABSENCE OF SUCH REGISTRATION OR UNLESS SUCH TRANSACTION IS EXEMPT FROM, OR NOT SUBJECT TO, REGISTRATION.”",
+    "category": "Acknowledgment",
+    "sub_category": "Securities Legend/Common",
+    "jurisdiction": "US",
+    "keywords": [
+      "legend",
+      "certificates",
+      "underlying shares",
+      "transfer"
+    ],
+    "tags": [
+      "Legend"
+    ],
+    "definitions_used": [
+      "Underlying Shares"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Trust Acknowledgment"
+  },
+  {
+    "clause_id": "AIGSCPA-5.2c",
+    "spa_source": "AIGSCPA",
+    "article": "5",
+    "clause": "5.2(c)",
+    "full_text": "In the event that any Series C Preferred Stock or Underlying Shares (i) become registered under the Securities Act or (ii) are eligible, in the opinion of counsel to the holder of Series C Preferred Stock reasonably satisfactory to the Company, to be transferred without restriction or any limitation in accordance with Rule 144, the Company shall issue new certificates or other instruments representing such Series C Preferred Stock or Underlying Shares, which shall not contain the applicable legends in Sections 5.2(a) and (b) above; provided that the holder of the Series C Preferred Stock or Underlying Shares, as applicable, surrenders to the Company the previously issued certificates or other instruments.",
+    "category": "Acknowledgment",
+    "sub_category": "Legend Removal/Rule 144",
+    "jurisdiction": "US",
+    "keywords": [
+      "legend removal",
+      "registration",
+      "rule 144"
+    ],
+    "tags": [
+      "LegendRemoval"
+    ],
+    "definitions_used": [
+      "Rule 144",
+      "Securities Act",
+      "Series C Preferred Stock",
+      "Underlying Shares"
+    ],
+    "related_clauses": [
+      "5.2(a)",
+      "5.2(b)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Trust Acknowledgment"
+  },
+  {
+    "clause_id": "PSA-Art5-5.1",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.1",
+    "full_text": "Access to Records and Properties: Seller shall provide Buyer and authorized agents access to the Properties and all Records (including geological, production, technical, environmental, title, lease, accounting and other related records), at Buyer’s risk and cost from Agreement date until Feb 21, 2006 (“Examination Period”) during normal business hours. Buyer may copy such data at its expense. Access excludes data Seller legally cannot provide due to third-party restrictions; Seller will use reasonable efforts to assist in obtaining third-party consents. Buyer must have confidentiality agreements with third parties; materials must be kept confidential and returned or destroyed if Closing does not occur.",
+    "category": "Inspection",
+    "sub_category": "Access to Data",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "access",
+      "examination period",
+      "records",
+      "confidentiality"
+    ],
+    "tags": [
+      "Inspection"
+    ],
+    "definitions_used": [
+      "Examination Period",
+      "Records"
+    ],
+    "related_clauses": [
+      "Confidentiality Agreement"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Protects Buyer’s right to examine property data prior to Closing while safeguarding confidential and restricted information.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Due Diligence"
+  },
+  {
+    "clause_id": "PSA-Art5-5.2",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.2",
+    "full_text": "Special Warranty of Title: Seller warrants and will defend title to the Properties against claims by persons claiming title through Seller but not otherwise. Warranty given through Assignment and Bill of Sale at Closing.",
+    "category": "Warranty",
+    "sub_category": "Title Warranty",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "warranty",
+      "title",
+      "defense",
+      "Assignment & Bill of Sale"
+    ],
+    "tags": [
+      "Title Warranty"
+    ],
+    "definitions_used": [
+      "Assignment and Bill of Sale"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Seller’s limited warranty protecting Buyer against title claims deriving from Seller’s ownership line.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Title Protection"
+  },
+  {
+    "clause_id": "PSA-Art5-5.3",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.3",
+    "full_text": "Definition of Acceptable Title: Acceptable Title means the Properties must: (a) entitle Seller to net revenue interests as per Exhibit \"B\"; (b) limit Seller’s operational costs to no more than working interests unless matched by increased revenue interest; (c) entitle Altex to net revenue interests per Exhibit “B-1”; (d) limit Altex’s operational costs similarly; (e) be free and clear of all liens/claims/encumbrances except Permitted Encumbrances; and (f) be free of Title Defects.",
+    "category": "Definition",
+    "sub_category": "Title Definition",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "acceptable title",
+      "net revenue interests",
+      "costs",
+      "liens",
+      "encumbrances"
+    ],
+    "tags": [
+      "Title Definition"
+    ],
+    "definitions_used": [
+      "Acceptable Title",
+      "Permitted Encumbrances",
+      "Title Defect"
+    ],
+    "related_clauses": [
+      "Exhibits B",
+      "B-1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Establishes standards Properties must meet for title acceptability, crossreferencing exhibits.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Title Definitions"
+  },
+  {
+    "clause_id": "PSA-Art5-5.4(a)(1)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.4(a)(1)",
+    "full_text": "Title Defect Definition — Liens: Title Defect includes situations where Seller, SAGO, Altex, or Altex II hold title subject to outstanding or delinquent mortgages, liens, or encumbrances, or where there is an unpaid mortgage/lien created post-acquisition, and amounts are liquidated or reasonably estimable.",
+    "category": "Title Defect",
+    "sub_category": "Liens",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "liens",
+      "mortgages",
+      "delinquency",
+      "encumbrances"
+    ],
+    "tags": [
+      "Title Defect"
+    ],
+    "definitions_used": [
+      "Title Defect"
+    ],
+    "related_clauses": [
+      "PSA-Art5-5.3"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Critical definition of unacceptable lien-based defects impacting title quality and value.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Title Protection"
+  },
+  {
+    "clause_id": "PSA-Art5-5.4(a)(2)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.4(a)(2)",
+    "full_text": "Title Defect Definition — Interest Mismatch: Title Defect arises if Seller, SAGO, Altex, or Altex II own less than net revenue interests shown on Exhibits “B” or “B-1” or bear operational costs beyond working interests without proportionate revenue increase.",
+    "category": "Title Defect",
+    "sub_category": "Interest Discrepancy",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "net revenue interest",
+      "working interest",
+      "discrepancies"
+    ],
+    "tags": [
+      "Title Defect"
+    ],
+    "definitions_used": [
+      "Title Defect"
+    ],
+    "related_clauses": [
+      "Exhibits B",
+      "B-1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Ensures ownership and cost burdens conform to agreed data in exhibits; key for valuation.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Title Protection"
+  },
+  {
+    "clause_id": "PSA-Art5-5.4(a)(3)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.4(a)(3)",
+    "full_text": "Title Defect Definition — Reduction by Contractual Rights: Title Defect occurs if Properties are reduced by exercise of contractual rights (reversionary, back-in, pay-out, farmout, lessor approvals) not reflected in net revenue interests on Exhibits “B” or “B-1”.",
+    "category": "Title Defect",
+    "sub_category": "Contractual Rights",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "reversionary rights",
+      "farmout",
+      "net revenue interest"
+    ],
+    "tags": [
+      "Title Defect"
+    ],
+    "definitions_used": [
+      "Title Defect"
+    ],
+    "related_clauses": [
+      "Exhibits B",
+      "B-1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Identifies impact of unrecorded contractual reductions on acceptable title status.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Title Protection"
+  },
+  {
+    "clause_id": "PSA-Art5-5.4(a)(4)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.4(a)(4)",
+    "full_text": "Title Defect Definition — Contract Default: Title Defect also includes Seller, SAGO, Altex, or Altex II default under a material contractual provision.",
+    "category": "Title Defect",
+    "sub_category": "Contractual Default",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "contract default",
+      "material breach"
+    ],
+    "tags": [
+      "Title Defect"
+    ],
+    "definitions_used": [
+      "Title Defect"
+    ],
+    "related_clauses": [
+      "Contracts"
+    ],
+    "cross_refs_inline": false,
+    "notes": "A default on key contracts affecting the Properties amounts to Title Defect under the Agreement.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Title Protection"
+  },
+  {
+    "clause_id": "PSA-Art5-5.4(b)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.4(b)",
+    "full_text": "Materially Adverse Agreements: If Buyer discovers, before the Examination Period ends, valid but undisclosed contracts or agreements materially interfering with Property operation/use and not listed on Exhibit “E,” Buyer may classify these as Materially Adverse Agreements and treat them like Defects per Section 5.7.",
+    "category": "Contractual",
+    "sub_category": "Material Adverse Agreements",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "materially adverse",
+      "undisclosed agreements"
+    ],
+    "tags": [
+      "Contractual"
+    ],
+    "definitions_used": [
+      "Materially Adverse Agreements"
+    ],
+    "related_clauses": [
+      "Exhibit E",
+      "Section 5.7"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Allows Buyer relief against undisclosed critical contracts affecting operations.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Contractual Defects"
+  },
+  {
+    "clause_id": "PSA-Art5-5.5",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.5",
+    "full_text": "Title Assessment by Buyer: During Examination Period, Seller will provide or arrange access to title and contract info in Seller’s or Altex’s possession. Seller is not required to do new title work or update abstracts/opinions. Buyer accepts responsibility for independent review and judgment of title data.",
+    "category": "Inspection",
+    "sub_category": "Title Assessment",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "title assessment",
+      "independent review"
+    ],
+    "tags": [
+      "Inspection"
+    ],
+    "definitions_used": [
+      "Title Data"
+    ],
+    "related_clauses": [
+      "Examination Period"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Limits Seller’s obligation; Buyer must perform own due diligence and risk assumptions.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Due Diligence"
+  },
+  {
+    "clause_id": "PSA-Art5-5.6(a)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.6(a)",
+    "full_text": "Environmental Assessment — Consultant: Buyer may at its sole risk/expense conduct environmental and physical assessments during Examination Period. Buyer must disclose consultant identity to Seller; Seller may object, barring that consultant’s use.",
+    "category": "Environmental",
+    "sub_category": "Assessment Consultant",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "environmental assessment",
+      "consultant",
+      "objection"
+    ],
+    "tags": [
+      "Environmental"
+    ],
+    "definitions_used": [
+      "Examination Period"
+    ],
+    "related_clauses": [
+      "Confidentiality Agreement"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Protects Seller from unsuitable consultants; Buyer controls assessment subject to Seller approval.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Environmental Reviews"
+  },
+  {
+    "clause_id": "PSA-Art5-5.6(b)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.6(b)",
+    "full_text": "Environmental Assessment — Access & Testing: Buyer/Agents may enter Properties during normal hours subject to Seller’s efforts to obtain third-party permission for others’ properties; may inspect, sample, conduct tests (soil, water, borings) except destructive tests Seller reasonably objects to. Buyer must give Seller prior written notice of Agents, scope and protocols. Seller may witness tests, receive equal samples, and prohibit damaging testing. Buyer must notify Seller 48 hours before expanded scope testing.",
+    "category": "Environmental",
+    "sub_category": "Physical Assessment",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "inspections",
+      "testing",
+      "notification",
+      "access"
+    ],
+    "tags": [
+      "Environmental"
+    ],
+    "definitions_used": [
+      "Agents",
+      "Examination Period"
+    ],
+    "related_clauses": [
+      "Confidentiality Agreement"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Balances Buyer’s access and investigation rights with Seller’s operational concerns and property protection.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Environmental Reviews"
+  },
+  {
+    "clause_id": "PSA-Art5-5.6(c)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.6(c)",
+    "full_text": "Environmental Assessment — Compliance: Buyer and its Agents must comply with Third-Party restrictions and Seller’s safety/hygiene/drug policies while on Properties. Buyer responsible for enforcing compliance by Agents.",
+    "category": "Environmental",
+    "sub_category": "Compliance",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "safety",
+      "industrial hygiene",
+      "compliance"
+    ],
+    "tags": [
+      "Environmental"
+    ],
+    "definitions_used": [
+      "Agents"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures Buyer’s parties adhere to all safety and operational protocols while on Properties.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Environmental Reviews"
+  },
+  {
+    "clause_id": "PSA-Art5-5.6(d)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.6(d)",
+    "full_text": "Confidentiality of Environmental Data: Buyer and Agents must keep data and analyses confidential and shall only disclose as required by law after notifying Seller of intended disclosure/law enforcement details.",
+    "category": "Environmental",
+    "sub_category": "Confidentiality",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "confidentiality",
+      "data",
+      "environmental reports"
+    ],
+    "tags": [
+      "Confidentiality"
+    ],
+    "definitions_used": [
+      "Confidentiality Agreement"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Protects Seller’s proprietary environmental and investigation data from unauthorized disclosure.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Environmental Reviews"
+  },
+  {
+    "clause_id": "PSA-Art5-5.7",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.7",
+    "full_text": "Notice of Defects: Buyer may issue a written Notice of Defects if it discovers Title or Environmental Defects exceeding confidential individual values (“Defect”) and total Defects exceed a confidential “Threshold.” Notice must be delivered by noon on first Business Day after Examination Period. Notice must detail each Defect’s identity, value, affected Property, basis for existence and value, and measures to cure or minimize, and shall be kept confidential except as legally required.",
+    "category": "Notification",
+    "sub_category": "Defects Notification",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "notice of defects",
+      "defect values",
+      "threshold",
+      "confidentiality"
+    ],
+    "tags": [
+      "Defect Notice"
+    ],
+    "definitions_used": [
+      "Title Defect",
+      "Environmental Defect"
+    ],
+    "related_clauses": [
+      "Sections 5.4",
+      "5.6"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Formalizes Buyer’s right and procedure for reporting breaches of title or environmental standards.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8",
+    "full_text": "Remedy for Title and Environmental Defects: Seller may cure/minimize Defects at its cost. If Seller declines or fails to cure and Purchase Price is claimed to be reduced, parties must meet to discuss validity and amount of adjustments.",
+    "category": "Remedy",
+    "sub_category": "Defect Cure / Price Adj",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "cure",
+      "remediation",
+      "price adjustment",
+      "negotiation"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects"
+    ],
+    "related_clauses": [
+      "Sections 5.4",
+      "5.7"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Balances Seller’s right to fix defects with Buyer’s right to price adjustment or alternative remedy.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8(a)(1)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8(a)(1)",
+    "full_text": "Title Defect Remedies — Delay: Prior to Closing, Seller may delay Closing up to thirty (30) days without penalty to cure noticed Title Defect if Buyer does not waive it or parties have not agreed on remedy.",
+    "category": "Remedy",
+    "sub_category": "Title Defect Delay",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "title defect",
+      "cure",
+      "delay",
+      "closing"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects"
+    ],
+    "related_clauses": [
+      "Closing"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Provides Seller limited right to delay Closing to cure title problems.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8(a)(2)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8(a)(2)",
+    "full_text": "Title Defect Remedies — Removal of Property: Seller may remove affected Property and adjust Purchase Price accordingly if unable/unwilling to cure.",
+    "category": "Remedy",
+    "sub_category": "Title Defect Removal",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "title defect",
+      "property removal",
+      "price adjustment"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects"
+    ],
+    "related_clauses": [
+      "Closing"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Allows exclusion of problematic assets from deal to avoid defect impact.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8(a)(3)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8(a)(3)",
+    "full_text": "Title Defect Remedies — Dispute Resolution: Seller may invoke dispute resolution procedures under Section 16.11 if cure or removal remedies not pursued/agreed.",
+    "category": "Remedy",
+    "sub_category": "Title Defect Dispute",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "title defect",
+      "dispute resolution",
+      "Section 16.11"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects"
+    ],
+    "related_clauses": [
+      "Section 16.11"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Provides formal dispute mechanism for outstanding title defect matters.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8(b)(1)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8(b)(1)",
+    "full_text": "Environmental Defect Remedies — Delay: Seller may delay Closing up to thirty (30) days to cure or decide whether to cure Environmental Defect if Buyer does not waive it or parties disagree on adjustments.",
+    "category": "Remedy",
+    "sub_category": "Environmental Defect Delay",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "environmental defect",
+      "cure",
+      "delay",
+      "closing"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects"
+    ],
+    "related_clauses": [
+      "Closing"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Similar delay right for Environmental Defects as for Title Defects.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8(b)(2)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8(b)(2)",
+    "full_text": "Environmental Defect Remedies — Price Adjustment: Seller may reduce Purchase Price by mutual agreement reflecting Seller’s proportionate share of reasonably estimated remediation costs based on working interest.",
+    "category": "Remedy",
+    "sub_category": "Environmental Price Adj",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "remediation cost",
+      "price adjustment"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects"
+    ],
+    "related_clauses": [
+      "Closing"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Allows price adjustment reflecting environmental remediation expenses.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8(b)(3)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8(b)(3)",
+    "full_text": "Environmental Defect Remedies — Removal of Property: Seller may remove affected Property from Agreement and adjust Purchase Price by Allocated Value for such Property.",
+    "category": "Remedy",
+    "sub_category": "Environmental Removal",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "environmental defect",
+      "property removal",
+      "price adjustment"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects"
+    ],
+    "related_clauses": [
+      "Closing"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Allows exclusion of environmentally impaired assets from deal.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8(b)(4)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8(b)(4)",
+    "full_text": "Environmental Defect Remedies — Dispute Resolution: Disputes unresolved by Seller’s remedies may be referred to dispute resolution per Section 16.11.",
+    "category": "Remedy",
+    "sub_category": "Environmental Dispute",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "environmental defect",
+      "dispute resolution",
+      "Section 16.11"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects"
+    ],
+    "related_clauses": [
+      "Section 16.11"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Formalized resolution mechanism for environmental defect disputes.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8(c)(1)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8(c)(1)",
+    "full_text": "Environmental Defect Remediation Procedures — Seller’s Responsibility: Seller controls all communications and negotiations with governmental agencies related to Defect/remediation. Buyer may not independently contact agencies and must keep all info confidential except as legally required. Seller must provide Buyer with final remediation report and 48 hour notice of onsite remediation; Buyer may attend remediation at own risk/cost.",
+    "category": "Remedy",
+    "sub_category": "Environmental Remediation",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "remediation",
+      "government agencies",
+      "confidentiality"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects",
+      "Confidentiality Agreement"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures Seller manages remediation process and controls external communications with regulatory bodies.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8(c)(2)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8(c)(2)",
+    "full_text": "Seller will remediate Environmental Defect to agreed level with Buyer or as required by law/regulatory authorities.",
+    "category": "Remedy",
+    "sub_category": "Environmental Remediation",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "remediation obligations",
+      "regulatory compliance"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures remediation meets Buyer’s agreement or legal requirements.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8(c)(3)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8(c)(3)",
+    "full_text": "Seller will conduct remediation post-Closing with commercially reasonable efforts to avoid disrupting Buyer’s operations/properties.",
+    "category": "Remedy",
+    "sub_category": "Environmental Remediation",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "remediation timing",
+      "disruption minimization"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Minimizes operational disruptions caused by remediation after Closing.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8(c)(4)(a)-(b)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8(c)(4)(a)-(b)",
+    "full_text": "Seller’s remediation continues until (a) government issues no further remediation notice or (b) Seller reasonably concludes remediation is complete as per law or agreed terms. Upon completion notice, Seller is released from further liability related to the Environmental Defect.",
+    "category": "Remedy",
+    "sub_category": "Environmental Remediation Completion",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "remediation completion",
+      "liability release"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Provides formal closure of remediation obligations and liability release certification.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "PSA-Art5-5.8(c)(5)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "5",
+    "clause": "5.8(c)(5)",
+    "full_text": "Seller and Buyer must promptly notify each other of any pending or threatened claims or actions related to the environmental condition, assessment, or remediation of affected Properties until remediation is satisfactorily completed.",
+    "category": "Remedy",
+    "sub_category": "Environmental Notices",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "claims",
+      "notices",
+      "environmental condition",
+      "remediation"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Notice of Defects"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures mutual timely disclosure of any claims or actions impacting remediation efforts.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Defect Resolution"
+  },
+  {
+    "clause_id": "SPA55 (a)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "5",
+    "clause": "5 (a)",
+    "full_text": "5.\nREGISTER; TRANSFER AGENT INSTRUCTIONS.\n(a)\nRegister. The Company shall maintain at its principal executiveoffices (or such other office or agency of the Company as it may designate bynotice to each holder of Securities), a register for the Warrants in which theCompany shall record the name and address of the Person in whose name theWarrants have been issued (including the name and address of each transferee)and the number of Warrant Shares issuable upon exercise of the Warrants held bysuch Person. The Company shall keep the register open and available at all timesduring business hours for inspection of any Buyer or its legal representatives",
+    "category": "Post-Closing Operations",
+    "sub_category": "Register Maintenance",
+    "jurisdiction": "General",
+    "keywords": "register, Warrants, principal office, recording, transferee, Warrant Shares, inspection, Buyers",
+    "tags": "register, securities record, transfer records",
+    "definitions_used": "Warrants, Warrant Shares, Person, Buyer",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Company to maintain a register at principal office reflecting Warrant holders, including transferee details; register open for inspection by Buyers or legal representatives during business hours.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Securities Registration"
+  },
+  {
+    "clause_id": "SPA55 (b)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "5",
+    "clause": "5 (b)",
+    "full_text": "(b)\nTransfer Agent Instructions. The Company shall issue irrevocableinstructions to its transfer agent, and any subsequent transfer agent, to issuecertificates or credit shares to the applicable balance accounts of such transferagent, registered in the name of each Buyer or its respective nominee(s), for theWarrant Shares in such amounts as specified from time to time by each Buyer to the Company upon exercise of the Warrants substantially in theform of Exhibit H attached hereto (the “Irrevocable Transfer AgentInstructions”). The Company represents and warrants that no instruction otherthan the Irrevocable Transfer Agent Instructions referred to in this Section 5, andstop transfer instructions to give effect to Section 2(h) hereof, will be given bythe Company to its transfer agent with respect to the Securities, and that theSecurities shall otherwise be freely transferable on the books and records of theCompany as and to the extent provided in this Agreement and the otherTransaction Documents. If a Buyer effects a sale, assignment or transfer of theSecurities in accordance with Section 2(h), the Company shall permit the transferand shall promptly instruct its transfer agent to issue one or more certificates orcredit shares to the applicable balance accounts of such transfer agent in suchname and in such denominations as specified by such Buyer to effect such sale,transfer or assignment. In the event that such sale, assignment or transferinvolves Warrant Shares sold, assigned or transferred pursuant to an effectiveregistration statement or pursuant to Rule 144, the transfer agent shall issue suchSecurities to the Buyer, assignee or transferee, as the case may be, without anyrestrictive legend.",
+    "category": "Post-Closing Operations",
+    "sub_category": "Transfer Agent Instructions",
+    "jurisdiction": "General",
+    "keywords": "transfer agent, irrevocable instructions, certificates, credit shares, balance accounts, nominee, exercise, stop transfer, legends, transfer, sale, assignment, Rule 144",
+    "tags": "transfer agent instructions, securities transfer, legend removal",
+    "definitions_used": "Irrevocable Transfer Agent Instructions, Buyer, Transfer Agent",
+    "related_clauses": "2(h), Exhibit H",
+    "cross_refs_inline": "Yes",
+    "notes": "Company to direct transfer agent to issue certificates or credit shares to Buyers or nominees upon warrant exercise; no other transfer instructions except those given; allows free transfer on Company books; legends removed if transfer pursuant to effective registration or Rule 144.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Securities Transfer Execution"
+  },
+  {
+    "clause_id": "SPA55 (c)",
+    "spa_source": "15Kadmon Holdings, Inc",
+    "article": "5",
+    "clause": "5 (c)",
+    "full_text": "(c)\nBreach. The Company acknowledges that a breach by it of itsobligations hereunder will cause irreparable harm to a Buyer. Accordingly, theCompany acknowledges that the remedy at law for a breach of its obligationsunder this Section 5 will be inadequate and agrees, in the event of a breach orthreatened breach by the Company of the provisions of this Section 5, that aBuyer shall be entitled, in addition to all other available remedies, to an orderand/or injunction restraining any breach and requiring immediate issuance andtransfer, without the necessity of showing economic loss and without any bondor other security being required.",
+    "category": "Remedies",
+    "sub_category": "Injunctive Relief",
+    "jurisdiction": "General",
+    "keywords": "breach, irreparable harm, remedies, injunction, order, specific performance, bond, security",
+    "tags": "remedies, injunction, equity relief",
+    "definitions_used": "Buyer, Company",
+    "related_clauses": "(none)",
+    "cross_refs_inline": "No",
+    "notes": "Company acknowledges breach of Section 5 obligations causes irreparable harm; Buyers entitled to injunctive or equitable relief without showing economic loss or bond requirement.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Remedies & Enforcement"
+  },
+  {
+    "clause_id": "SPA55 (a)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "5",
+    "clause": "5 (a)",
+    "full_text": "5.\nSUBSEQUENT CLOSING\n(a)\nThe Subsequent Closing shall occur on the tenth (10\nth\n) Business Day from the final determination of the Subsequent Closing PurchasePrice in accordance with Sections 3.3.1–3.3.4, or on such other date as may be agreed between the Sellers’ Representative and Buyer inwriting, and in any event not later than five (5) months from the end of the\nEarn-Out\nPeriod (the\nSubsequent Closing Date).",
+    "category": "Closing",
+    "sub_category": "Subsequent Closing Date",
+    "jurisdiction": "General",
+    "keywords": "Subsequent Closing, Earn-Out Period, Purchase Price, business days, written agreement",
+    "tags": "subsequent closing, earn-out, timing",
+    "definitions_used": "Subsequent Closing Date, Earn-Out Period",
+    "related_clauses": "3.3.1â€“3.3.4",
+    "cross_refs_inline": "Yes",
+    "notes": "Subsequent Closing occurs 10 business days after final determination of earn-out or as mutually agreed, but no later than 5 months following Earn-Out Period end.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Subsequent Closing"
+  },
+  {
+    "clause_id": "SPA55 (b)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "5",
+    "clause": "5 (b)",
+    "full_text": "(b)\nThe Subsequent Closing will take place on the Subsequent Closing Date starting at 10 a.m. or at such other time as may be agreed betweenthe Sellers’ Representative and Buyer in writing",
+    "category": "Closing",
+    "sub_category": "Subsequent Closing Logistics",
+    "jurisdiction": "General",
+    "keywords": "Subsequent Closing Date, time, written agreement",
+    "tags": "logistics, timing, process",
+    "definitions_used": "Sellersâ€™ Representative, Buyer",
+    "related_clauses": "5(a)",
+    "cross_refs_inline": "Yes",
+    "notes": "Subsequent Closing at 10 a.m. or other mutually agreed time in writing.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Subsequent Closing"
+  },
+  {
+    "clause_id": "SPA55 (c)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "5",
+    "clause": "5 (c)",
+    "full_text": "(c)\nThe Subsequent Closing is not subject to the fulfilment of any conditions precedent.",
+    "category": "Closing",
+    "sub_category": "No Conditions Precedent",
+    "jurisdiction": "General",
+    "keywords": "conditions precedent, Subsequent Closing",
+    "tags": "unconditional, closing",
+    "definitions_used": "Subsequent Closing",
+    "related_clauses": "5(a)â€“5(b)",
+    "cross_refs_inline": "Yes",
+    "notes": "No CPs for Subsequent Closing; it is unconditional once price is determined.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Subsequent Closing"
+  },
+  {
+    "clause_id": "SPA55 (d)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "5",
+    "clause": "5 (d)",
+    "full_text": "(d)\nAt the Subsequent Closing, the following actions shall take place:\n(i)\nBuyer shall pay the Subsequent Closing Purchase Price to the Sellers’ Account;\n(ii)\nSellers shall sell and transfer to Buyer the Subsequent Closing Shares and Options;\n(iii)\nEach Seller confirms to Buyer that as of Subsequent Closing, he/she/it does not have any pending or potential claims against Buyeror the Company except for any claims arising under this Agreement or employment or service relationship related salary, benefits orcompensation claims arising in the Ordinary Course of Business; and\n(iv)\nThe Parties shall sign and execute a closing memorandum, confirming the consummation of the actions set out in this Section 5(d).",
+    "category": "Closing",
+    "sub_category": "Subsequent Closing Deliverables",
+    "jurisdiction": "General",
+    "keywords": "payment, sale, transfer, confirmation, closing memorandum",
+    "tags": "subsequent closing, deliverables",
+    "definitions_used": "Buyer, Sellers, Subsequent Closing Shares/Options",
+    "related_clauses": "3.3, 5(e)",
+    "cross_refs_inline": "Yes",
+    "notes": "Specifies: Buyer pays, Sellers deliver Shares/Options, Sellers confirm no claims, and parties sign closing memorandum.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Subsequent Closing"
+  },
+  {
+    "clause_id": "SPA55 (e)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "5",
+    "clause": "5 (e)",
+    "full_text": "(e)\nAll actions taken in connection with the Subsequent Closing are deemed to have occurred simultaneously as a part of a single transactionand the Subsequent Closing (including any delivery) is deemed to have occurred until all such actions have been completed by the Parties.",
+    "category": "Closing",
+    "sub_category": "Simultaneous Completion (Subsequent)",
+    "jurisdiction": "General",
+    "keywords": "simultaneous, single transaction, completion",
+    "tags": "closing mechanics, simultaneity",
+    "definitions_used": "Subsequent Closing, Parties",
+    "related_clauses": "5(d)",
+    "cross_refs_inline": "Yes",
+    "notes": "All actions in subsequent closing are deemed to occur simultaneously; no step complete until all are done.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Subsequent Closing"
+  },
+  {
+    "clause_id": "SPA55",
+    "spa_source": "18Celcuity Inc",
+    "article": "5",
+    "clause": "5",
+    "full_text": "5.\nRepresentations and Warranties of the Investors\n. Each of the Investors hereby, severally and not jointly, represents andwarrants to the Company and the Placement Agent that:",
+    "category": "Representations & Warranties",
+    "sub_category": "General Representations of Investors",
+    "jurisdiction": "General",
+    "keywords": "Investors, Placement Agent, Transaction Documents, severally, not jointly, representations, warranties",
+    "tags": "Representations, Investor Warranties",
+    "definitions_used": "Transaction Documents",
+    "related_clauses": "5.1-5.15",
+    "cross_refs_inline": "Yes",
+    "notes": "Investors represent and warrant their authority and understanding in the transaction and confirm certain baseline qualifications and compliance obligations.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Representations and Warranties"
+  },
+  {
+    "clause_id": "SPA55.1",
+    "spa_source": "18Celcuity Inc",
+    "article": "5",
+    "clause": "5.1",
+    "full_text": "5.1.\nOrganization and Existence\n. Such Investor is a validly existing corporation, limited partnership or limitedliability company and has all requisite corporate, partnership or limited liability company power and authority to enter into andconsummate the transactions contemplated by the Transaction Documents and to carry out its obligations hereunder andthereunder, and to invest in the Common Shares, the Preferred Shares or the Warrants, as applicable, pursuant to this Agreement.",
+    "category": "Representations & Warranties",
+    "sub_category": "Organization and Existence",
+    "jurisdiction": "General",
+    "keywords": "Valid existence, corporation, limited partnership, limited liability company, corporate power, authority, consummate transactions",
+    "tags": "Entity Status, Authority",
+    "definitions_used": "Transaction Documents",
+    "related_clauses": "5",
+    "cross_refs_inline": "Yes",
+    "notes": "Investor confirms it is a valid legal entity with authority to enter and perform obligations under the SPA and invest in securities.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Representations and Warranties"
+  },
+  {
+    "clause_id": "SPA55.2",
+    "spa_source": "18Celcuity Inc",
+    "article": "5",
+    "clause": "5.2",
+    "full_text": "5.2.\nAuthorization\n. The execution, delivery and performance by such Investor of the Transaction Documents towhich such Investor is a party have been duly authorized and each has been duly executed and when delivered will constitute thevalid and legally binding obligation of such Investor, enforceable against such Investor in accordance with their respective terms,except: (i) as limited by general equitable principles and applicable bankruptcy, insolvency, reorganization, moratorium and otherlaws of general application affecting enforcement of creditors’ rights generally, (ii) as limited by laws relating to the availability ofspecific performance, injunctive relief or other equitable remedies and (iii) insofar as indemnification and contribution provisionsmay be limited by applicable law.",
+    "category": "Representations & Warranties",
+    "sub_category": "Authorization",
+    "jurisdiction": "General",
+    "keywords": "Execution, delivery, performance, Transaction Documents, valid and binding obligation, enforceability, equitable principles, bankruptcy laws, indemnification",
+    "tags": "Authorization, Legal Validity",
+    "definitions_used": "Transaction Documents",
+    "related_clauses": "5",
+    "cross_refs_inline": "Yes",
+    "notes": "Investor confirms authorization and binding effect of Transaction Documents, subject to usual enforceability limitations.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Representations and Warranties"
+  },
+  {
+    "clause_id": "SPA55.3",
+    "spa_source": "18Celcuity Inc",
+    "article": "5",
+    "clause": "5.3",
+    "full_text": "5.3.\nPurchase Entirely for Own Account\n. The Common Shares, the Preferred Shares, the Warrants and/or theWarrant Shares, as applicable, to be received by such Investor hereunder will be acquired for such Investor’s own account, not asnominee or agent, and not with a view to the resale or distribution of any part thereof in violation of the 1933 Act, and suchInvestor has no present intention of selling, granting any participation in, or otherwise distributing the same in violation of the 1933Act without prejudice, however, to such Investor’s right at all times to sell or otherwise dispose of all or any part of such CommonShares, Preferred Shares, Warrants and/or Warrant Shares, as applicable, in compliance with applicable federal and state securitieslaws. Nothing contained herein shall be deemed a representation or warranty by Investor to hold the Common Shares, the PreferredShares, the Warrants and/or the Warrant Shares, as applicable, for any period of time. Such Investor is not a broker-dealerregistered with the SEC under the 1934 Act or an entity engaged in a business that would require it to be so registered.",
+    "category": "Representations & Warranties",
+    "sub_category": "Purchase for Own Account",
+    "jurisdiction": "General",
+    "keywords": "Own account, not nominee or agent, no resale or distribution violation, 1933 Act, no present intention of immediate resale, compliance with securities laws",
+    "tags": "Investment Intent, Restricted Securities",
+    "definitions_used": "1933 Act",
+    "related_clauses": "5",
+    "cross_refs_inline": "Yes",
+    "notes": "Investor confirms securities are being purchased for its own account and not for unlawful resale or distribution, and that it is not acting as broker-dealer.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Representations and Warranties"
+  },
+  {
+    "clause_id": "SPA55.4",
+    "spa_source": "18Celcuity Inc",
+    "article": "5",
+    "clause": "5.4",
+    "full_text": "5.4. Investment Experience\n. Such Investor acknowledges that it can bear the economic risk and complete loss ofits investment in the Common Shares, the Preferred Shares, the Warrants and/or the Warrant Shares, as applicable, and has suchknowledge and experience in financial or business matters that it is capable of evaluating the merits and risks of the investmentcontemplated hereby.",
+    "category": "Representations & Warranties",
+    "sub_category": "Investment Experience",
+    "jurisdiction": "General",
+    "keywords": "Economic risk, loss, knowledge, experience, evaluation of investment risks",
+    "tags": "Investment Experience, Sophistication",
+    "definitions_used": "",
+    "related_clauses": "5",
+    "cross_refs_inline": "Yes",
+    "notes": "Investor confirms it has sufficient financial knowledge and capacity to evaluate and bear risks of the investment.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Representations and Warranties"
+  },
+  {
+    "clause_id": "SPA55.5",
+    "spa_source": "18Celcuity Inc",
+    "article": "5",
+    "clause": "5.5",
+    "full_text": "5.5. Disclosure of Information \n. Such Investor or its advisor has had an opportunity to receive, review andunderstand all information related to the Company requested by it and to ask questions of and receive answers from the Companyregarding the Company, its business and the terms and conditions of the offering of the Securities, and has conducted andcompleted its own independent due diligence. Such Investor acknowledges receipt of copies of the SEC Filings that are availableon the Edgar System. Based on the information such Investor or its advisor has deemed appropriate, and without reliance on thePlacement Agent, it or its advisor has independently made its own analysis and decision to enter into the Transaction Documents.Such Investor or its advisor is relying exclusively on its own sources of information, investment analysis and due diligence(including professional advice it deems appropriate) with respect to the execution, delivery and performance of the TransactionDocuments, the Common Shares, the Preferred Shares, the Warrants and/or the Warrant Shares, as applicable, and the business,condition (financial and otherwise), management, operations, properties and prospects of the Company, including but not limited toall business, legal, regulatory, accounting, credit and tax matters. Neither such inquiries nor any other due diligence investigationconducted by such Investor or its advisor shall modify, limit or otherwise affect such Investor’s right to rely on the Company’srepresentations and warranties contained in this Agreement. Such Investor understands that the Placement Agent has acted solely asthe agent of the Company in this placement of the Securities and such Investor has not relied on the business or legal advice of thePlacement Agent or any of its agents, counsel or affiliates in making its investment decision hereunder, and confirms that none ofsuch persons has made any representations or warranties to such Investor in connection with the transactions contemplated hereby.",
+    "category": "Representations & Warranties",
+    "sub_category": "Disclosure of Information",
+    "jurisdiction": "General",
+    "keywords": "Due diligence, review, understand, questions, answers, independent analysis, SEC Filings, no reliance on Placement Agent, own investment decision",
+    "tags": "Due Diligence, Disclosure",
+    "definitions_used": "SEC Filings",
+    "related_clauses": "5",
+    "cross_refs_inline": "Yes",
+    "notes": "Investor has conducted independent due diligence of the Company and is relying on its own analysis, not on Placement Agent, confirming receipt of SEC Filings.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Representations and Warranties"
+  },
+  {
+    "clause_id": "SPA55.6",
+    "spa_source": "18Celcuity Inc",
+    "article": "5",
+    "clause": "5.6",
+    "full_text": "5.6.\nRestricted Securities\n. Such Investor understands that the Common Shares, the Preferred Shares, the Warrantsand/or the Warrant Shares, as applicable, are characterized as “\nrestricted securities\n” under the U.S. federal securities laws inasmuchas they are being acquired from the Company in a transaction not involving a public offering and that under such laws andapplicable regulations such securities may be resold without registration under the 1933 Act only in certain limited circumstances.",
+    "category": "Representations & Warranties",
+    "sub_category": "Restricted Securities",
+    "jurisdiction": "General",
+    "keywords": "Restricted securities, 1933 Act, resale limitations, federal securities laws",
+    "tags": "Securities Regulation",
+    "definitions_used": "1933 Act",
+    "related_clauses": "5",
+    "cross_refs_inline": "Yes",
+    "notes": "Investor acknowledges that the securities are â€œrestrictedâ€ under federal securities laws and resale is limited without registration or exemption.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Representations and Warranties"
+  },
+  {
+    "clause_id": "SPA55.7",
+    "spa_source": "18Celcuity Inc",
+    "article": "5",
+    "clause": "5.7",
+    "full_text": "5.7.\nLegends\n. It is understood that, except as provided below, certificates evidencing the Common Shares, thePreferred Shares, the Warrants and/or the Warrant Shares may bear the following or any similar legend:\n“THE SECURITIES REPRESENTED HEREBY HAVE NOT BEEN REGISTERED WITH THE SECURITIES ANDEXCHANGE COMMISSION OR THE SECURITIES COMMISSION OF ANY STATE IN RELIANCE UPON ANEXEMPTION FROM REGISTRATION UNDER THE SECURITIES ACT OF 1933, AS AMENDED, AND,ACCORDINGLY, MAY NOT BE TRANSFERRED UNLESS (I) SUCH SECURITIES HAVE BEEN REGISTEREDFOR SALE PURSUANT TO THE SECURITIES ACT OF 1933, AS AMENDED, (II) SUCH SECURITIES MAY BESOLD PURSUANT TO RULE 144, OR (III) THE COMPANY HAS RECEIVED AN OPINION OF COUNSELREASONABLY SATISFACTORY TO IT THAT SUCH TRANSFER MAY LAWFULLY BE MADE WITHOUTREGISTRATION UNDER THE SECURITIES ACT OF 1933, AS AMENDED. NOTWITHSTANDING THEFOREGOING, THE SECURITIES MAY BE PLEDGED IN CONNECTION WITH A BONA FIDE MARGINACCOUNT OR OTHER LOAN OR FINANCING ARRANGEMENT SECURED BY THE SECURITIES.”\nIf required by the authorities of any state in connection with the issuance or sale of the Common Shares, the PreferredShares, the Warrants and/or the Warrant Shares, certificates evidencing the same may bear the legend required by such stateauthority.",
+    "category": "Representations & Warranties",
+    "sub_category": "Legends on Certificates",
+    "jurisdiction": "General",
+    "keywords": "Securities certificates, legends, exempt offering, transfer restrictions, margin account pledge",
+    "tags": "Securities Restrictions",
+    "definitions_used": "1933 Act",
+    "related_clauses": "5",
+    "cross_refs_inline": "Yes",
+    "notes": "Securities certificates will bear legends noting they are unregistered and describing transfer restrictions under securities laws, with exceptions for pledges in margin accounts.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Representations and Warranties"
+  },
+  {
+    "clause_id": "SPA55.8",
+    "spa_source": "18Celcuity Inc",
+    "article": "5",
+    "clause": "5.8",
+    "full_text": "5.8.\nAccredited Investor\n. At the time such Investor was offered the Securities, it was and, as of the date hereof,such Investor is an “accredited investor” within the meaning of Rule 501 under the 1933 Act and has executed and delivered to theCompany its Investor Questionnaire, which such Investor represents and warrants is true, correct and complete. Such investor is asophisticated institutional investor with sufficient knowledge, sophistication and experience in business, including transactionsinvolving private placements in public equity, to properly evaluate the risks and merits of its purchase of the Securities. SuchInvestor has determined based on its own independent review and such professional advice as it deems appropriate that its purchaseof the Securities and participation in the transactions contemplated by the Transaction Documents (i) are fully consistent with itsfinancial needs, objectives and condition, and (ii) are a fit, proper and suitable investment for such Investor, notwithstanding thesubstantial risks inherent in investing in or holding the Securities.",
+    "category": "Representations & Warranties",
+    "sub_category": "Accredited Investor",
+    "jurisdiction": "General",
+    "keywords": "Accredited investor, Rule 501, sophistication, Investor Questionnaire, financial needs, investment suitability",
+    "tags": "Accredited Investor, Qualification",
+    "definitions_used": "Rule 501",
+    "related_clauses": "5",
+    "cross_refs_inline": "Yes",
+    "notes": "Investor confirms accredited investor status and suitability based on independent review and professional advice, consistent with financial needs and risks.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Representations and Warranties"
+  },
+  {
+    "clause_id": "SPA55.9",
+    "spa_source": "18Celcuity Inc",
+    "article": "5",
+    "clause": "5.9",
+    "full_text": "5.9.\nNo General Solicitation\n. Such Investor did not learn of the investment in the Securities as a result of anygeneral solicitation or general advertising.",
+    "category": "Representations & Warranties",
+    "sub_category": "No General Solicitation",
+    "jurisdiction": "General",
+    "keywords": "General solicitation, general advertising, Regulation D",
+    "tags": "Securities Regulation",
+    "definitions_used": "Regulation D",
+    "related_clauses": "5",
+    "cross_refs_inline": "Yes",
+    "notes": "Investor confirms it did not learn of the investment via general solicitation or advertising, consistent with private placement exemption requirements.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Representations and Warranties"
+  },
+  {
+    "clause_id": "SPA55.1",
+    "spa_source": "18Celcuity Inc",
+    "article": "5",
+    "clause": "5.1",
+    "full_text": "5.10.\nBrokers and Finders\n. Other than the Placement Agent, no Person will have, as a result of the transactionscontemplated by the Transaction Documents, any valid right, interest or claim against or upon the Company or an Investor for anycommission, fee or other compensation pursuant to any agreement, arrangement or understanding entered into by or on behalf ofsuch Investor",
+    "category": "Representations & Warranties",
+    "sub_category": "Brokers and Finders",
+    "jurisdiction": "General",
+    "keywords": "Commissions, fees, claims, Placement Agent, agreements, arrangements",
+    "tags": "Brokerage",
+    "definitions_used": "",
+    "related_clauses": "5",
+    "cross_refs_inline": "Yes",
+    "notes": "Investor confirms no broker, finder or other person except the Placement Agent is entitled to any commission or fee from or relating to the Investorâ€™s participation.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Representations and Warranties"
+  },
+  {
+    "clause_id": "SPA55.11",
+    "spa_source": "18Celcuity Inc",
+    "article": "5",
+    "clause": "5.11",
+    "full_text": "5.11.\nShort Sales and Confidentiality Prior to the Date Hereof\n. Other than consummating the transactionscontemplated hereunder, such Investor has not, nor has any Person acting on behalf of or pursuant to any understanding with suchInvestor, directly or indirectly executed any purchases or sales, including Short Sales, of the securities of the Company during theperiod commencing as of the time that such Investor was first contacted by the Company, the Placement Agent or any other Personregarding the transactions contemplated hereby and ending immediately prior to the date hereof. Notwithstanding the foregoing, inthe case of an Investor that is a multi-managed investment vehicle whereby separate portfolio managers manage separate portionsof such Investor’s assets and the portfolio managers have no direct knowledge of the investment decisions made by the portfoliomanagers managing other portions of such Investor’s assets, the representation set forth above shall only apply with respect to theportion of assets managed by the portfolio manager that made the investment decision to purchase the Securities covered by thisAgreement. The Investor, its Affiliates and authorized representatives and advisors who are aware of the transactions contemplatedhereby, maintained the confidentiality of all disclosures made to it in connection with this transaction (including the existence andterms of this transaction). Notwithstanding the foregoing, for avoidance of doubt, nothing contained herein shall constitute arepresentation or warranty, or preclude any actions, with respect to the identification of the availability of, or securing of, availableshares to borrow in order to effect Short Sales or similar transactions in the future.",
+    "category": "Representations & Warranties",
+    "sub_category": "Short Sales and Confidentiality",
+    "jurisdiction": "General",
+    "keywords": "Short sales, purchases, sales, confidentiality, multi-managed investment vehicle, portfolio managers, shares availability",
+    "tags": "Market Conduct, Confidentiality",
+    "definitions_used": "",
+    "related_clauses": "5",
+    "cross_refs_inline": "Yes",
+    "notes": "Investor confirms no short sales or purchases of Company securities prior to agreement date and commitment to maintain confidentiality regarding transaction details; caveats for multi-managed funds included.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Representations and Warranties"
+  },
+  {
+    "clause_id": "SPA55.12",
+    "spa_source": "18Celcuity Inc",
+    "article": "5",
+    "clause": "5.12",
+    "full_text": "5.12.\nNo Government Recommendation or Approval\n. Such Investor understands that no United States federal orstate agency, or similar agency of any other country, has reviewed, approved, passed upon, or made any recommendation orendorsement of the Company or the purchase of the Securities.",
+    "category": "Representations & Warranties",
+    "sub_category": "No Government Recommendation or Approval",
+    "jurisdiction": "General",
+    "keywords": "Government agencies, approval, recommendation, endorsement",
+    "tags": "Regulatory Status",
+    "definitions_used": "",
+    "related_clauses": "5",
+    "cross_refs_inline": "Yes",
+    "notes": "Investor acknowledges no federal or state agency has reviewed or endorsed the Company or Securities.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Representations and Warranties"
+  },
+  {
+    "clause_id": "SPA55.13",
+    "spa_source": "18Celcuity Inc",
+    "article": "5",
+    "clause": "5.13",
+    "full_text": "5.13.\nNo Intent to Effect a Change of Control; Ownership\n. Such Investor has no present intent to effect a “changeof control” of the Company as such term is understood under the rules promulgated pursuant to Section 13(d) of the 1934 Act andunder the rules of Nasdaq. Except as set forth in its Selling Stockholder Questionnaire, as of the date hereof neither such Investornor any of its Affiliates is the owner of record or the beneficial owner of shares of Common Stock or securities convertible into orexchangeable for Common Stock",
+    "category": "Representations & Warranties",
+    "sub_category": "No Intent to Effect Change of Control",
+    "jurisdiction": "General",
+    "keywords": "Change of control, Section 13(d), 1934 Act, Nasdaq rules, ownership, beneficial owner, Selling Stockholder Questionnaire",
+    "tags": "Change of Control, Ownership",
+    "definitions_used": "Section 13(d)",
+    "related_clauses": "5",
+    "cross_refs_inline": "Yes",
+    "notes": "Investor declares no present intent to effect a change of control of the Company; discloses current ownership only as per Selling Stockholder Questionnaire.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Representations and Warranties"
+  },
+  {
+    "clause_id": "SPA55.14",
+    "spa_source": "18Celcuity Inc",
+    "article": "5",
+    "clause": "5.14",
+    "full_text": "5.14.\nNo Conflicts\n. The execution, delivery and performance by such Investor of the Transaction Documents andthe consummation by such Investor of the transactions contemplated hereby and thereby will not (i) result in a violation of theorganizational documents of such Investor or (ii) conflict with, or constitute a default (or an event which with notice or lapse oftime or both would become a default) under, or give to others any rights of termination, amendment, acceleration or cancellation of,any agreement, indenture or instrument to which such Investor is a party, or (iii) result in a violation of any law, rule, regulation,order, judgment or decree (including federal and state securities laws) applicable to such Investor, except in the case of clauses (ii)and (iii) above, for such conflicts, defaults, rights or violations which would not, individually or in the aggregate, reasonably beexpected to have a material adverse effect on the ability of such Investor to perform its obligations hereunder.",
+    "category": "Representations & Warranties",
+    "sub_category": "No Conflicts",
+    "jurisdiction": "General",
+    "keywords": "Organizational documents, conflict, default, rights, agreements, laws, securities laws, material adverse effect",
+    "tags": "Contractual Conflicts, Compliance",
+    "definitions_used": "",
+    "related_clauses": "5",
+    "cross_refs_inline": "Yes",
+    "notes": "Investor represents no conflicts with its own corporate documents or applicable laws that would materially impact the ability to perform under the Agreement or consummate the transaction.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Representations and Warranties"
+  },
+  {
+    "clause_id": "SPA55.15",
+    "spa_source": "18Celcuity Inc",
+    "article": "5",
+    "clause": "5.15",
+    "full_text": "5.15.\nResidency\n. Such Investor is a resident of or an entity domiciled under the jurisdiction specified below itsaddress on the Schedule of Investors.\nThe Company acknowledges and agrees that the representations contained in this Section 5 shall not modify, amend oraffect such Investor’s right to rely on the Company’s representations and warranties contained in this Agreement or anyrepresentations and warranties contained in any other Transaction Document or any other document or instrument executed and/ordelivered in connection with this Agreement or the consummation of the transactions contemplated hereby.",
+    "category": "Representations & Warranties",
+    "sub_category": "Residency",
+    "jurisdiction": "General",
+    "keywords": "Residency, domicile, jurisdiction",
+    "tags": "Residency",
+    "definitions_used": "",
+    "related_clauses": "5",
+    "cross_refs_inline": "Yes",
+    "notes": "Investor confirms residency or domicile jurisdiction as indicated in Schedule of Investors.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Representations and Warranties"
+  },
+  {
+    "clause_id": "SPA55",
+    "spa_source": "19B4MC Gold Mines, Inc",
+    "article": "5",
+    "clause": "5",
+    "full_text": "5.\tFURTHER ASSURANCES; COOPERATION.  Each party hereto will, before, at, and after the Closing, execute and deliver such instruments and take such other actions as the other party or parties, as the case may be, may reasonably require in order to carry out the intent of this Share Agreement.  Without limiting the generality of the foregoing, at any time after the Closing, at the request of the Company or the Share Purchaser, and without further consideration, the Seller (a) will execute and deliver such instruments of sale, transfer, conveyance, assignment and confirmation and take such action as the Company or the Share Purchaser may reasonably deem necessary or desirable in order to more effectively transfer, convey and assign to the Share Purchaser, and to confirm the Share Purchaser’s title to, the Shares, and (b) will execute such documents as and take such action as the Company or the Share Purchaser may reasonably deem necessary or desirable in order to prepare and file any future SEC Reports that the Company seeks to file with the Securities and Exchange Commission under the Securities Act of 1933, as amended, or the Exchange.",
+    "category": "Further Assurances",
+    "sub_category": "Cooperation and Further Assurances",
+    "jurisdiction": "General",
+    "keywords": "Execution, delivery, instruments, transfer, SEC reports, confirmation, title",
+    "tags": "Further Assurances",
+    "definitions_used": "",
+    "related_clauses": "1, 2.3, 3.4",
+    "cross_refs_inline": "Yes",
+    "notes": "Each party agrees to cooperate and execute further documents post-Closing to perfect Share Purchaserâ€™s title and obligations",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Post-Closing Covenants"
+  },
+  {
+    "clause_id": "SPA55.1",
+    "spa_source": "20INCONTACT, INC.",
+    "article": "5",
+    "clause": "5.1",
+    "full_text": "5.1\nSatisfaction of Conditions\n. Subject to the terms and conditions of this Agreement, each of the Company and Investor shall,and shall cause its respective subsidiaries to, use all reasonable efforts (i) to take, or cause to be taken, all actions necessary to causethe conditions to the obligations of the other party to complete the closing as set forth in\nSection 6\nhereof to be satisfied and to complypromptly with all legal requirements which may be imposed on such party or its subsidiaries with respect to the transactionscontemplated by this Agreement and to consummate the transactions contemplated by this Agreement as promptly as practicable and(ii) to obtain (and to cooperate with the other party to obtain) any consent, authorization, order or approval of, or any exemption by,any governmental authority and any other third party which is required to be obtained or made by the Company, Investor or any oftheir respective subsidiaries in connection with the purchase of the Shares and the other transactions contemplated by this Agreement.The parties shall consult and cooperate with one another in connection with the foregoing. Notwithstanding anything to the contrarycontained in this Agreement, neither the Company nor Investor shall be under any obligation to litigate with a governmental authorityor to make proposals, execute or carry out agreements or submit to orders providing for a Divestiture. “\nDivestiture\n” shall mean(A) the sale, license or other disposition or holding separate (through the establishment of a trust or otherwise) of any material assetsor categories of assets, (B) the imposition of any material limitation or restriction on the ability of a party to freely conduct theirbusiness or own assets or (C) the holding separate of shares of capital stock or any limitation or regulation on the ability of Investor orany of its affiliates to exercise full rights of ownership of shares of Company capital stock.",
+    "category": "Closing Conditions",
+    "sub_category": "Satisfaction of Conditions",
+    "jurisdiction": "General",
+    "keywords": "Reasonable efforts, conditions precedent, cooperation, governmental approvals, divestiture restriction",
+    "tags": "Closing Conditions",
+    "definitions_used": "Section 6",
+    "related_clauses": "6",
+    "cross_refs_inline": "Yes",
+    "notes": "Both parties agree to use reasonable efforts to satisfy closing conditions and obtain any required governmental or third-party approvals before closing, without obligation to litigate divestitures.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Conditions to Closing"
+  },
+  {
+    "clause_id": "SPA55.2",
+    "spa_source": "20INCONTACT, INC.",
+    "article": "5",
+    "clause": "5.2",
+    "full_text": "5.2\nFurther Assurances\n. Each party hereto, at the request of the other party hereto, shall execute and deliver such otherinstruments and do and perform such other acts and things as may be necessary for effecting the consummation of the purchase andsale of the Shares and the other transactions contemplated hereby and by the other Transaction Documents.",
+    "category": "Closing Conditions",
+    "sub_category": "Further Assurances",
+    "jurisdiction": "General",
+    "keywords": "Execution, delivery, instruments, actions, consummation of transactions",
+    "tags": "Cooperation, Further Assurances",
+    "definitions_used": "Transaction Documents",
+    "related_clauses": "5.1",
+    "cross_refs_inline": "Yes",
+    "notes": "Parties commit to execute additional documents and take necessary actions to effectuate completion of the purchase and sale transactions.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Conditions to Closing"
+  }
+]

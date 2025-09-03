@@ -1,0 +1,6 @@
+__pycache__/
+uploads/
+extracted_docs_*.json
+final_drafting_input_*.json
+missing_fields_*.json
+structured_extracted_fields_*.json 

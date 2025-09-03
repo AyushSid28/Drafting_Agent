@@ -1,0 +1,3104 @@
+[
+  {
+    "clause_id": "MB-Tekelec-LimitLiab-10.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.1",
+    "full_text": "\"The Seller shall not be liable in respect of any Losses resulting from a breach under this Agreement unless a notice of the breach is given by the Purchaser to the Seller specifying the matters set out in Clause 11.2:\"",
+    "category": "Limitation of Liability",
+    "sub_category": "Time Limitation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Limitation",
+      "notice requirement"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [
+      "Clause 11.2"
+    ],
+    "related_clauses": [
+      "Clauses 9",
+      "11"
+    ],
+    "cross_refs_inline": false,
+    "notes": "General requirement for notice of breach to trigger Seller’s liability.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Limitation of Liability"
+  },
+  {
+    "clause_id": "MB-Tekelec-LimitLiab-10.1.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.1.1",
+    "full_text": "\"in the case of a breach of the Seller’s Warranties set forth in Paragraphs 1 and 2 of Schedule 8 (incorporation, authority, corporate action, corporate information), within the statutory limitation period applicable in the relevant jurisdiction for giving notice of any such Losses;\"",
+    "category": "Limitation of Liability",
+    "sub_category": "Time Limitation Specific",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Statutory limitation periods"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [
+      "Schedule 8"
+    ],
+    "related_clauses": [
+      "Clause 9"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Specifies statutory limitation period applies to foundational corporate warranties.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Limitation of Liability"
+  },
+  {
+    "clause_id": "MB-Tekelec-LimitLiab-10.1.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.1.2",
+    "full_text": "\"in the case of a breach of the Seller’s Warranties set forth in Paragraph 21 of Schedule 8 (Tax warranties) and in the case of claims under the Tax Indemnity, within sixty (60) days after expiry of the statutory limitation period applicable in the relevant jurisdiction for the Tax matter giving rise to such Losses or such claim and any applicable term during which additional assessments can be levied under the relevant Law;\"",
+    "category": "Limitation of Liability",
+    "sub_category": "Tax Warranty Limitation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Tax warranties",
+      "limitation"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [
+      "Schedule 8",
+      "Tax Indemnity"
+    ],
+    "related_clauses": [
+      "Clause 8"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Extends tax warranty claims deadline to 60 days post statutory expiry and assessment term.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Limitation of Liability"
+  },
+  {
+    "clause_id": "MB-Tekelec-LimitLiab-10.1.3",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.1.3",
+    "full_text": "\"in the case of any other breaches, within twenty-four (24) months after the date hereof; it being understood that no notice for a breach under this Agreement shall be given with respect to a breach of a Seller's Warranty concerning the absence of a third-party claim, unless the third party has actually evidenced the existence of such claim, including by submission of a claim, request, demand, complaint, cause of action, suit or request for arbitration, prior to the lapse of the aforementioned time periods.\"",
+    "category": "Limitation of Liability",
+    "sub_category": "Other Warranty Limitations",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Breach notice deadline"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [
+      "Seller's Warranty"
+    ],
+    "related_clauses": [
+      "Clause 9",
+      "11"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Establishes 24-month general limitation period; requires third-party claim evidence.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Limitation of Liability"
+  },
+  {
+    "clause_id": "MB-Tekelec-Liab-10.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.2",
+    "full_text": "\"The Seller shall not be liable under this Agreement in respect of any individual claim (or a series of claims arising from substantially similar or related facts or circumstances or a series of connected matters) under this Agreement where the amount of any such claim or series of claims does not exceed EUR 40,000 (forty thousand euro) (“Qualifying Losses”).\"",
+    "category": "Liability",
+    "sub_category": "De minimis threshold",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Qualifying Losses",
+      "minimum claim"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [
+      "Qualifying Losses"
+    ],
+    "related_clauses": [
+      "Clause 10.3"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Defines monetary threshold below which individual claims are excluded from liability.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Limitation of Liability"
+  },
+  {
+    "clause_id": "MB-Tekelec-Liab-10.3",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.3",
+    "full_text": "\"The Seller shall not be liable under this Agreement in respect of any Qualifying Losses resulting from a breach under this Agreement unless the aggregate amount of all Qualifying Losses for which the Seller would otherwise be liable under this Agreement exceeds EUR 250,000 (two hundred fifty thousand euro), provided that, if such limit is exceeded, the Seller shall be liable for the whole of such aggregate amount and not merely for the amount in excess of EUR 250,000 (two hundred fifty thousand euro).\"",
+    "category": "Liability",
+    "sub_category": "Aggregate minimum claims",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Aggregate claims threshold"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [
+      "Qualifying Losses"
+    ],
+    "related_clauses": [
+      "Clause 10.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Defines aggregate claim threshold triggering Seller’s liability for all qualifying losses.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Limitation of Liability"
+  },
+  {
+    "clause_id": "MB-Tekelec-Liab-10.4.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.4.1",
+    "full_text": "\"The aggregate liability of the Seller in respect of all Losses resulting from any breach and/or claim under this Agreement, save for Losses resulting from any breach and/or claim, as the case may be, under the Tax Indemnity and the Seller's Warranties set forth in Paragraphs 1, 2, 11 and 21 of Schedule 8, shall not exceed the Escrow Amount.\"",
+    "category": "Liability",
+    "sub_category": "Maximum aggregate liability",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Maximum liability",
+      "Escrow Amount"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [
+      "Tax Indemnity",
+      "Schedule 8"
+    ],
+    "related_clauses": [
+      "Clause 10.4.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Caps Seller’s aggregate liability except specified warranties and tax indemnity claims.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Limitation of Liability"
+  },
+  {
+    "clause_id": "MB-Tekelec-Liab-10.4.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.4.2",
+    "full_text": "\"The liability of the Seller in respect of Losses, excluding all Losses the Seller is not liable for pursuant to Clause 10.4.3, resulting from any breach or claim, as the case may be, under the Tax Indemnity and/or the Seller's Warranties set forth in Paragraphs 11 and 21 of Schedule 8 shall be, in aggregate with any liability pursuant to Clause 10.4.1, limited to: (a) 33,46% of the Initial Purchase Price; plus (b) 33,46% of: (i) any part of the Deferred Purchase Price that has become earned and payable whether or not within limitation period; plus (ii) any part of the Deferred Purchase Price that has not become earned and payable due to breach or claim relating to Seller’s Warranties in Paragraph 11 of Schedule 8, whether or not within limitation period.\"",
+    "category": "Liability",
+    "sub_category": "Maximum Liability for Tax and Warranties",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Tax Indemnity",
+      "warranty liability limits"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [
+      "Tax Indemnity",
+      "Schedule 8"
+    ],
+    "related_clauses": [
+      "Clause 10.4.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Specific liability limits to Seller regarding tax indemnity and select warranties.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Limitation of Liability"
+  },
+  {
+    "clause_id": "MB-Tekelec-Liab-10.4.3",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.4.3",
+    "full_text": "\"The Seller shall not be liable for 4,4% (four point four per cent) of each Loss incurred by the Purchaser as a result of a claim under this Agreement in excess of the Escrow Amount.\"",
+    "category": "Liability",
+    "sub_category": "Deductible",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Deductible",
+      "Escrow Amount"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [
+      "Escrow Amount"
+    ],
+    "related_clauses": [
+      "Clause 10.4.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Imposes 4.4% deductible on Purchaser’s losses in excess of Escrow Amount.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Limitation of Liability"
+  },
+  {
+    "clause_id": "MB-Tekelec-LimLoss-10.5.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.5.1",
+    "full_text": "\"For the purpose of determining Losses resulting from a breach of this Agreement, the relevant amount shall be reduced by:\"",
+    "category": "Limitation of Liability",
+    "sub_category": "Calculation Adjustments",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Loss calculation",
+      "adjustments"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [
+      "Losses"
+    ],
+    "related_clauses": [
+      "Clause 10.5.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Introduces reductions to Loss amount for certain recoveries or benefits.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Limitation of Liability"
+  },
+  {
+    "clause_id": "MB-Tekelec-LimLoss-10.5.1(a)",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.5.1(a)",
+    "full_text": "\"(a) any Tax benefits which the Purchaser and/or any other members of the Purchaser's Group actually enjoyed;\"",
+    "category": "Limitation of Liability",
+    "sub_category": "Tax Benefits Adjustment",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Tax benefits"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [
+      "Tax Benefits"
+    ],
+    "related_clauses": [
+      "Clause 10.5.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Reduces Losses by tax benefits actually enjoyed by Purchaser or Group.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Limitation of Liability"
+  },
+  {
+    "clause_id": "MB-Tekelec-LimLoss-10.5.1(b)",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.5.1(b)",
+    "full_text": "\"(b) any amount actually recovered by the Purchaser and/or any other member of the Purchaser’s Group from a third party in connection with the same matter giving rise to the third-party claim;\"",
+    "category": "Limitation of Liability",
+    "sub_category": "Third-Party Recovery",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Third-party recovery"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [
+      "Third party"
+    ],
+    "related_clauses": [
+      "Clause 10.5.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Losses reduced by amounts recovered from third parties for same claim.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Limitation of Liability"
+  },
+  {
+    "clause_id": "MB-Tekelec-LimLoss-10.5.1(c)",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.5.1(c)",
+    "full_text": "\"(c) any amount covered by a policy of insurance in force and insofar as the Group or the Purchaser's Group actually recovers such Losses thereunder, provided that the foregoing sentence shall not apply to the extent the Losses result in a substantial increase of the premiums payable in respect of any such policy as a result of any such claim.\"",
+    "category": "Limitation of Liability",
+    "sub_category": "Insurance Recovery",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Insurance proceeds"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [
+      "Insurance Policies"
+    ],
+    "related_clauses": [
+      "Clause 10.5.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Losses reduced by insurance recoveries except where claims cause substantial premium increases.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Limitation of Liability"
+  },
+  {
+    "clause_id": "MB-Tekelec-LimLoss-10.5.2(a)",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.5.2(a)",
+    "full_text": "\"(a) the Losses are included as a liability in the Working Capital Statement;\"",
+    "category": "Limitation of Liability",
+    "sub_category": "Liability Inclusions",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Working Capital Statement"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [
+      "Working Capital Statement"
+    ],
+    "related_clauses": [
+      "Clause 5.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "No liability for Losses already accounted for in Working Capital Statement.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Limitation of Liability"
+  },
+  {
+    "clause_id": "MB-Tekelec-LimLoss-10.5.2(b)",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.5.2(b)",
+    "full_text": "\"(b) the Losses result from an act or omission of the Purchaser or any other member of the Purchaser’s Group outside the ordinary course of business of the Purchaser or such member of the Purchaser's Group, as the case may be;\"",
+    "category": "Limitation of Liability",
+    "sub_category": "Purchaser Acts",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Purchaser acts"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [
+      "Purchaser's Group"
+    ],
+    "related_clauses": [
+      "Clause 9.4"
+    ],
+    "cross_refs_inline": false,
+    "notes": "No liability for loss caused by Purchaser or affiliates outside ordinary business.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Limitation of Liability"
+  },
+  {
+    "clause_id": "MB-Tekelec-LimLoss-10.5.2(c)",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.5.2(c)",
+    "full_text": "\"(c) the Losses result from the failure by the Purchaser to ensure that all reasonable actions necessary or appropriate are taken to prevent or mitigate any Losses that could give rise to a claim; or\"",
+    "category": "Limitation of Liability",
+    "sub_category": "Purchaser Mitigation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Mitigation duty"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [
+      "Purchaser Obligation"
+    ],
+    "related_clauses": [
+      "Clause 9.4"
+    ],
+    "cross_refs_inline": false,
+    "notes": "No liability where Purchaser failed to take reasonable steps to mitigate losses.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Limitation of Liability"
+  },
+  {
+    "clause_id": "MB-Tekelec-LimLoss-10.5.2(d)",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.5.2(d)",
+    "full_text": "\"(d) the Losses would not have arisen but for a change in any legislation or regulations, or any legislation or regulations or other actions of any Governmental Authority not in force on Closing Date, or any change in case law after Closing, any change in corporate structure, tax structure or accounting standards, accounting policy or accounting practice of the Purchaser or any other member of the Purchaser’s Group after Closing.\"",
+    "category": "Limitation of Liability",
+    "sub_category": "Changes Exclusion",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Change of law",
+      "accounting"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [
+      "Governmental Authority"
+    ],
+    "related_clauses": [
+      "Clause 9.4"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Excludes liability for losses caused solely by post-Closing law or accounting changes.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Limitation of Liability"
+  },
+  {
+    "clause_id": "MB-Tekelec-Recovery-10.6.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.6.1",
+    "full_text": "\"Subject to Clauses 10.6.2 and 10.6.3, if the Seller has paid an amount in discharge of any claim under this Agreement and the Purchaser, the Group or any other member of the Purchaser’s Group subsequently is entitled to recover or does recover (whether by payment, discount, credit, relief, insurance or otherwise) from a third party a sum which indemnifies or compensates the Purchaser, a member of the Group or any other member of the Purchaser’s Group (in whole or in part) in respect of the Loss which is the subject matter of the claim, the Seller, in its sole discretion, may require that the Purchaser shall procure that all reasonable steps are taken to enforce such recovery and shall, or shall procure that the member of the Group or other member of the Purchaser’s Group shall, pay to the Seller as soon as practicable after receipt an amount equal to (a) any sum recovered from the third party less any costs and expenses reasonably incurred in obtaining such recovery or, if less, (b) the amount previously paid by the Seller to the Purchaser.\"",
+    "category": "Recovery",
+    "sub_category": "Post-Recovery Reimbursement",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "recovery",
+      "reimbursement"
+    ],
+    "tags": [
+      "Recovery"
+    ],
+    "definitions_used": [
+      "Purchaser",
+      "Seller",
+      "Group"
+    ],
+    "related_clauses": [
+      "Clause 10.6.2",
+      "10.6.3"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Sets out Seller’s right to reimbursement from Purchaser for third-party recovery sums.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Recovery and Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-Recovery-10.6.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.6.2",
+    "full_text": "\"The Purchaser shall consult with the Seller in good faith with regard to the enforcement by the Purchaser of any recovery from a third party described in Clause 10.6.1.\"",
+    "category": "Recovery",
+    "sub_category": "Enforcement Consultation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "good faith consultation"
+    ],
+    "tags": [
+      "Recovery"
+    ],
+    "definitions_used": [
+      "Purchaser",
+      "Seller"
+    ],
+    "related_clauses": [
+      "Clause 10.6.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Requires Purchaser to consult Seller in good faith regarding enforcement of third-party recoveries.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Recovery and Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-Recovery-10.6.3",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.6.3",
+    "full_text": "\"If the amount paid to the Seller pursuant to Clause 10.6.1 is less than the amount that the Seller paid to discharge the claim as a result of the Purchaser's failure to take reasonable steps under Clause 10.6.1, then the Seller shall be entitled to claim from the Purchaser the additional amount that the Seller can reasonably demonstrate would have been reasonably recoverable were Purchaser to have taken such reasonable steps.\"",
+    "category": "Recovery",
+    "sub_category": "Additional Claims",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "failure to enforce recovery"
+    ],
+    "tags": [
+      "Recovery"
+    ],
+    "definitions_used": [
+      "Purchaser",
+      "Seller"
+    ],
+    "related_clauses": [
+      "Clauses 10.6.1",
+      "10.6.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Seller’s right to claim additional amounts if Purchaser fails to take reasonable enforcement steps.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Recovery and Indemnity"
+  },
+  {
+    "clause_id": "MB-Tekelec-Mitigation-10.7.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.7.1",
+    "full_text": "\"The Purchaser shall procure that all reasonable steps are taken to avoid or mitigate any Losses which in the absence of mitigation might give rise to a liability in respect of any claim under this Agreement.\"",
+    "category": "Liability",
+    "sub_category": "Mitigation of Losses",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Mitigation",
+      "Avoidance of Losses"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [
+      "Purchaser"
+    ],
+    "related_clauses": [
+      "Clause 10"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Requires Purchaser to take reasonable steps to mitigate Losses that could lead to liability.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Loss Mitigation"
+  },
+  {
+    "clause_id": "MB-Tekelec-Mitigation-10.7.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.7.2",
+    "full_text": "\"The Parties acknowledge that the Purchaser may have commercial or other interests in (a) recovering a lower amount from a third party which indemnifies or compensates the Purchaser with respect to any amount paid by the Seller in discharge of any claim under this Agreement than the Purchaser would have recovered in the absence of such commercial or other interests and (b) settling a third-party claim at a higher amount than the Purchaser would have settled such claim in the absence of such commercial or other interests. For the avoidance of doubt, the foregoing does not exempt the Purchaser from its obligation to show evidence of the amount of Losses actually resulting from a breach of the relevant Seller's Warranty in accordance with Dutch law.\"",
+    "category": "Liability",
+    "sub_category": "Mitigation Interests",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Commercial interests",
+      "evidence"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [
+      "Seller’s Warranty"
+    ],
+    "related_clauses": [
+      "Clauses 10.7.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Recognizes Purchaser’s commercial interests but maintains evidentiary burden under Dutch law.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Loss Mitigation"
+  },
+  {
+    "clause_id": "MB-Tekelec-Exclusion-10.8.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.8.1",
+    "full_text": "\"The provisions of Clause 10.2, 10.3 and 10.4 shall not apply to any claim: (a) based on fraud (bedrog, as defined in Article 3:44 of the Netherlands Civil Code) or the knowing concealment of material information by the Seller;\"",
+    "category": "Liability",
+    "sub_category": "Fraud Exclusion",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Fraud",
+      "concealment"
+    ],
+    "tags": [
+      "Exemptions"
+    ],
+    "definitions_used": [
+      "Netherlands Civil Code"
+    ],
+    "related_clauses": [
+      "Clauses 10.2 - 10.4"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Excludes limitation and deductible provisions for claims involving fraud or intentional concealment.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Liability Exclusions"
+  },
+  {
+    "clause_id": "MB-Tekelec-Exclusion-10.8.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.8.2",
+    "full_text": "\"(b) relating to the Seller's Warranties set out in Paragraphs 1 and 2 of Schedule 8.\"",
+    "category": "Liability",
+    "sub_category": "Warranty Exclusion",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Seller’s Warranties",
+      "exclusions"
+    ],
+    "tags": [
+      "Exemptions"
+    ],
+    "definitions_used": [
+      "Schedule 8"
+    ],
+    "related_clauses": [
+      "Paragraphs 1 & 2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Clauses 10.2-10.4 do not apply to breaches of specified fundamental Seller’s Warranties.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Liability Exclusions"
+  },
+  {
+    "clause_id": "MB-Tekelec-Cla10_9",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.9",
+    "full_text": "\"In accordance with Clause 10.4.3, the liability of the Seller shall be limited to 95,6% (ninety-five point six per cent) of each Loss incurred by the Purchaser as a result of a claim under this Agreement in excess of the Escrow Amount, with a view to reflecting that STAK shall not bear (directly or indirectly) any part of each such Loss. In view of the foregoing, the Seller, the Seller Shareholders and the Individual Shareholders shall be severally and jointly, as co-principal debtors (hoofdelijk aansprakelijk), liable to STAK, as an irrevocable third party stipulation (onherroepelijk derdenbeding),\"",
+    "category": "Liability",
+    "sub_category": "Specific Indemnity",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Liability",
+      "co-principal"
+    ],
+    "tags": [
+      "Indemnity"
+    ],
+    "definitions_used": [
+      "Escrow Amount"
+    ],
+    "related_clauses": [
+      "Clause 10.4.3"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Establishes the main limitation of liability and joint/several liability in favor of STAK.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "MB-Tekelec-Cla10_9_1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.9.1",
+    "full_text": "\"liable to STAK, as an irrevocable third party stipulation (onherroepelijk derdenbeding), for 4,4% (four and four tenths per cent) of: the Initial Purchase Price,\"",
+    "category": "Liability",
+    "sub_category": "Specific Indemnity",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Liability percentage"
+    ],
+    "tags": [
+      "Indemnity"
+    ],
+    "definitions_used": [
+      "Initial Purchase Price"
+    ],
+    "related_clauses": [
+      "Clause 10.9"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Specifies portion of liability calculated on Initial Purchase Price attributable to STAK.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "MB-Tekelec-Cla10_9_2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.9.2",
+    "full_text": "\"minus any amount claimed from the Escrow Amount,\"",
+    "category": "Liability",
+    "sub_category": "Specific Indemnity",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Escrow deductions"
+    ],
+    "tags": [
+      "Indemnity"
+    ],
+    "definitions_used": [
+      "Escrow Amount"
+    ],
+    "related_clauses": [
+      "Clause 10.9_1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Deducts from the STAK portion amounts already claimed from the Escrow Account.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "MB-Tekelec-Cla10_9_3",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "10",
+    "clause": "10.9.3",
+    "full_text": "\"plus the Deferred Purchase Price, to the extent not paid to STAK, earned and payable hereunder (without giving effect to any adjustment made pursuant to Clause 3.5 with respect to Losses in excess of the Escrow Amount), to the extent such amount has not been paid to STAK (by dividend or otherwise) in connection with the Transaction.\"",
+    "category": "Liability",
+    "sub_category": "Specific Indemnity",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Deferred Purchase Price"
+    ],
+    "tags": [
+      "Indemnity"
+    ],
+    "definitions_used": [
+      "Deferred Purchase Price"
+    ],
+    "related_clauses": [
+      "Clause 3.5",
+      "10.9"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Adds portion of Deferred Purchase Price (unpaid to STAK) to liability, unaffected by certain adjustments.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-10",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "10",
+    "clause": "10",
+    "full_text": "ASSIGNMENT OF RIGHTS AND OBLIGATIONS",
+    "category": "Assignment",
+    "sub_category": "Section Header",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Assignment",
+      "Rights",
+      "Obligations"
+    ],
+    "tags": [
+      "Header"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Section header",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Assignment of Rights and Obligations"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-10.1",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "10",
+    "clause": "10.1",
+    "full_text": "The Parties may not assign to or procure the assumption of, as the case may be, rights and obligations under this Agreement by a third party.",
+    "category": "Assignment",
+    "sub_category": "General Restriction",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Assignment",
+      "Rights",
+      "Obligations"
+    ],
+    "tags": [
+      "Restriction"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Restriction on assignment",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Assignment of Rights and Obligations"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-10.2",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "10",
+    "clause": "10.2",
+    "full_text": "Notwithstanding Clause 10.1, if the Purchaser or a successive person who is entitled to payments from the Escrow Balance assigns its right to payment for any Seller's Breach in whole or in part, it shall, in relation to the assigned part, be substituted by the assignee as the person entitled to those payments. The substitution shall take effect as soon as the assignor has given written notice of the assignment to the Escrow Agent.",
+    "category": "Assignment",
+    "sub_category": "Assignment by Purchaser",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Assignment",
+      "Purchaser",
+      "Rights"
+    ],
+    "tags": [
+      "Exception"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 10.1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Assignment of payment rights",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Assignment of Rights and Obligations"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.10.1",
+    "spa_source": "Management Services Agreement",
+    "article": "10",
+    "clause": "10.1",
+    "full_text": "mBalance is fully entitled to all intellectual property rights, under Dutch or foreign law, in respect of everything created wholly or partly by Nooren, independently or in cooperation with others during the term of this Agreement through or related to the provision of services specified in clauses 1.1 and 1.2, irrespective of whether the rights have been created at the workplace or elsewhere and during or outside working hours. mBalance has sole discretion to decide on protection of such rights.",
+    "category": "Management Services",
+    "sub_category": "IP Ownership",
+    "jurisdiction": "",
+    "keywords": [
+      "Intellectual Property",
+      "Ownership"
+    ],
+    "tags": [
+      "IP Ownership"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clauses 1.1",
+      "1.2"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Ownership of IP created under Agreement",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.10.2",
+    "spa_source": "Management Services Agreement",
+    "article": "10",
+    "clause": "10.2",
+    "full_text": "Nooren shall not have the right to mention his name or have it mentioned in connection with the rights in 10.1, except as provided in section 14(1) of the 1995 Patent Act. Nooren waives moral rights under section 25 of the Copyright Act and any claims for additional financial compensation, except for compensation under this Agreement.",
+    "category": "Management Services",
+    "sub_category": "Moral Rights Waiver",
+    "jurisdiction": "",
+    "keywords": [
+      "Moral Rights",
+      "Waiver"
+    ],
+    "tags": [
+      "IP Moral Rights"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 10.1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Waiver of moral rights and additional compensation",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.10.3",
+    "spa_source": "Management Services Agreement",
+    "article": "10",
+    "clause": "10.3",
+    "full_text": "Nooren shall immediately notify mBalance if it creates an object subject to the rights in 10.1. Where necessary, Nooren assigns to mBalance future rights referred to in 10.1, and mBalance accepts this assignment. Nooren shall cooperate during and after the term to enable mBalance to acquire, register, and enforce those rights. Nooren grants mBalance irrevocable power of attorney. Cooperation costs borne by mBalance.",
+    "category": "Management Services",
+    "sub_category": "IP Assignment & Cooperation",
+    "jurisdiction": "",
+    "keywords": [
+      "IP Assignment",
+      "Cooperation"
+    ],
+    "tags": [
+      "IP Assignment"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clauses 10.1-10.2"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Cooperation and power of attorney for IP matters",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.10.4",
+    "spa_source": "Management Services Agreement",
+    "article": "10",
+    "clause": "10.4",
+    "full_text": "Nooren shall assign to mBalance all current and future intellectual property rights created under 10.1 or assigned to Nooren during this Agreement, as per the referenced clauses, by Mr. Johannes Marinus van Ouwerkerk and/or other employees or persons performing tasks in this Agreement.",
+    "category": "Management Services",
+    "sub_category": "IP Assignment",
+    "jurisdiction": "",
+    "keywords": [
+      "IP Assignment"
+    ],
+    "tags": [
+      "IP Assignment"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 10.3"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Assignment of all current and future IP rights",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.10.5(a)",
+    "spa_source": "Management Services Agreement",
+    "article": "10",
+    "clause": "10.5(a)",
+    "full_text": "The Employer shall be fully entitled to all intellectual property rights, under Dutch or foreign law in respect of everything created wholly or partly by the Employee independently or in cooperation with others during the term of this Agreement in the course of conducting its activities pursuant to this employment, irrespective of whether the intellectual property rights have been created at the workplace or elsewhere and during or outside working hours. The Employer shall have sole discretion in deciding whether to apply for protection of such rights.",
+    "category": "Management Services",
+    "sub_category": "Employee IP Rights",
+    "jurisdiction": "",
+    "keywords": [
+      "Intellectual Property Rights"
+    ],
+    "tags": [
+      "Employee Agreements"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 10.1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "IP ownership clauses in employment agreements",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.10.5(b)",
+    "spa_source": "Management Services Agreement",
+    "article": "10",
+    "clause": "10.5(b)",
+    "full_text": "The Employee shall not have the right to mention his name or have it mentioned in connection with the rights referred to in sub clause (a), with the exception of the provisions of section 14 subsection 1 of the 1995 Patent Act (Rijksoctrooiwet 1995). The Employee hereby waives in respect of the rights referred to in sub clause 1 his moral rights as referred to in section 25 of the Copyright Act (Auteurswet) and any claims he may have to any financial compensation in addition to his salary, provided that the law permits such waiver.",
+    "category": "Management Services",
+    "sub_category": "Moral Rights Waiver",
+    "jurisdiction": "",
+    "keywords": [
+      "Moral Rights",
+      "Waivers"
+    ],
+    "tags": [
+      "Employee Agreements"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 10.2"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Moral rights waiver clause in employment contracts",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.10.5(c)",
+    "spa_source": "Management Services Agreement",
+    "article": "10",
+    "clause": "10.5(c)",
+    "full_text": "The Employee shall inform the Employer immediately if he creates, alone or in cooperation with others, an object which is subject to a right as referred to in sub clause (a). Where necessary and possible, the Employee shall hereby assign to the Employer with future effect the rights referred to in sub clause (a), and the Employer hereby accepts such assignment. The Employee shall, both during and after the end of this agreement, give all cooperation to enable the Employer to acquire the rights referred to in sub clause (a), to register the rights in the Employer's name and to enforce the rights against third parties. The Employee hereby gives the Employer an irrevocable power of attorney to perform the relevant actions in the Employee's name. The costs of the cooperation shall be borne by the Employer.",
+    "category": "Management Services",
+    "sub_category": "IP Assignment",
+    "jurisdiction": "",
+    "keywords": [
+      "IP Assignment",
+      "Cooperation"
+    ],
+    "tags": [
+      "Employee Agreements"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 10.3"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Cooperation and power of attorney in employment contracts",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "PSA-Art10-10.1",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.1",
+    "full_text": "Separate Property: Seller confirms dealing with his individual separate property; neither present nor former spouse has interest or needs to execute documents related to the Assets or transactions.",
+    "category": "Representations",
+    "sub_category": "Ownership",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "ownership",
+      "separate property"
+    ],
+    "tags": [
+      "Representation"
+    ],
+    "definitions_used": [
+      "Seller"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures no marital or community interests affect ownership or SPA enforceability.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.2",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.2",
+    "full_text": "Authority; Authorization: Seller has full authority to execute the Agreement and perform its terms; Agreement is a valid, binding obligation enforceable against Seller, except as limited by bankruptcy or creditor rights laws.",
+    "category": "Representations",
+    "sub_category": "Authority",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "authority",
+      "execution",
+      "binding obligation"
+    ],
+    "tags": [
+      "Representation"
+    ],
+    "definitions_used": [
+      "Seller"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirms Seller’s legal capacity and enforceability of Agreement.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.3",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.3",
+    "full_text": "No Violations: Execution/delivery of Agreement does not (a) conflict with Seller’s governing documents, (b) violate applicable Laws assuming ministerial governmental consents, or (c) breach or default under Seller’s debt agreements or governmental orders.",
+    "category": "Representations",
+    "sub_category": "Compliance",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "compliance",
+      "no conflict",
+      "no breach"
+    ],
+    "tags": [
+      "Representation"
+    ],
+    "definitions_used": [
+      "Seller"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Assures Buyer that Seller’s execution and performance do not violate key agreements or laws.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.3(a)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.3(a)",
+    "full_text": "Confirms no conflict or required consents under Seller’s partnership or governing documents.",
+    "category": "Representations",
+    "sub_category": "Corporate Governance",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "conflicts",
+      "governing documents"
+    ],
+    "tags": [
+      "Representation"
+    ],
+    "definitions_used": [
+      "Seller"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Specific confirmation for Seller’s governance compliance.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.3(b)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.3(b)",
+    "full_text": "Confirms no violation or required filing/consent under applicable Laws, assuming governmental consents are ministerial and post-closing customary.",
+    "category": "Representations",
+    "sub_category": "Legal & Regulatory",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "legal compliance",
+      "consents"
+    ],
+    "tags": [
+      "Representation"
+    ],
+    "definitions_used": [
+      "Seller"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Legal compliance assurances with respect to governmental approvals.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.3(c)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.3(c)",
+    "full_text": "Execution/delivery does not breach, default, or accelerate performance under Seller’s financial debt or governmental orders.",
+    "category": "Representations",
+    "sub_category": "Debt and Orders",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "breach",
+      "default",
+      "debt agreements"
+    ],
+    "tags": [
+      "Representation"
+    ],
+    "definitions_used": [
+      "Seller"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Protects Buyer against Seller’s financial or legal performance defaults.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.4",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.4",
+    "full_text": "Litigation: No pending or threatened litigation against Seller, SAGO, Altex, or Properties except as disclosed on Schedule 10.4; disclosed matters covered by insurance.",
+    "category": "Representations",
+    "sub_category": "Litigation",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "litigation",
+      "insurance",
+      "disclosures"
+    ],
+    "tags": [
+      "Representation"
+    ],
+    "definitions_used": [
+      "Schedule 10.4"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Disclosure of material litigation risks; insurance coverage confirmation.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.5",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.5",
+    "full_text": "Material Change: No material adverse change in ownership, operation, or value of the Properties since Agreement date except as disclosed on Schedule 10.05.",
+    "category": "Representations",
+    "sub_category": "Material Change",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "material change",
+      "adverse change"
+    ],
+    "tags": [
+      "Representation"
+    ],
+    "definitions_used": [
+      "Schedule 10.05"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures Buyer only acquires property as of agreed condition without unexpected deterioration.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.6",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.6",
+    "full_text": "Bankruptcy: No pending, contemplated, or threatened bankruptcy, reorganization, or receivership proceedings against Seller, SAGO or Altex.",
+    "category": "Representations",
+    "sub_category": "Bankruptcy",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "bankruptcy",
+      "insolvency",
+      "receivership"
+    ],
+    "tags": [
+      "Representation"
+    ],
+    "definitions_used": [
+      "Seller"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirms no insolvency risk to Buyer from Seller or entities related to the Assets.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.7",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.7",
+    "full_text": "Seller, SAGO, and Altex are responsible for obtaining all necessary consents from governmental agencies or third parties needed to consummate the transactions, except where failure would not materially impair consummation.",
+    "category": "Representations",
+    "sub_category": "Consents and Approvals",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "consents",
+      "approvals",
+      "governmental agencies"
+    ],
+    "tags": [
+      "Compliance"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Seller’s obligation to procure required consents for transaction completion.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.8",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.8",
+    "full_text": "Seller, SAGO, and Altex maintain insurance coverage related to the Properties as described on Schedule 10.8, and will maintain such coverage through the Closing Date.",
+    "category": "Representations",
+    "sub_category": "Insurance",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "insurance coverage",
+      "risk management"
+    ],
+    "tags": [
+      "Insurance"
+    ],
+    "definitions_used": [
+      "Schedule 10.8"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirms existence and maintenance of insurance coverage on Properties.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.9",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.9",
+    "full_text": "Seller is the record owner in the appropriate counties of leasehold rights and pooling/unitization interests sufficient to own the Wells per Exhibit “B”. SAGO and/or Altex similarly owns interests in Wells as per Exhibit “B-1”.",
+    "category": "Representations",
+    "sub_category": "Ownership of Wells",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "ownership",
+      "wells record title"
+    ],
+    "tags": [
+      "Ownership"
+    ],
+    "definitions_used": [
+      "Exhibit B",
+      "Exhibit B-1"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Clarifies recorded ownership interests in Wells by Seller, SAGO, and Altex.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.10",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.1",
+    "full_text": "To Seller’s knowledge and except as disclosed in Schedule 10.10, Seller, SAGO, and Altex comply with all laws, regulations, including Environmental Laws, applicable to the Properties.",
+    "category": "Representations",
+    "sub_category": "Legal Compliance",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "compliance",
+      "environmental laws"
+    ],
+    "tags": [
+      "Compliance"
+    ],
+    "definitions_used": [
+      "Environmental Laws"
+    ],
+    "related_clauses": [
+      "Schedule 10.10"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Confirms legal and regulatory compliance by Seller and affiliated entities.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.11",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.11",
+    "full_text": "Except as set forth in Schedule 10.11, no outstanding capital expenditure authorizations exceed a confidential monetary threshold net to Seller, SAGO, or Altex.",
+    "category": "Representations",
+    "sub_category": "Capital Expenditures",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "capital expenditures",
+      "authorizations"
+    ],
+    "tags": [
+      "Financial"
+    ],
+    "definitions_used": [
+      "Schedule 10.11"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Seller represents controls on significant capital expenditures.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.12",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.12",
+    "full_text": "Surface Rights relating to the Properties are maintained in full force and effect; no unresolved disputes or breaches exist with respect to any Contracts.",
+    "category": "Representations",
+    "sub_category": "Property Status",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "surface rights",
+      "maintenance",
+      "contracts"
+    ],
+    "tags": [
+      "Property Status"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirms maintenance of surface rights and contractual compliance.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.13",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.13",
+    "full_text": "Except as disclosed on Schedule 10.13, neither Seller, SAGO, nor Altex is obligated beyond Closing by hedging/prepayment arrangements or delivery contracts for hydrocarbons without full payment.",
+    "category": "Representations",
+    "sub_category": "Marketing Contracts",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "hedging",
+      "prepayment",
+      "delivery contracts"
+    ],
+    "tags": [
+      "Marketing"
+    ],
+    "definitions_used": [
+      "Schedule 10.13"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Limits Seller’s post-closing marketing and delivery contract obligations.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.14",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.14",
+    "full_text": "Except as set forth on Schedule 10.14, the Properties are free of preferential purchase rights or other transfer restrictions relating to this transaction.",
+    "category": "Representations",
+    "sub_category": "Transfer Restrictions",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "preferential rights",
+      "transfer restrictions"
+    ],
+    "tags": [
+      "Transfer"
+    ],
+    "definitions_used": [
+      "Schedule 10.14"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirms absence of third party transfer restrictions or preferential purchase rights.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.15",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.15",
+    "full_text": "Besides the Contracts, no material contracts relate to ownership or operation of Properties, and no defaults exist under material terms of Contracts by Seller, SAGO, or Altex.",
+    "category": "Representations",
+    "sub_category": "Contracts Compliance",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "contracts",
+      "defaults"
+    ],
+    "tags": [
+      "Contractual"
+    ],
+    "definitions_used": [
+      "Contracts"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Assures absence of unidentified material contracts or defaults beyond listed Contracts.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.16",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.16",
+    "full_text": "Neither Seller, SAGO, nor Altex has incurred broker’s, finder’s, agent’s or similar fees or commissions related to this Agreement or transactions for which Buyer is responsible.",
+    "category": "Representations",
+    "sub_category": "Brokerage Fees",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "brokerage fees",
+      "commissions"
+    ],
+    "tags": [
+      "Fees"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Protects Buyer from payment obligations for broker or finder fees.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.17",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.17",
+    "full_text": "Except as disclosed on Schedule 10.17, no contracts for sale and marketing hydrocarbons longer than 30 days exist; no contracts with calls or rights to purchase hydrocarbons exist now or to Seller’s knowledge do properties have such contracts.",
+    "category": "Representations",
+    "sub_category": "Hydrocarbon Marketing",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "marketing contracts",
+      "call rights"
+    ],
+    "tags": [
+      "Marketing"
+    ],
+    "definitions_used": [
+      "Schedule 10.17"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Limits long-term or rights-based hydrocarbon marketing contracts affecting Properties.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.18",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.18",
+    "full_text": "Except as disclosed on Schedule 10.18, no production imbalances exist as of Effective Time or Closing attributable to Seller, SAGO, or Altex interests.",
+    "category": "Representations",
+    "sub_category": "Production Balances",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "production imbalance"
+    ],
+    "tags": [
+      "Production"
+    ],
+    "definitions_used": [
+      "Schedule 10.18"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirms proper accounting of production to Parties’ interests.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.19",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.19",
+    "full_text": "The Primary Leases have been maintained in full force and effect and all production proceeds due under these leases have been timely and properly paid.",
+    "category": "Representations",
+    "sub_category": "Lease Maintenance",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "leases",
+      "maintenance",
+      "payments"
+    ],
+    "tags": [
+      "Lease"
+    ],
+    "definitions_used": [
+      "Primary Leases"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures lease rights are current and payments are up to date.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.20",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.2",
+    "full_text": "All taxes owed by Seller, SAGO or Altex based on ownership or production from Properties prior to Effective Time and due as of date have been paid except those being contested in good faith in ordinary course.",
+    "category": "Representations",
+    "sub_category": "Taxes",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "taxes owed",
+      "paid",
+      "contested"
+    ],
+    "tags": [
+      "Tax"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirms payment or good-faith dispute of taxes prior to Effective Time.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.21",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.21",
+    "full_text": "As of Closing, SAGO is owned equally by confidential parties; Altex II will be owned equally upon asset transfer by Altex to Altex II on or before February 28, 2006. No options or agreements create rights to Altex II shares.",
+    "category": "Representations",
+    "sub_category": "Ownership Structure",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "ownership",
+      "shares",
+      "equity"
+    ],
+    "tags": [
+      "Ownership"
+    ],
+    "definitions_used": [
+      "SAGO",
+      "Altex II"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirms ownership arrangements and absence of share rights or option agreements.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.22",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.22",
+    "full_text": "Except as disclosed on Schedule 10.22, no hydrocarbon proceeds attributable to Seller, SAGO, or Altex interests are held in suspense or similar Third-Party accounts.",
+    "category": "Representations",
+    "sub_category": "Suspense Accounts",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "suspense accounts",
+      "hydrocarbon proceeds"
+    ],
+    "tags": [
+      "Financial"
+    ],
+    "definitions_used": [
+      "Schedule 10.22"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Assures transparency and absence of withheld hydrocarbon funds.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.23",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.23",
+    "full_text": "Except as disclosed on Schedule 10.23, Seller, SAGO or Altex have not committed or agreed to capital expenditures on Properties exceeding confidential threshold after Effective Time.",
+    "category": "Representations",
+    "sub_category": "Capital Expenditure",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "capital expenditures commitments"
+    ],
+    "tags": [
+      "Financial"
+    ],
+    "definitions_used": [
+      "Schedule 10.23"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures no large capital commitments threaten expected value or obligations.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.24",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.24",
+    "full_text": "Except for Permitted Encumbrances and Schedule 10.24 agreements, Seller, SAGO or Altex have not agreed to sell, encumber, dispose, or abandon any Properties post-Agreement except as permitted by SPA.",
+    "category": "Representations",
+    "sub_category": "Dispositions & Liens",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "dispositions",
+      "encumbrances",
+      "Liens"
+    ],
+    "tags": [
+      "Title"
+    ],
+    "definitions_used": [
+      "Permitted Encumbrances"
+    ],
+    "related_clauses": [
+      "Schedule 10.24"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Limits dispositions after SPA execution to prevent undisclosed encumbrances or sales.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.25",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.25",
+    "full_text": "None of the Properties are subject to or held by any tax partnership.",
+    "category": "Representations",
+    "sub_category": "Tax Status",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "tax partnership"
+    ],
+    "tags": [
+      "Tax"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Clarifies tax ownership structure—no partnership tax issues exist.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.26",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.26",
+    "full_text": "All material licenses, permits, certificates, orders, approvals, and authorizations relating to ownership and operation of the Properties have been or will be properly obtained prior to Closing.",
+    "category": "Representations",
+    "sub_category": "Permits",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "permits",
+      "licenses",
+      "approvals"
+    ],
+    "tags": [
+      "Compliance"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirms environmental and operational permit compliance.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.27",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.27",
+    "full_text": "To Seller's knowledge, Properties do not contain asbestos, NORM (naturally occurring radioactive materials), or other hazardous substances.",
+    "category": "Representations",
+    "sub_category": "Environmental Condition",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "asbestos",
+      "NORM",
+      "hazardous substances"
+    ],
+    "tags": [
+      "Environmental"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Assures Buyer of absence of certain environmental hazards.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.1",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.1",
+    "full_text": "Separate Property: Seller confirms dealing with his individual separate property; neither present nor former spouse has interest or needs to execute documents related to the Assets or transactions.",
+    "category": "Representations",
+    "sub_category": "Ownership",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "ownership",
+      "separate property"
+    ],
+    "tags": [
+      "Representation"
+    ],
+    "definitions_used": [
+      "Seller"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures no marital or community interests affect ownership or SPA enforceability.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.2",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.2",
+    "full_text": "Authority; Authorization: Seller has full authority to execute the Agreement and perform its terms; Agreement is a valid, binding obligation enforceable against Seller, except as limited by bankruptcy or creditor rights laws.",
+    "category": "Representations",
+    "sub_category": "Authority",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "authority",
+      "execution",
+      "binding obligation"
+    ],
+    "tags": [
+      "Representation"
+    ],
+    "definitions_used": [
+      "Seller"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirms Seller’s legal capacity and enforceability of Agreement.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.3",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.3",
+    "full_text": "No Violations: Execution/delivery of Agreement does not (a) conflict with Seller’s governing documents, (b) violate applicable Laws assuming ministerial governmental consents, or (c) breach or default under Seller’s debt agreements or governmental orders.",
+    "category": "Representations",
+    "sub_category": "Compliance",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "compliance",
+      "no conflict",
+      "no breach"
+    ],
+    "tags": [
+      "Representation"
+    ],
+    "definitions_used": [
+      "Seller"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Assures Buyer that Seller’s execution and performance do not violate key agreements or laws.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.3(a)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.3(a)",
+    "full_text": "Confirms no conflict or required consents under Seller’s partnership or governing documents.",
+    "category": "Representations",
+    "sub_category": "Corporate Governance",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "conflicts",
+      "governing documents"
+    ],
+    "tags": [
+      "Representation"
+    ],
+    "definitions_used": [
+      "Seller"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Specific confirmation for Seller’s governance compliance.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.3(b)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.3(b)",
+    "full_text": "Confirms no violation or required filing/consent under applicable Laws, assuming governmental consents are ministerial and post-closing customary.",
+    "category": "Representations",
+    "sub_category": "Legal & Regulatory",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "legal compliance",
+      "consents"
+    ],
+    "tags": [
+      "Representation"
+    ],
+    "definitions_used": [
+      "Seller"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Legal compliance assurances with respect to governmental approvals.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.3(c)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.3(c)",
+    "full_text": "Execution/delivery does not breach, default, or accelerate performance under Seller’s financial debt or governmental orders.",
+    "category": "Representations",
+    "sub_category": "Debt and Orders",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "breach",
+      "default",
+      "debt agreements"
+    ],
+    "tags": [
+      "Representation"
+    ],
+    "definitions_used": [
+      "Seller"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Protects Buyer against Seller’s financial or legal performance defaults.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.4",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.4",
+    "full_text": "Litigation: No pending or threatened litigation against Seller, SAGO, Altex, or Properties except as disclosed on Schedule 10.4; disclosed matters covered by insurance.",
+    "category": "Representations",
+    "sub_category": "Litigation",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "litigation",
+      "insurance",
+      "disclosures"
+    ],
+    "tags": [
+      "Representation"
+    ],
+    "definitions_used": [
+      "Schedule 10.4"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Disclosure of material litigation risks; insurance coverage confirmation.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.5",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.5",
+    "full_text": "Material Change: No material adverse change in ownership, operation, or value of the Properties since Agreement date except as disclosed on Schedule 10.05.",
+    "category": "Representations",
+    "sub_category": "Material Change",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "material change",
+      "adverse change"
+    ],
+    "tags": [
+      "Representation"
+    ],
+    "definitions_used": [
+      "Schedule 10.05"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures Buyer only acquires property as of agreed condition without unexpected deterioration.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.6",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.6",
+    "full_text": "Bankruptcy: No pending, contemplated, or threatened bankruptcy, reorganization, or receivership proceedings against Seller, SAGO or Altex.",
+    "category": "Representations",
+    "sub_category": "Bankruptcy",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "bankruptcy",
+      "insolvency",
+      "receivership"
+    ],
+    "tags": [
+      "Representation"
+    ],
+    "definitions_used": [
+      "Seller"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirms no insolvency risk to Buyer from Seller or entities related to the Assets.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.7",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.7",
+    "full_text": "Seller, SAGO, and Altex are responsible for obtaining all necessary consents from governmental agencies or third parties needed to consummate the transactions, except where failure would not materially impair consummation.",
+    "category": "Representations",
+    "sub_category": "Consents and Approvals",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "consents",
+      "approvals",
+      "governmental agencies"
+    ],
+    "tags": [
+      "Compliance"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Seller’s obligation to procure required consents for transaction completion.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.8",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.8",
+    "full_text": "Seller, SAGO, and Altex maintain insurance coverage related to the Properties as described on Schedule 10.8, and will maintain such coverage through the Closing Date.",
+    "category": "Representations",
+    "sub_category": "Insurance",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "insurance coverage",
+      "risk management"
+    ],
+    "tags": [
+      "Insurance"
+    ],
+    "definitions_used": [
+      "Schedule 10.8"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirms existence and maintenance of insurance coverage on Properties.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.9",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.9",
+    "full_text": "Seller is the record owner in the appropriate counties of leasehold rights and pooling/unitization interests sufficient to own the Wells per Exhibit “B”. SAGO and/or Altex similarly owns interests in Wells as per Exhibit “B-1”.",
+    "category": "Representations",
+    "sub_category": "Ownership of Wells",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "ownership",
+      "wells record title"
+    ],
+    "tags": [
+      "Ownership"
+    ],
+    "definitions_used": [
+      "Exhibit B",
+      "Exhibit B-1"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Clarifies recorded ownership interests in Wells by Seller, SAGO, and Altex.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.10",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.1",
+    "full_text": "To Seller’s knowledge and except as disclosed in Schedule 10.10, Seller, SAGO, and Altex comply with all laws, regulations, including Environmental Laws, applicable to the Properties.",
+    "category": "Representations",
+    "sub_category": "Legal Compliance",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "compliance",
+      "environmental laws"
+    ],
+    "tags": [
+      "Compliance"
+    ],
+    "definitions_used": [
+      "Environmental Laws"
+    ],
+    "related_clauses": [
+      "Schedule 10.10"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Confirms legal and regulatory compliance by Seller and affiliated entities.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.11",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.11",
+    "full_text": "Except as set forth in Schedule 10.11, no outstanding capital expenditure authorizations exceed a confidential monetary threshold net to Seller, SAGO, or Altex.",
+    "category": "Representations",
+    "sub_category": "Capital Expenditures",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "capital expenditures",
+      "authorizations"
+    ],
+    "tags": [
+      "Financial"
+    ],
+    "definitions_used": [
+      "Schedule 10.11"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Seller represents controls on significant capital expenditures.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.12",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.12",
+    "full_text": "Surface Rights relating to the Properties are maintained in full force and effect; no unresolved disputes or breaches exist with respect to any Contracts.",
+    "category": "Representations",
+    "sub_category": "Property Status",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "surface rights",
+      "maintenance",
+      "contracts"
+    ],
+    "tags": [
+      "Property Status"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirms maintenance of surface rights and contractual compliance.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.13",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.13",
+    "full_text": "Except as disclosed on Schedule 10.13, neither Seller, SAGO, nor Altex is obligated beyond Closing by hedging/prepayment arrangements or delivery contracts for hydrocarbons without full payment.",
+    "category": "Representations",
+    "sub_category": "Marketing Contracts",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "hedging",
+      "prepayment",
+      "delivery contracts"
+    ],
+    "tags": [
+      "Marketing"
+    ],
+    "definitions_used": [
+      "Schedule 10.13"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Limits Seller’s post-closing marketing and delivery contract obligations.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.14",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.14",
+    "full_text": "Except as set forth on Schedule 10.14, the Properties are free of preferential purchase rights or other transfer restrictions relating to this transaction.",
+    "category": "Representations",
+    "sub_category": "Transfer Restrictions",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "preferential rights",
+      "transfer restrictions"
+    ],
+    "tags": [
+      "Transfer"
+    ],
+    "definitions_used": [
+      "Schedule 10.14"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirms absence of third party transfer restrictions or preferential purchase rights.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.15",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.15",
+    "full_text": "Besides the Contracts, no material contracts relate to ownership or operation of Properties, and no defaults exist under material terms of Contracts by Seller, SAGO, or Altex.",
+    "category": "Representations",
+    "sub_category": "Contracts Compliance",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "contracts",
+      "defaults"
+    ],
+    "tags": [
+      "Contractual"
+    ],
+    "definitions_used": [
+      "Contracts"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Assures absence of unidentified material contracts or defaults beyond listed Contracts.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.16",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.16",
+    "full_text": "Neither Seller, SAGO, nor Altex has incurred broker’s, finder’s, agent’s or similar fees or commissions related to this Agreement or transactions for which Buyer is responsible.",
+    "category": "Representations",
+    "sub_category": "Brokerage Fees",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "brokerage fees",
+      "commissions"
+    ],
+    "tags": [
+      "Fees"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Protects Buyer from payment obligations for broker or finder fees.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.17",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.17",
+    "full_text": "Except as disclosed on Schedule 10.17, no contracts for sale and marketing hydrocarbons longer than 30 days exist; no contracts with calls or rights to purchase hydrocarbons exist now or to Seller’s knowledge do properties have such contracts.",
+    "category": "Representations",
+    "sub_category": "Hydrocarbon Marketing",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "marketing contracts",
+      "call rights"
+    ],
+    "tags": [
+      "Marketing"
+    ],
+    "definitions_used": [
+      "Schedule 10.17"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Limits long-term or rights-based hydrocarbon marketing contracts affecting Properties.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.18",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.18",
+    "full_text": "Except as disclosed on Schedule 10.18, no production imbalances exist as of Effective Time or Closing attributable to Seller, SAGO, or Altex interests.",
+    "category": "Representations",
+    "sub_category": "Production Balances",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "production imbalance"
+    ],
+    "tags": [
+      "Production"
+    ],
+    "definitions_used": [
+      "Schedule 10.18"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirms proper accounting of production to Parties’ interests.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.19",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.19",
+    "full_text": "The Primary Leases have been maintained in full force and effect and all production proceeds due under these leases have been timely and properly paid.",
+    "category": "Representations",
+    "sub_category": "Lease Maintenance",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "leases",
+      "maintenance",
+      "payments"
+    ],
+    "tags": [
+      "Lease"
+    ],
+    "definitions_used": [
+      "Primary Leases"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures lease rights are current and payments are up to date.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.20",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.2",
+    "full_text": "All taxes owed by Seller, SAGO or Altex based on ownership or production from Properties prior to Effective Time and due as of date have been paid except those being contested in good faith in ordinary course.",
+    "category": "Representations",
+    "sub_category": "Taxes",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "taxes owed",
+      "paid",
+      "contested"
+    ],
+    "tags": [
+      "Tax"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirms payment or good-faith dispute of taxes prior to Effective Time.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.21",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.21",
+    "full_text": "As of Closing, SAGO is owned equally by confidential parties; Altex II will be owned equally upon asset transfer by Altex to Altex II on or before February 28, 2006. No options or agreements create rights to Altex II shares.",
+    "category": "Representations",
+    "sub_category": "Ownership Structure",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "ownership",
+      "shares",
+      "equity"
+    ],
+    "tags": [
+      "Ownership"
+    ],
+    "definitions_used": [
+      "SAGO",
+      "Altex II"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirms ownership arrangements and absence of share rights or option agreements.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.22",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.22",
+    "full_text": "Except as disclosed on Schedule 10.22, no hydrocarbon proceeds attributable to Seller, SAGO, or Altex interests are held in suspense or similar Third-Party accounts.",
+    "category": "Representations",
+    "sub_category": "Suspense Accounts",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "suspense accounts",
+      "hydrocarbon proceeds"
+    ],
+    "tags": [
+      "Financial"
+    ],
+    "definitions_used": [
+      "Schedule 10.22"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Assures transparency and absence of withheld hydrocarbon funds.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.23",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.23",
+    "full_text": "Except as disclosed on Schedule 10.23, Seller, SAGO or Altex have not committed or agreed to capital expenditures on Properties exceeding confidential threshold after Effective Time.",
+    "category": "Representations",
+    "sub_category": "Capital Expenditure",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "capital expenditures commitments"
+    ],
+    "tags": [
+      "Financial"
+    ],
+    "definitions_used": [
+      "Schedule 10.23"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures no large capital commitments threaten expected value or obligations.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.24",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.24",
+    "full_text": "Except for Permitted Encumbrances and Schedule 10.24 agreements, Seller, SAGO or Altex have not agreed to sell, encumber, dispose, or abandon any Properties post-Agreement except as permitted by SPA.",
+    "category": "Representations",
+    "sub_category": "Dispositions & Liens",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "dispositions",
+      "encumbrances",
+      "Liens"
+    ],
+    "tags": [
+      "Title"
+    ],
+    "definitions_used": [
+      "Permitted Encumbrances"
+    ],
+    "related_clauses": [
+      "Schedule 10.24"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Limits dispositions after SPA execution to prevent undisclosed encumbrances or sales.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.25",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.25",
+    "full_text": "None of the Properties are subject to or held by any tax partnership.",
+    "category": "Representations",
+    "sub_category": "Tax Status",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "tax partnership"
+    ],
+    "tags": [
+      "Tax"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Clarifies tax ownership structure—no partnership tax issues exist.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.26",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.26",
+    "full_text": "All material licenses, permits, certificates, orders, approvals, and authorizations relating to ownership and operation of the Properties have been or will be properly obtained prior to Closing.",
+    "category": "Representations",
+    "sub_category": "Permits",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "permits",
+      "licenses",
+      "approvals"
+    ],
+    "tags": [
+      "Compliance"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirms environmental and operational permit compliance.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "PSA-Art10-10.27",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "10",
+    "clause": "10.27",
+    "full_text": "To Seller's knowledge, Properties do not contain asbestos, NORM (naturally occurring radioactive materials), or other hazardous substances.",
+    "category": "Representations",
+    "sub_category": "Environmental Condition",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "asbestos",
+      "NORM",
+      "hazardous substances"
+    ],
+    "tags": [
+      "Environmental"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Assures Buyer of absence of certain environmental hazards.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Representations"
+  },
+  {
+    "clause_id": "SPA1010.1",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "10",
+    "clause": "10.1",
+    "full_text": "10.1\nNotices\nAll notices, demands and other communication arising out of or relating to this Agreement are to be in writing in the English language and sent byfirst class mail or\ne-mail\nto the relevant Party at the following address or\ne-mail\nor at such other address, or\ne-mail\nwhich has been provided in accordance with this Section 10.1. Notices and other communication will be deemed to have been received by the relevant Party (a) on the third(3rd) Business Day after the day of mailing if sent by first class mail; or (b) on the day of transmission if sent by\ne-mail,\nprovided that no notice ofunsuccessful transmission has been obtained.\nIf to Buyer:\nAddress:\n10 Brick Street\nLondon W1J 7HQ,United Kingdom\nEmail:\nmichael.cohen@playtika.com and ashranj@playtika.com\nAttention:\nGeneral Counsel\nwith a copy (which does not constitute a notice) to:\nPlaytika UK – House of Fun Limited\nAddress:\n660 Newport Center Dr, Suite 720\nNewport Beach, CA 92660\nAttention:\nGeneral Counsel\nwith a copy (which does not constitute a notice) to:\nDottir Attorneys Ltd.\nAddress:\nPohjoisesplanadi 35 Aa\n00100 Helsinki, Finland\nEmail:\nkyosti.siltala@dottirlaw.com\nAttention:\nKyösti Siltala\nIf to Sellers:\nThe Sellers’Representative\nAddress:\nc/o Reworks Oy\nRuneberginkatu 5\n00100 Helsinki, Finland\nEmail:\nilkka@reworksgames.com\nwith a copy (which does not constitute a notice) to:\nAvance AttorneysLtd\nAddress:\nMannerheimintie 20 A\n00100 Helsinki, Finland\nEmail:\nilkka.perheentupa@avance.com\nAttention:\nIlkka Perheentupa",
+    "category": "Notices",
+    "sub_category": "Notices and Communication",
+    "jurisdiction": "General",
+    "keywords": "Notices, email, mail, addresses, Parties, General Counsel, Sellersâ€™ Representative",
+    "tags": "Parties",
+    "definitions_used": "10.1(c) (implied copy addresses)",
+    "related_clauses": "No",
+    "cross_refs_inline": "Sets procedures for giving notices and required format/contact details",
+    "notes": "2",
+    "hierarchy_depth": "Notices",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA1010.2 (a)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "10",
+    "clause": "10.2 (a)",
+    "full_text": "10.2\nSellers’ Representative\n(a)\nEach Seller hereby appoints Ilkka Teppo (the\nSellers’ Representative)\nas his or its attorney and agent, with power on his or its behalf totake any action required, permitted or, in the absolute discretion of the Sellers’ Representative, desirable or expedient pursuant to or inconnection with this Agreement, including power to:\n(i)\ngive any consent, direction or notice to be given by Sellers under or in connection with this Agreement;\n(ii)\nagree and approve any amendments to this Agreement and to sign, execute, and deliver any such amendment;\n(iii)\nreceive all demands, notices or other communications directed to Sellers under or in connection with this Agreement;\n(iv)\nrepresent Sellers in any arbitration proceedings relating to this Agreement with respect to nominating arbitrator(s) for appointment;and\n(v)\nagree any amounts due to or from Sellers under this Agreement.",
+    "category": "Agency/Representation",
+    "sub_category": "Sellersâ€™ Representative",
+    "jurisdiction": "General",
+    "keywords": "Sellers' Representative, appointment, actions, consents, amendments, arbitration, authority",
+    "tags": "Sellers' Representative",
+    "definitions_used": "10.2(b), 10.2(c)",
+    "related_clauses": "No",
+    "cross_refs_inline": "Sellers appoint a representative as attorney/agent, granting powers to act, consent, amend, receive notices, arbitrate, and manage payment issues.",
+    "notes": "3",
+    "hierarchy_depth": "Sellersâ€™ Representative",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA1010.2 (b)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "10",
+    "clause": "10.2 (b)",
+    "full_text": "(b)\nIn the event of the death or incapacity of the Sellers’ Representative, Sellers shall within 30 days thereafter by written notice to Buyerappoint a Seller as his successor who shall agree in writing to accept such appointment in accordance with the terms of this Agreement",
+    "category": "Agency/Representation",
+    "sub_category": "Sellersâ€™ Rep Succession",
+    "jurisdiction": "General",
+    "keywords": "Sellers' Rep, death, incapacity, successor, appointment, written notice",
+    "tags": "",
+    "definitions_used": "10.2(a), 10.2(c)",
+    "related_clauses": "No",
+    "cross_refs_inline": "Provides for appointment of a successor Sellersâ€™ Representative in event of death/incapacity, with written notice to Buyer and acceptance required.",
+    "notes": "3",
+    "hierarchy_depth": "Sellersâ€™ Representative",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA1010.2 (c)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "10",
+    "clause": "10.2 (c)",
+    "full_text": "(c)\nSellers agree that the Sellers’ Representative shall not be liable for any act done or omitted as representative for Sellers while acting ingood faith and in the exercise of reasonable judgment, and any act done or omitted pursuant to the advice of counsel shall be conclusiveevidence of such good faith. In the event that the Sellers’ Representative becomes liable to indemnify or compensate any third party forany actions that the Sellers’ Representative takes in his role as the Sellers’ Representative on behalf of Sellers, including without limitationpursuant to the Payment Administration Agreement to be entered into with the Paying Agent or the Escrow Agreement to be entered intowith Buyer and the Escrow Agent, then all other Sellers (other than the Sellers’ Representative) shall indemnify and hold harmless theSellers’ Representative for their share of any such indemnification or compensation pro rata based on the Closing Purchase Price actuallyreceived by such Sellers.",
+    "category": "Agency/Representation",
+    "sub_category": "Sellersâ€™ Rep Liability & Indemnity",
+    "jurisdiction": "General",
+    "keywords": "Sellers' Rep, good faith, liability, indemnity, compensation, third party, advice of counsel",
+    "tags": "Sellers' Representative",
+    "definitions_used": "10.2(a), 10.2(b)",
+    "related_clauses": "No",
+    "cross_refs_inline": "Limits liability of Sellersâ€™ Rep for good faith actions, indemnifies Rep for acts done as representative, and requires Sellers to share in indemnities.",
+    "notes": "3",
+    "hierarchy_depth": "Sellersâ€™ Representative",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA1010.3",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "10",
+    "clause": "10.3",
+    "full_text": "10.3\nSchedules Incorporated\nEach Schedule to which reference is made herein and which is attached hereto will be deemed incorporated in this Agreement by such reference",
+    "category": "Incorporation",
+    "sub_category": "Schedules",
+    "jurisdiction": "General",
+    "keywords": "Schedules, incorporated, reference",
+    "tags": "",
+    "definitions_used": "",
+    "related_clauses": "No",
+    "cross_refs_inline": "Schedules attached to the Agreement are incorporated by reference",
+    "notes": "2",
+    "hierarchy_depth": "Schedules Incorporated",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA1010.4",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "10",
+    "clause": "10.4",
+    "full_text": "10.4\nEntire Agreement\nThis Agreement represents the entire understanding and agreement between the Parties with respect to its subject matter and supersedes all prioragreements, understandings, negotiations and communications relating to such subject matter unless otherwise specifically stated in thisAgreement. No Party is liable to any other Party or to any third party for any promise, representation, warranty, covenant, provision or practice except as specifically stated in this Agreement",
+    "category": "Entire Agreement",
+    "sub_category": "Integration Clause",
+    "jurisdiction": "General",
+    "keywords": "Entire agreement, supersedes prior agreements",
+    "tags": "",
+    "definitions_used": "",
+    "related_clauses": "No",
+    "cross_refs_inline": "Agreement governs entire understanding between Parties over subject matter",
+    "notes": "2",
+    "hierarchy_depth": "Entire Agreement",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA1010.5 (a)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "10",
+    "clause": "10.5 (a)",
+    "full_text": "10.5\nInterpretation\n(a)\nThe fact that a Party has drafted or participated in drafting this Agreement or any provisions hereof does not in any way affect theinterpretation of this Agreement to the disadvantage of such Party.",
+    "category": "Interpretation",
+    "sub_category": "Drafting Neutrality",
+    "jurisdiction": "General",
+    "keywords": "Drafting, interpretation, party, disadvantage",
+    "tags": "",
+    "definitions_used": "",
+    "related_clauses": "No",
+    "cross_refs_inline": "States that a party's involvement in drafting does not influence interpretation against them",
+    "notes": "3",
+    "hierarchy_depth": "Interpretation",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA1010.5 (b)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "10",
+    "clause": "10.5 (b)",
+    "full_text": "(b)\nThe headings and the table of contents of this Agreement are for convenience of reference only and do not in any way limit or affect themeaning or interpretation of the provisions of this Agreement.",
+    "category": "Interpretation",
+    "sub_category": "Headings/References",
+    "jurisdiction": "General",
+    "keywords": "Headings, table of contents, reference, interpretation",
+    "tags": "",
+    "definitions_used": "",
+    "related_clauses": "No",
+    "cross_refs_inline": "Declares headings and table of contents are for convenience and not for interpretive effect",
+    "notes": "3",
+    "hierarchy_depth": "Interpretation",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA1010.6 (a)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "10",
+    "clause": "10.6 (a)",
+    "full_text": "10.6\nAmendments and Waivers\n(a)\nAny amendment to or waiver of this Agreement is to be made in writing and will have no effect before signed by the duly authorizedrepresentatives of all Parties or, in the case of a waiver, by the Party waiving compliance with this Agreement",
+    "category": "Amendments & Waivers",
+    "sub_category": "Written Amendment",
+    "jurisdiction": "General",
+    "keywords": "Amendment, waiver, writing, authorization, signature",
+    "tags": "",
+    "definitions_used": "",
+    "related_clauses": "No",
+    "cross_refs_inline": "Requires all amendments or waivers to be in writing, signed by authorized representatives",
+    "notes": "3",
+    "hierarchy_depth": "Amendments and Waivers",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA1010.6 (b)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "10",
+    "clause": "10.6 (b)",
+    "full_text": "(b)\nFailure by any Party at any time to require performance of any provisions of this Agreement does not in any manner affect its right toenforce the same, and the waiver by any Party of any breach of any provision of this Agreement is not to be construed to be a waiver bysuch Party of any succeeding breach of such provision or waiver by such Party of any breach of any other provision hereof.",
+    "category": "Amendments & Waivers",
+    "sub_category": "Non-Waiver of Rights",
+    "jurisdiction": "General",
+    "keywords": "Waiver, enforcement, breach, future breaches",
+    "tags": "",
+    "definitions_used": "",
+    "related_clauses": "No",
+    "cross_refs_inline": "Failure to enforce or waiver of any breach does not constitute waiver of subsequent or other breaches",
+    "notes": "3",
+    "hierarchy_depth": "Amendments and Waivers",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA1010.7",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "10",
+    "clause": "10.7",
+    "full_text": "10.7\nSeverability\nIf any provision of this Agreement is declared to be invalid or unenforceable, the remaining provisions of this Agreement are not affected therebybut remain in full force and effect and binding upon the Parties. Without prejudice to the aforesaid, the Parties shall attempt through negotiationsin good faith to replace the invalid or unenforceable provision with a provision closest to the mutually intended meaning of such provision and thespirit of this Agreement. The failure of the Parties to reach an agreement on a replacement provision does not affect the validity of the remainingpart of this Agreement.",
+    "category": "Severability",
+    "sub_category": "Severability",
+    "jurisdiction": "General",
+    "keywords": "Severability, invalid provision, negotiation",
+    "tags": "",
+    "definitions_used": "",
+    "related_clauses": "No",
+    "cross_refs_inline": "Invalid provisions do not affect rest of Agreement; parties to negotiate replacement if possible",
+    "notes": "2",
+    "hierarchy_depth": "Severability",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA1010.8",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "10",
+    "clause": "10.8",
+    "full_text": "10.8\nAssignment\nThis Agreement and the rights and obligations hereunder are binding upon and inure to the benefit of the Parties and their respective legalsuccessors, and are not assignable by any Party without the other Parties’ prior consent in writing. Notwithstanding the aforementioned, Buyershall have the right to assign this Agreement and its rights and obligations hereunder to any Affiliate of Buyer without the consent of the otherParties; provided that such assignment shall not release Buyer from any of its obligations hereunder.",
+    "category": "Assignment",
+    "sub_category": "Assignment Rights",
+    "jurisdiction": "General",
+    "keywords": "Assignment, affiliates, consent, legal successors",
+    "tags": "Affiliates",
+    "definitions_used": "",
+    "related_clauses": "No",
+    "cross_refs_inline": "Agreement binding on successors; assignments require consent except Buyerâ€™s assignment to Affiliate",
+    "notes": "2",
+    "hierarchy_depth": "Assignment",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA1010.9",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "10",
+    "clause": "10.9",
+    "full_text": "10.9\nExpenses\nExcept as provided in Section 10.10, each Party shall pay its own costs and expenses in connection with the negotiation, preparation andperformance of this Agreement",
+    "category": "Expenses",
+    "sub_category": "Costs & Expenses",
+    "jurisdiction": "General",
+    "keywords": "Expenses, costs",
+    "tags": "",
+    "definitions_used": "",
+    "related_clauses": "No",
+    "cross_refs_inline": "Each Party pays its own expenses connected to Agreement",
+    "notes": "2",
+    "hierarchy_depth": "Expenses",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA1010.10 (a)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "10",
+    "clause": "10.10 (a)",
+    "full_text": "10.10\nTaxes\n(a)\nBuyer is liable to pay all transfer or similar Taxes (for clarity, excluding any Taxes on income of the Sellers) levied in connection with thetransactions contemplated under this Agreement, provided, however that any Finnish transfer tax (in Finnish varainsiirtovero\n) levied on the part of the Closing Purchase Price resulting from the Company’s Net Debt (Closing) being lower thannegative USD 2,000,000 (thus reflecting a net cash position of more than USD 2,000,000) shall be divided equally between Buyer on theone hand and Sellers on the other hand. Buyer is liable for filing all necessary Tax returns, forms and similar with the appropriateauthorities",
+    "category": "Taxes",
+    "sub_category": "Tax Liability",
+    "jurisdiction": "General",
+    "keywords": "Transfer tax, Finnish transfer tax, net debt, buyer liability, tax returns, filing, purchase price",
+    "tags": "Transfer tax, Finnish transfer tax",
+    "definitions_used": "",
+    "related_clauses": "No",
+    "cross_refs_inline": "Buyer pays all transfer/similar taxes (excluding sellersâ€™ income tax), split Finnish transfer tax on excess net cash, buyer files all returns",
+    "notes": "3",
+    "hierarchy_depth": "Taxes",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA1010.10 (b)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "10",
+    "clause": "10.10 (b)",
+    "full_text": "(b)\nAfter the Closing, except as required under the applicable Laws, Buyer shall have the option, but not the obligation to make or file anelection under Section 338(g) of the US Tax Code (and any corresponding elections under state or local tax law) with respect to theCompany; provided that such election may not impair or diminish any part of the Subsequent Closing Purchase Price hereunder",
+    "category": "Taxes",
+    "sub_category": "Tax Election",
+    "jurisdiction": "General",
+    "keywords": "Section 338(g), US Tax Code, post-closing, subsequent purchase price, tax election option",
+    "tags": "Section 338(g) election",
+    "definitions_used": "",
+    "related_clauses": "No",
+    "cross_refs_inline": "Buyer may elect Section 338(g) US Tax Code treatment post-closing, but cannot reduce subsequent closing purchase price",
+    "notes": "3",
+    "hierarchy_depth": "Taxes",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA1010.11",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "10",
+    "clause": "10.11",
+    "full_text": "10.11\nGoverning Law\nThis Agreement is governed by and construed in accordance with the Laws of Finland, excluding the application of its conflict of law rules andthe Finnish Sale of Goods Act (355/1987, as amended)",
+    "category": "Governing Law",
+    "sub_category": "Governing Law",
+    "jurisdiction": "Finland",
+    "keywords": "Governing Law, Finland, exclusion of conflict rules, Sale of Goods Act",
+    "tags": "",
+    "definitions_used": "",
+    "related_clauses": "No",
+    "cross_refs_inline": "Agreement governed by Finnish law excluding conflict of laws and Sale of Goods Act",
+    "notes": "2",
+    "hierarchy_depth": "Governing Law",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA1010.12 (a)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "10",
+    "clause": "10.12 (a)",
+    "full_text": "10.12\nArbitration\n(a)\nAny dispute, controversy or claim arising out of or relating to this Agreement or the transactions contemplated herein, or the breach,termination or validity thereof shall be finally settled by arbitration in accordance with the Arbitration Rules of the Finland Chamber ofCommerce.",
+    "category": "Arbitration",
+    "sub_category": "Dispute Resolution",
+    "jurisdiction": "Finland",
+    "keywords": "Arbitration, dispute resolution, final settlement, Finland Chamber of Commerce, breach, validity",
+    "tags": "Arbitration Rules",
+    "definitions_used": "",
+    "related_clauses": "No",
+    "cross_refs_inline": "Requires final resolution of disputes arising from the Agreement or related transactions by arbitration under Finland Chamber of Commerce rules",
+    "notes": "3",
+    "hierarchy_depth": "Arbitration",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA1010.12 (b)",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "10",
+    "clause": "10.12 (b)",
+    "full_text": "(b)\nThe number of arbitrators shall be three (3). The seat of arbitration shall be Helsinki, and the language of arbitration shall be English, butevidence may be submitted and witnesses heard in the Finnish language",
+    "category": "Arbitration",
+    "sub_category": "Dispute Resolution",
+    "jurisdiction": "Finland",
+    "keywords": "Number of arbitrators, seat of arbitration, Helsinki, language of arbitration, English, Finnish",
+    "tags": "",
+    "definitions_used": "",
+    "related_clauses": "No",
+    "cross_refs_inline": "Specifies arbitration procedure details: three arbitrators, seat in Helsinki, English language with Finnish allowed for evidence and witnesses",
+    "notes": "3",
+    "hierarchy_depth": "Arbitration",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA1010.13",
+    "spa_source": "12PLAYTIKA UK-HOUSE OF FUN LIMI",
+    "article": "10",
+    "clause": "10.13",
+    "full_text": "10.13\nCounterparts of Agreement\nThis Agreements may be executed and delivered in any number of counterparts whether by original signature or by electronic means, each ofwhich shall be an original but all of which taken together shall constitute one and the same instrument",
+    "category": "Execution",
+    "sub_category": "Counterparts",
+    "jurisdiction": "General",
+    "keywords": "Counterparts, electronic signature",
+    "tags": "",
+    "definitions_used": "",
+    "related_clauses": "No",
+    "cross_refs_inline": "Agreement may be signed in counterparts and by electronic means",
+    "notes": "2",
+    "hierarchy_depth": "Counterparts of Agreement",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "SPA1010.1",
+    "spa_source": "18Celcuity Inc",
+    "article": "10",
+    "clause": "10.1",
+    "full_text": "10.\nMiscellaneous\n.\n10.1.\nSuccessors and Assigns\n. This Agreement may not be assigned by an Investor party hereto without the priorwritten consent of the Company or by the Company without the prior written consent of all of the Investors, as applicable;\nprovided\n,\nhowever,\nthat an Investor may assign its rights and delegate its duties hereunder in whole or in part to an Affiliate withoutthe prior written consent of the Company, provided such assignee agrees in writing to be bound by the provisions hereof that applyto Investors. The provisions of this Agreement shall inure to the benefit of and be binding upon the respective permitted successorsand assigns of the parties. Without limiting the generality of the foregoing, in the event that the Company is a party to a merger,consolidation, share exchange or similar business combination transaction in which the Common Stock is converted into the equitysecurities of another Person, from and after the effective time of such transaction, such Person shall, by virtue of such transaction,be deemed to have assumed the obligations of the Company hereunder, the term “\nCompany\n” shall be deemed to refer to suchPerson and the term “\nCommon Shares\n,” “\nPreferred Shares\n,” “\nConversion Shares\n,” “\nWarrants\n” and/or “\nWarrant Shares\n” shall bedeemed to refer to the securities received by the Investors in exchange therefor in connection with such transaction. Nothing in thisAgreement, express or implied, is intended to confer upon any party other than the parties hereto or their respective permittedsuccessors and assigns any rights, remedies, obligations, or liabilities under or by reason of this Agreement, except as expresslyprovided in this Agreement.",
+    "category": "Miscellaneous",
+    "sub_category": "Successors and Assigns",
+    "jurisdiction": "General",
+    "keywords": "Assignment, consent, Affiliates, successors, merger, consolidation, assumption of obligations",
+    "tags": "Assignment, Successors",
+    "definitions_used": "",
+    "related_clauses": "",
+    "cross_refs_inline": "Yes",
+    "notes": "Restricts assignment of rights and duties; permits assignment to Affiliates with consent; binds successors in merger events",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA1010.2",
+    "spa_source": "18Celcuity Inc",
+    "article": "10",
+    "clause": "10.2",
+    "full_text": "10.2.\nCounterparts\n. This Agreement may be executed in one or more counterparts, each of which shall be deemedan original, but all of which together shall constitute one and the same instrument. Counterparts may be delivered via electronicmail (including pdf or any electronic signature complying with the U.S. ESIGN Act of 2000, e.g., www.docusign.com) or othertransmission method and any counterpart so delivered shall be deemed to have been duly and validly delivered and be valid andeffective for all purposes.",
+    "category": "Miscellaneous",
+    "sub_category": "Counterparts",
+    "jurisdiction": "General",
+    "keywords": "Counterparts, execution, electronic signatures, delivery",
+    "tags": "Execution, Formality",
+    "definitions_used": "",
+    "related_clauses": "",
+    "cross_refs_inline": "Yes",
+    "notes": "Permits electronic and multiple counterparts execution, all constituting one agreement",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA1010.3",
+    "spa_source": "18Celcuity Inc",
+    "article": "10",
+    "clause": "10.3",
+    "full_text": "10.3.\nTitles and Subtitles\n. The titles and subtitles used in this Agreement are used for convenience only and arenot to be considered in construing or interpreting this Agreement.",
+    "category": "Miscellaneous",
+    "sub_category": "Titles and Subtitles",
+    "jurisdiction": "General",
+    "keywords": "Titles, subtitles, interpretation",
+    "tags": "Interpretation",
+    "definitions_used": "",
+    "related_clauses": "",
+    "cross_refs_inline": "Yes",
+    "notes": "Titles and subtitles are for convenience and not to affect contract interpretation",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA1010.4",
+    "spa_source": "18Celcuity Inc",
+    "article": "10",
+    "clause": "10.4",
+    "full_text": "10.4.\nNotices\n. All notices and other communications under this Agreement must be in writing and are deemedduly delivered when (a) delivered if delivered personally or by nationally recognized overnight courier service (costs prepaid), (b)sent, if sent by electronic mail during normal business hours of the recipient, and if not sent during normal business hours, then onthe first Business Day following such transmission or (c) received or rejected by the addressee, if sent by United States of Americacertified or registered mail, return receipt requested; in each case to the following addresses, facsimile numbers or e-mail addressesand marked to the attention of the individual (by name or title) designated below (or to such other address, facsimile number, e-mail address or individual as a party may designate by notice to the other parties):\nIf to the Company:\nCelcuity Inc.\n16305 36th Avenue North, Suite 100\nMinneapolis, MN 55446\nAttention: Brian F. Sullivan and Vicky Hahne\nE-mail:\nbsullivan@celcuity.com\n;\nvhahne@celcuity.com\nWith a copy (which will not constitute notice) to:\nFredrikson & Byron, P.A.\n200 South Sixth Street, Suite 4000\nMinneapolis, MN 55402\nFacsimile: (612) 492-7077\nAttention: Eric O. Madson\nE-mail:\nemadson@fredlaw.com\nIf to the Investors:\nto the addresses set forth on the signature pages hereto.",
+    "category": "Miscellaneous",
+    "sub_category": "Notices",
+    "jurisdiction": "General",
+    "keywords": "Notices, delivery methods, addresses, electronic mail, couriers, certified mail",
+    "tags": "Notice Provisions",
+    "definitions_used": "",
+    "related_clauses": "",
+    "cross_refs_inline": "Yes",
+    "notes": "Specifies methods and addresses for delivery of notices under Agreement",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA1010.5",
+    "spa_source": "18Celcuity Inc",
+    "article": "10",
+    "clause": "10.5",
+    "full_text": "10.5.\nExpenses\n. Other than as set forth in Section 8.11, the parties hereto shall pay their own costs and expensesin connection herewith, regardless of whether the transactions contemplated hereby are consummated; it being understood that eachof the Company and each Investor has relied on the advice of its own respective counsel.",
+    "category": "Miscellaneous",
+    "sub_category": "Expenses",
+    "jurisdiction": "General",
+    "keywords": "Expenses, costs, counsel, transaction",
+    "tags": "Expenses",
+    "definitions_used": "",
+    "related_clauses": "",
+    "cross_refs_inline": "Yes",
+    "notes": "Parties bear their own costs and expenses related to transaction except as otherwise set forth (e.g., placement agent fees)",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA1010.6",
+    "spa_source": "18Celcuity Inc",
+    "article": "10",
+    "clause": "10.6",
+    "full_text": "10.6.\nAmendments and Waivers\n. Any term of this Agreement may be amended and the observance of any term ofthis Agreement may be waived (either generally or in a particular instance and either retroactively or prospectively), only with thewritten consent of the Company and (a) prior to the Closing, Investors that agreed to purchase a majority in interest of theSecurities to be issued and sold pursuant to this Agreement, based on the initial Subscription Amounts, and (b) following theClosing, the Required Investors. Notwithstanding the foregoing, this Agreement may not be amended and the observance of anyterm of this Agreement may not be waived with respect to any Investor without the written consent of such Investor unless suchamendment or waiver applies to all Investors in the same fashion. Any amendment or waiver effected in accordance with thisparagraph shall be binding upon (i) prior to Closing, each Investor and (ii) following the Closing, each holder of any CommonShares, Preferred Shares, Conversion Shares, Warrants or Warrant Shares purchased under this Agreement at the time outstanding,and in each case, each future holder of all such Common Shares, Preferred Shares, Conversion Shares, Warrants or Warrant Sharesand the Company. For the avoidance of doubt, any provision herein requiring the calculation of the number of Securities as of anydate, or the computation of a percentage of Securities, shall be deemed to refer to (x) the number of Common Shares, PreferredShares, Conversion Shares and Warrant Shares constituting Securities as of such date, including Warrant Shares issued or issuableupon exercise of Warrants constituting Securities, without regard to any limitation on the exercise of the Warrants, and (y) in thecase of Preferred Shares and Preferred Warrant Shares, to the number of Conversion Shares into which the Preferred WarrantShares may be converted.",
+    "category": "Miscellaneous",
+    "sub_category": "Amendments and Waivers",
+    "jurisdiction": "General",
+    "keywords": "Amendments, waivers, consent, majority Investors, Required Investors, written consent",
+    "tags": "Amendment, Waiver",
+    "definitions_used": "",
+    "related_clauses": "",
+    "cross_refs_inline": "Yes",
+    "notes": "Agreement amendments/waivers require consents as stipulated; amendments affecting individual Investors require their consent",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA1010.7",
+    "spa_source": "18Celcuity Inc",
+    "article": "10",
+    "clause": "10.7",
+    "full_text": "10.7.\nPublicity\n. Except as set forth below, no public release or announcement concerning the transactionscontemplated hereby shall be issued by the Company or any of the Investors without the prior written consent of the Company (inthe case of a release or announcement by the Investors) or the Required Investors (in the case of a release or announcement by theCompany) (which consents shall not be unreasonably withheld or delayed), except as such release or announcement may berequired by law or the applicable rules or regulations of any securities exchange or securities market. Notwithstanding theforegoing, each Investor may identify the Company and the value of such Investor’s security holdings in the Company inaccordance with applicable investment reporting and disclosure regulations or internal policies without prior notice to or consentfrom the Company (including, for the avoidance of doubt, filings pursuant to Sections 13 and 16 of the 1934 Act). By 9:00 A.M.(New York City time) on the Trading Day immediately following the date of this Agreement, the Company shall issue a pressrelease disclosing all material terms of transactions contemplated by this Agreement (the “\nPress Release\n”). No later than 5:30 p.m.(New York City time) on the fourth Business Day following the date of this Agreement, the Company will file a Current Report onForm 8-K attaching the press release described in the foregoing sentence as well as copies of the Transaction Documents.",
+    "category": "Miscellaneous",
+    "sub_category": "Publicity",
+    "jurisdiction": "General",
+    "keywords": "Public releases, announcements, consent, press release, Form 8-K, securities exchange rules",
+    "tags": "Public Relations",
+    "definitions_used": "",
+    "related_clauses": "",
+    "cross_refs_inline": "Yes",
+    "notes": "Regulates public disclosure of transaction terms requiring consent except as legally required or for required regulatory filings",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA1010.8",
+    "spa_source": "18Celcuity Inc",
+    "article": "10",
+    "clause": "10.8",
+    "full_text": "10.8.\nThird-Party Beneficiaries\n. Each of the Company and each Investor acknowledges and agrees that thePlacement Agent is a third-party beneficiary of the representations and warranties contained in Sections 4 and 5, respectively. Theparties further agree that the Placement Agent may rely on or, if the Placement Agent so requests, be specifically named as anaddressee of, the legal opinions to be delivered pursuant to this Agreement.",
+    "category": "Miscellaneous",
+    "sub_category": "Third-Party Beneficiaries",
+    "jurisdiction": "General",
+    "keywords": "Third-party beneficiary, Placement Agent, representations, legal opinions",
+    "tags": "Third Party Rights",
+    "definitions_used": "",
+    "related_clauses": "Sections 4 and 5",
+    "cross_refs_inline": "Yes",
+    "notes": "Placement Agent expressly acknowledged as third-party beneficiary for certain representations and legal opinion reliance",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA1010.9",
+    "spa_source": "18Celcuity Inc",
+    "article": "10",
+    "clause": "10.9",
+    "full_text": "10.9.\nSeverability\n. Any provision of this Agreement that is prohibited or unenforceable in any jurisdiction shall,as to such jurisdiction, be ineffective to the extent of such prohibition or unenforceability without invalidating the remainingprovisions hereof but shall be interpreted as if it were written so as to be enforceable to the maximum extent permitted byapplicable law, and any such prohibition or unenforceability in any jurisdiction shall not invalidate or render unenforceable suchprovision in any other jurisdiction. To the extent permitted by applicable law, the parties hereby waive any provision of law whichrenders any provision hereof prohibited or unenforceable in any respect",
+    "category": "Miscellaneous",
+    "sub_category": "Severability",
+    "jurisdiction": "General",
+    "keywords": "Severability, unenforceable provisions, interpretation",
+    "tags": "Contract Interpretation",
+    "definitions_used": "",
+    "related_clauses": "",
+    "cross_refs_inline": "Yes",
+    "notes": "Unenforceable provisions do not affect remainder of Agreement; efforts made to interpret to maximum extent permitted by law",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA1010.1",
+    "spa_source": "18Celcuity Inc",
+    "article": "10",
+    "clause": "10.1",
+    "full_text": "10.10.\nEntire Agreement\n. This Agreement, including the signature pages and Exhibits, and the other TransactionDocuments constitute the entire agreement among the parties hereof with respect to the subject matter hereof and thereof andsupersede all prior agreements, understandings and representations, both oral and written, between the parties with respect to thesubject matter hereof and thereof.",
+    "category": "Miscellaneous",
+    "sub_category": "Entire Agreement",
+    "jurisdiction": "General",
+    "keywords": "Entire agreement, supersede prior agreements, written and oral",
+    "tags": "Integration Clause",
+    "definitions_used": "",
+    "related_clauses": "",
+    "cross_refs_inline": "Yes",
+    "notes": "Agreement and related Transaction Documents constitute entire understanding among parties",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA1010.11",
+    "spa_source": "18Celcuity Inc",
+    "article": "10",
+    "clause": "10.11",
+    "full_text": "10.11.\nFurther Assurances\n. The parties shall execute and deliver all such further instruments and documents andtake all such other actions as may reasonably be required to carry out the transactions contemplated hereby and to evidence thefulfillment of the agreements herein contained.",
+    "category": "Miscellaneous",
+    "sub_category": "Further Assurances",
+    "jurisdiction": "General",
+    "keywords": "Further instruments, documents, actions, transactions",
+    "tags": "Cooperation Clause",
+    "definitions_used": "",
+    "related_clauses": "",
+    "cross_refs_inline": "Yes",
+    "notes": "Parties agree to execute and deliver further documents and take actions to carry out transactions",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA1010.12",
+    "spa_source": "18Celcuity Inc",
+    "article": "10",
+    "clause": "10.12",
+    "full_text": "10.12.\nGoverning Law; Consent to Jurisdiction; Waiver of Jury Trial\n. This Agreement (including all mattersconcerning the construction, validity, enforcement and interpretation hereof) shall be governed by, and construed in accordancewith, the internal laws of the State of New York without regard to the choice of law principles thereof (other than Sections 5-1401and 5-1402 of the General Obligations Law). Each of the parties hereto irrevocably submits to the exclusive jurisdiction of thecourts of the State of New York located in New York County and the United States District Court for the Southern District of NewYork for the purpose of any suit, action, proceeding or judgment relating to or arising out of this Agreement and the transactionscontemplated hereby. Service of process in connection with any such suit, action or proceeding may be served on each party heretoanywhere in the world by the same methods as are specified for the giving of notices under this Agreement. Each of the partieshereto irrevocably consents to the jurisdiction of any such court in any such suit, action or proceeding and to the laying of venue insuch court. Each party hereto irrevocably waives any objection to the laying of venue of any such suit, action or proceedingbrought in such courts and irrevocably waives any claim that any such suit, action or proceeding brought in any such court has beenbrought in an inconvenient forum. To the extent that the Company has or hereafter may acquire any immunity (on the grounds ofsovereignty or otherwise) from the jurisdiction of any court or from any legal process with respect to itself or its property, theCompany irrevocably waives, to the fullest extent permitted by law, such immunity in respect of any such suit, action orproceeding. EACH OF THE PARTIES HERETO WAIVES ANY RIGHT TO REQUEST A TRIAL BY JURY IN ANYLITIGATION WITH RESPECT TO THIS AGREEMENT AND REPRESENTS THAT COUNSEL HAS BEEN CONSULTEDSPECIFICALLY AS TO THIS WAIVER.",
+    "category": "Miscellaneous",
+    "sub_category": "Governing Law; Jurisdiction; Jury Waiver",
+    "jurisdiction": "New York",
+    "keywords": "Governing law, New York, jurisdiction, venue, service of process, waiver of inconvenient forum, waiver of jury trial",
+    "tags": "Governing Law, Jurisdiction",
+    "definitions_used": "",
+    "related_clauses": "",
+    "cross_refs_inline": "Yes",
+    "notes": "Establishes New York law; exclusive jurisdiction and venue in New York courts; waives jury trial rights",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA1010.13",
+    "spa_source": "18Celcuity Inc",
+    "article": "10",
+    "clause": "10.13",
+    "full_text": "10.13.\nIndependent Nature of Investors’ Obligations and Rights\n. The obligations of each Investor under anyTransaction Document are several and not joint with the obligations of any other Investor, and no Investor shall be responsible inany way for the performance of the obligations of any other Investor under any Transaction Document. The decision of eachInvestor to purchase Securities pursuant to the Transaction Documents has been made by such Investor independently of any otherInvestor. Nothing contained herein or in any Transaction Document, and no action taken by any Investor pursuant thereto, shall bedeemed to constitute the Investors as a partnership, an association, a joint venture or any other kind of entity, or create apresumption that the Investors are in any way acting in concert or as a group with respect to such obligations or the transactionscontemplated by the Transaction Documents. Each Investor acknowledges that no other Investor has acted as agent for suchInvestor in connection with making its investment hereunder and that no Investor will be acting as agent of such Investor inconnection with monitoring its investment in the Securities or enforcing its rights under the Transaction Documents. Each Investorshall be entitled to independently protect and enforce its rights, including, without limitation, the rights arising out of thisAgreement or out of the other Transaction Documents, and it shall not be necessary for any other Investor to be joined as anadditional party in any proceeding for such purpose",
+    "category": "Miscellaneous",
+    "sub_category": "Independent Nature of Investors' Obligations",
+    "jurisdiction": "General",
+    "keywords": "Investors, several obligations, not joint, investment decisions, no partnership, no agency",
+    "tags": "Investor Independence",
+    "definitions_used": "",
+    "related_clauses": "Sections 5, 6",
+    "cross_refs_inline": "Yes",
+    "notes": "Clarifies Investors act independently with separate obligations and rights; no joint liability or partnership implied",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  },
+  {
+    "clause_id": "SPA1010.14",
+    "spa_source": "18Celcuity Inc",
+    "article": "10",
+    "clause": "10.14",
+    "full_text": "10.14.\nInterpretation\n. Wherever required by the context of this Agreement, the singular shall include the pluraland vice versa, and the masculine gender shall include the feminine and neuter genders and vice versa, and references to anyagreement, document or instrument shall be deemed to refer to such agreement, document or instrument as amended, supplementedor modified from time to time. All article, section, paragraph or clause references not attributed to a particular document shall bereferences to such parts of this Agreement, and all exhibit, annex, letter and schedule references not attributed to a particulardocument shall be references to such exhibits, annexes, letters and schedules to this Agreement. In addition, the word “or” is notexclusive; the words “including,” “includes,” “included” and “include” are deemed to be followed by the words “withoutlimitation”; and the terms “herein,” “hereof” and “hereunder” and other words of similar import refer to this Agreement as a wholeand not to any particular section, paragraph or subdivision.",
+    "category": "Miscellaneous",
+    "sub_category": "Interpretation",
+    "jurisdiction": "General",
+    "keywords": "Singular/plural, gender, references, inclusive language, cross-references",
+    "tags": "Interpretation",
+    "definitions_used": "",
+    "related_clauses": "",
+    "cross_refs_inline": "Yes",
+    "notes": "Rules of construction for gender, number, inclusive terms, cross-references, and document references",
+    "hierarchy_depth": "1",
+    "clause_family_name": "General Provisions"
+  }
+]

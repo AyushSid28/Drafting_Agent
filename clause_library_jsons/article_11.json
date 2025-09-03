@@ -1,0 +1,1881 @@
+[
+  {
+    "clause_id": "MB-Tekelec-Claims-11.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "11",
+    "clause": "11.1",
+    "full_text": "\"If the Purchaser or any other member of the Purchaser's Group becomes aware of any matter or circumstance that may give rise to a claim (other than the existence of any patent or patent application) against the Seller under this Agreement (including if any third party gives notice to the Purchaser or any other member of the Purchaser’s Group with respect to any matter that does or may give rise to a claim by the Purchaser vis-à-vis the Seller or any other member of the Seller’s Group), then the Purchaser shall within a reasonable period of time deliver a notice to the Seller setting out such information as is available to the Purchaser or any other member of the Purchaser's Group as is reasonably necessary to enable the Seller to assess the merits of the claim. Failure to give such notice shall not affect the rights of the Purchaser, except to the extent that the Seller is prejudiced by such failure, in which case the amount of the Seller’s liability for the claim shall be reduced to the extent of such prejudice.\"",
+    "category": "Claims",
+    "sub_category": "Notification of Potential Claims",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Notification",
+      "claims"
+    ],
+    "tags": [
+      "Claims"
+    ],
+    "definitions_used": [
+      "Purchaser's Group"
+    ],
+    "related_clauses": [
+      "Clauses 11.2",
+      "10.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Sets notice obligations for Purchaser about matters that may result in claims, with prejudice mitigation.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Claims"
+  },
+  {
+    "clause_id": "MB-Tekelec-Claims-11.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "11",
+    "clause": "11.2",
+    "full_text": "\"Without prejudice to what is provided in Clauses 10.1 and 11.1, notices of claims under this Agreement shall be given by the Purchaser to the Seller within the time limits specified in Clause 10.1, specifying information of the legal and factual basis of the claim and the evidence on which the Purchaser relies and, if practicable, an estimate of the amount of Losses which are, or are to be, the subject of the claim (including any Losses which are contingent on the occurrence of any future event).\"",
+    "category": "Claims",
+    "sub_category": "Notification of Claims",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Claims notification"
+    ],
+    "tags": [
+      "Claims"
+    ],
+    "definitions_used": [
+      "Clause 10.1"
+    ],
+    "related_clauses": [
+      "Clauses 11.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Requires formal claim notice with details and estimated Losses, per time limits.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Claims"
+  },
+  {
+    "clause_id": "MB-Tekelec-Claims-11.3",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "11",
+    "clause": "11.3",
+    "full_text": "\"In connection with any matter or circumstance notified by the Purchaser pursuant to Clause 11.1 or 11.2 the Purchaser's Group shall allow the Seller and its Representatives to investigate the matter or circumstance alleged to give rise to such claim and whether and to what extent any amount is or may be payable in respect of such claim.\"",
+    "category": "Claims",
+    "sub_category": "Investigation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Investigation",
+      "cooperation"
+    ],
+    "tags": [
+      "Claims"
+    ],
+    "definitions_used": [
+      "Purchaser's Group"
+    ],
+    "related_clauses": [
+      "Clauses 11.1",
+      "11.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Grants Seller investigation rights and right to assess potential claim liabilities.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Claims"
+  },
+  {
+    "clause_id": "MB-Tekelec-Claims-11.4",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "11",
+    "clause": "11.4",
+    "full_text": "\"If the claim notified to the Seller pursuant to Clause 11.1 is a result of or connected with a claim by or liability to a third party, then:\"",
+    "category": "Claims",
+    "sub_category": "Third-party Claims Procedure",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Third-party claims"
+    ],
+    "tags": [
+      "Claims"
+    ],
+    "definitions_used": [
+      "Clause 11.1"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Introduces procedure specifically for third-party-related claims.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Claims"
+  },
+  {
+    "clause_id": "MB-Tekelec-Claims-11.4.1(a)",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "11",
+    "clause": "11.4.1 (a)",
+    "full_text": "\"following good faith consultations with the Purchaser, the Seller shall, subject to the Purchaser or the relevant member of the Purchaser’s Group being fully indemnified to its reasonable satisfaction by the Seller in respect of all Losses which may thereby be incurred and, to the extent such claim or liability involves a (former or existing) customer, supplier, employee or other business contact of the Group or is made under the Tax Indemnity or relates to a breach of any Seller's Warranty included in Paragraph 11 of Schedule 8, upon the prior written approval of the Purchaser which shall not be unreasonably withheld, be entitled at its own expense, by notice to the Purchaser, to take such action as it deems necessary to avoid, dispute, deny, defend, resist, appeal, compromise or contest such claim or liability (including making counterclaims or other claims against third parties) in the name of and on behalf of the Purchaser or other member of the Purchaser's Group concerned and to control the conduct of any related proceedings, negotiations or appeals;\"",
+    "category": "Claims",
+    "sub_category": "Seller control of third-party claims",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Third-party claim control"
+    ],
+    "tags": [
+      "Claims"
+    ],
+    "definitions_used": [
+      "Purchaser",
+      "Tax Indemnity"
+    ],
+    "related_clauses": [
+      "Clause 11.4.1 (b)"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Grants Seller right and control over third-party claims after good faith consultation and indemnity.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Claims"
+  },
+  {
+    "clause_id": "MB-Tekelec-Claims-11.4.1(b)(i)",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "11",
+    "clause": "11.4.1 (b)(i)",
+    "full_text": "\"subject to the Purchaser or the relevant member of the Purchaser’s Group being fully indemnified to its reasonable satisfaction by the Seller in respect of all Losses which may thereby be incurred, the Purchaser shall, and shall procure that any other member of the Purchaser's Group shall, give all such information and assistance including access to premises and personnel, and the right to examine and copy or photograph any assets, accounts, documents and records, as the Seller may reasonably request for the purpose referred to in Clause 11.4.1(a), including instructing such professional or legal advisors as the Seller may nominate to act on behalf of the Purchaser or other member of the Purchaser's Group concerned but in accordance with the Seller's instructions;\"",
+    "category": "Claims",
+    "sub_category": "Cooperation and Information",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Assistance",
+      "information"
+    ],
+    "tags": [
+      "Claims"
+    ],
+    "definitions_used": [
+      "Purchaser",
+      "Seller"
+    ],
+    "related_clauses": [
+      "Clause 11.4.1 (b)(ii)"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Requires Purchaser and Group to provide access, info, and assistance in claim defense under Seller's control.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Claims"
+  },
+  {
+    "clause_id": "MB-Tekelec-Claims-11.4.1(b)(ii)",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "11",
+    "clause": "11.4.1 (b)(ii)",
+    "full_text": "\"the Seller shall keep the Purchaser informed of all relevant matters relating to the claim and shall forward or procure to be forwarded to the Purchaser copies of all material external correspondence (other than such correspondence as is subject to legal professional privilege of any member of the Purchaser's Group) relating to the claim.\"",
+    "category": "Claims",
+    "sub_category": "Seller’s Reporting Obligation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Notification",
+      "correspondence"
+    ],
+    "tags": [
+      "Claims"
+    ],
+    "definitions_used": [
+      "Purchaser",
+      "Seller"
+    ],
+    "related_clauses": [
+      "Clause 11.4.1 (b)(i)"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Seller must inform Purchaser of relevant matters and provide material external correspondence.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Claims"
+  },
+  {
+    "clause_id": "MB-Tekelec-Claims-11.4.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "11",
+    "clause": "11.4.2",
+    "full_text": "\"Where the Seller has not issued a notice pursuant to Clause 11.4.1, the Purchaser shall keep the Seller informed of all relevant matters relating to the claim.\"",
+    "category": "Claims",
+    "sub_category": "Notice and Information Duty",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Notice",
+      "information duty"
+    ],
+    "tags": [
+      "Claims"
+    ],
+    "definitions_used": [
+      "Purchaser",
+      "Seller"
+    ],
+    "related_clauses": [
+      "Clause 11.4.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Obliges Purchaser to update Seller if Seller does not take control under Clause 11.4.1.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Claims"
+  },
+  {
+    "clause_id": "MB-Tekelec-Claims-11.4.3",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "11",
+    "clause": "11.4.3",
+    "full_text": "\"The Seller and the Purchaser acknowledge that Clause 11.4.1 shall in no way act as a release of, or otherwise prejudice in any way, any claim that the Purchaser may have against the Seller under this Agreement.\"",
+    "category": "Claims",
+    "sub_category": "Preservation of Rights",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "No waiver",
+      "prejudice"
+    ],
+    "tags": [
+      "Claims"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Clause 11.4"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Clarifies that Seller’s control rights do not waive or affect Purchaser claims.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Claims"
+  },
+  {
+    "clause_id": "MB-Tekelec-Claims-11.4.4",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "11",
+    "clause": "11.4.4",
+    "full_text": "\"If the Purchaser does not give its approval to handle a claim as referred to in Clause 11.4.1(a) and the Purchaser handles the claim itself, the Seller shall only be liable for those Losses as shall be awarded to the Purchaser by the arbitral tribunal referred to in Clause 18.3 under Dutch law and in accordance with this Agreement.\"",
+    "category": "Claims",
+    "sub_category": "Purchaser Handling Claim",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Losses limitation",
+      "arbitration"
+    ],
+    "tags": [
+      "Claims"
+    ],
+    "definitions_used": [
+      "Clause 18.3"
+    ],
+    "related_clauses": [
+      "Clauses 11.4.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Limits Seller’s liability to awarded losses if Purchaser refuses Seller control and handles claim.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Claims"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-11",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "11",
+    "clause": "11",
+    "full_text": "Notices, requests and other statements in connection with this Agreement shall be (i) written in the English language, (ii) delivered by hand or courier and copy per email or facsimile to the recipient's address as set forth below or to such other address as a Party may notify to the other Parties from time to time and (iii) shall be given: if to the Seller, to:",
+    "category": "Notices",
+    "sub_category": "Notices and Communications",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Notices",
+      "Communications"
+    ],
+    "tags": [
+      "Notice Procedures"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Notices and place of residence",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Notices; Place of Residence"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.Intro",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "Intro",
+    "full_text": "The undersigned: MVO CONSULTING B.V. (“MVO”), a company with limited liability under the laws of the Netherlands, with its registered offices at Harmelen, The Netherlands, duly represented by Mr. Johannes Marinus van Ouwerkerk; and mBALANCE GROUP B.V. (“mBalance”), a company with limited liability under the laws of the Netherlands, with its registered offices at Amsterdam, The Netherlands, duly represented by Mr. Johannes Marinus van Ouwerkerk, Chief Executive Officer; MVO and mBalance being collectively referred to as the \"Parties\" and singularly as the \"Party.\"",
+    "category": "Preamble",
+    "sub_category": "Parties",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Party Names",
+      "Representation"
+    ],
+    "tags": [
+      "Parties"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Introductory recital defining parties",
+    "hierarchy_depth": "0",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.Recital(a)",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "Recital(a)",
+    "full_text": "MVO has substantial expertise in telecommunications, sales & general managerial functions;",
+    "category": "Background",
+    "sub_category": "Expertise",
+    "jurisdiction": "",
+    "keywords": [
+      "Expertise",
+      "Telecommunications"
+    ],
+    "tags": [
+      "Recitals"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Expertise recital",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.Recital(b)",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "Recital(b)",
+    "full_text": "MVO is willing to perform the services related to the expertise mentioned under recital (a) for mBalance and mBalance would like to assign the performance of such services;",
+    "category": "Background",
+    "sub_category": "Services Offered",
+    "jurisdiction": "",
+    "keywords": [
+      "Services",
+      "Assignment"
+    ],
+    "tags": [
+      "Recitals"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Service provision recital",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.Recital(c)",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "Recital(c)",
+    "full_text": "Parties thereto wish to set out their agreements in this management services agreement (this “Agreement”);",
+    "category": "Background",
+    "sub_category": "Agreement Formation",
+    "jurisdiction": "",
+    "keywords": [
+      "Agreement Declaration"
+    ],
+    "tags": [
+      "Recitals"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Agreement recital",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.1.1",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "1.1",
+    "full_text": "As of the start of this Agreement, MVO shall conduct reasonable management and coordination services based on this Agreement by means of assignment of Mr. Johannes Marinus van Ouwerkerk, who shall provide, on behalf of MVO, management and coordination services to mBalance.",
+    "category": "Management Services",
+    "sub_category": "Services Performance",
+    "jurisdiction": "",
+    "keywords": [
+      "Management Services",
+      "Representative"
+    ],
+    "tags": [
+      "Services"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Services provided by MVO via assigned individual",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.1.2",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "1.2",
+    "full_text": "During the term of this Agreement, MVO will render the services as mBalance may reasonably request to assist mBalance in carrying out its operations. MVO will exercise its reasonable best efforts to render such services in an efficient and useful way to mBalance.",
+    "category": "Management Services",
+    "sub_category": "Services Performance",
+    "jurisdiction": "",
+    "keywords": [
+      "Services",
+      "Reasonable Efforts"
+    ],
+    "tags": [
+      "Services"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 1.1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Obligation to provide reasonable and efficient services",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.1.3",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "1.3",
+    "full_text": "mBalance reserves the right to contract with other parties, related or unrelated, for additional services.",
+    "category": "Management Services",
+    "sub_category": "Additional Services",
+    "jurisdiction": "",
+    "keywords": [
+      "Contracting Rights"
+    ],
+    "tags": [
+      "Contract Rights"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Reservation of right to engage other service providers",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.1.4",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "1.4",
+    "full_text": "Subject to clauses 1.1 and 1.2, MVO shall perform management and coordination services to mBalance. These services shall include but are not limited to:",
+    "category": "Management Services",
+    "sub_category": "Service Scope",
+    "jurisdiction": "",
+    "keywords": [
+      "Management and Coordination Services"
+    ],
+    "tags": [
+      "Service Scope"
+    ],
+    "definitions_used": [
+      "Clauses 1.1",
+      "1.2"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Scope of services under the Agreement",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.1.4.1(a)",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "1.4.1(a)",
+    "full_text": "Provide services regarding co-ordination of material sales management programs of mBalance;",
+    "category": "Management Services",
+    "sub_category": "Sales Management",
+    "jurisdiction": "",
+    "keywords": [
+      "Sales Management"
+    ],
+    "tags": [
+      "Sales Management"
+    ],
+    "definitions_used": [
+      "Clause 1.4"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Sales management coordination",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.1.4.1(b)",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "1.4.1(b)",
+    "full_text": "Make sales calls to material customers from time to time;",
+    "category": "Management Services",
+    "sub_category": "Sales Management",
+    "jurisdiction": "",
+    "keywords": [
+      "Sales Calls"
+    ],
+    "tags": [
+      "Sales Management"
+    ],
+    "definitions_used": [
+      "Clause 1.4"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Conducting sales calls",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.1.4.1(c)",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "1.4.1(c)",
+    "full_text": "Evaluate and pursue material sales opportunities from time to time.",
+    "category": "Management Services",
+    "sub_category": "Sales Management",
+    "jurisdiction": "",
+    "keywords": [
+      "Sales Opportunities"
+    ],
+    "tags": [
+      "Sales Management"
+    ],
+    "definitions_used": [
+      "Clause 1.4"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Sales opportunity evaluation",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.1.4.2(a)",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "1.4.2(a)",
+    "full_text": "Provide services regarding promoting the management development activities for mBalance;",
+    "category": "Management Services",
+    "sub_category": "Management Development",
+    "jurisdiction": "",
+    "keywords": [
+      "Management Development"
+    ],
+    "tags": [
+      "Management Dev"
+    ],
+    "definitions_used": [
+      "Clause 1.4"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Promoting management development",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.1.4.2(b)",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "1.4.2(b)",
+    "full_text": "Provide services regarding organizing material management development activities for mBalance from time to time;",
+    "category": "Management Services",
+    "sub_category": "Management Development",
+    "jurisdiction": "",
+    "keywords": [
+      "Management Development"
+    ],
+    "tags": [
+      "Management Dev"
+    ],
+    "definitions_used": [
+      "Clause 1.4"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Organization of management activities",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.1.4.2(c)",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "1.4.2(c)",
+    "full_text": "Provide services regarding carrying-out management reviews of senior personnel in transition;",
+    "category": "Management Services",
+    "sub_category": "Management Development",
+    "jurisdiction": "",
+    "keywords": [
+      "Management Reviews"
+    ],
+    "tags": [
+      "Management Dev"
+    ],
+    "definitions_used": [
+      "Clause 1.4"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Management reviews of senior personnel",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.1.4.2(d)",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "1.4.2(d)",
+    "full_text": "Provide services regarding material administrative matters in transition.",
+    "category": "Management Services",
+    "sub_category": "Management Administration",
+    "jurisdiction": "",
+    "keywords": [
+      "Administrative Services"
+    ],
+    "tags": [
+      "Management Dev"
+    ],
+    "definitions_used": [
+      "Clause 1.4"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Administrative services related to transitions",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.1.4.3(a)",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "1.4.3(a)",
+    "full_text": "Provide services regarding collecting and analyzing market and competitor information for senior executives;",
+    "category": "Management Services",
+    "sub_category": "Corporate Development",
+    "jurisdiction": "",
+    "keywords": [
+      "Market Analysis"
+    ],
+    "tags": [
+      "Corp Development"
+    ],
+    "definitions_used": [
+      "Clause 1.4"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Market and competitor analysis",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.1.4.3(b)",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "1.4.3(b)",
+    "full_text": "Provide services to assist mBalance in the acquisition and development of new material ventures;",
+    "category": "Management Services",
+    "sub_category": "Corporate Development",
+    "jurisdiction": "",
+    "keywords": [
+      "Venture Development"
+    ],
+    "tags": [
+      "Corp Development"
+    ],
+    "definitions_used": [
+      "Clause 1.4"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Support in acquisition and new ventures",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.1.4.3(c)",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "1.4.3(c)",
+    "full_text": "Assist in guiding material product development.",
+    "category": "Management Services",
+    "sub_category": "Corporate Development",
+    "jurisdiction": "",
+    "keywords": [
+      "Product Development"
+    ],
+    "tags": [
+      "Corp Development"
+    ],
+    "definitions_used": [
+      "Clause 1.4"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Assistance in product development",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.1.4.4(a)",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "1.4.4(a)",
+    "full_text": "Provide services regarding formulating material strategies and implementing them in cooperation with the managers of mBalance;",
+    "category": "Management Services",
+    "sub_category": "Business Management",
+    "jurisdiction": "",
+    "keywords": [
+      "Strategic Planning"
+    ],
+    "tags": [
+      "Business Mgmt"
+    ],
+    "definitions_used": [
+      "Clause 1.4"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Strategy formulation and implementation",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.1.4.4(b)",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "1.4.4(b)",
+    "full_text": "Provide services regarding formulating high-level objectives for all units of mBalance in transition;",
+    "category": "Management Services",
+    "sub_category": "Business Management",
+    "jurisdiction": "",
+    "keywords": [
+      "Objective Setting"
+    ],
+    "tags": [
+      "Business Mgmt"
+    ],
+    "definitions_used": [
+      "Clause 1.4"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "High-level objective formulation",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.1.4.4(c)",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "1.4.4(c)",
+    "full_text": "Maintain a leadership role within the mBalance organization.",
+    "category": "Management Services",
+    "sub_category": "Business Management",
+    "jurisdiction": "",
+    "keywords": [
+      "Leadership"
+    ],
+    "tags": [
+      "Business Mgmt"
+    ],
+    "definitions_used": [
+      "Clause 1.4"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Leadership role within organization",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.1.5",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "1.5",
+    "full_text": "mBalance may request MVO, in writing, to perform services for mBalance which are in addition to the services described above. Subject to MVO's acceptance, such acceptance not to be unreasonably withheld, and agreement on reasonable additional fees to be paid to MVO for such additional services, MVO shall perform such additional services in accordance with the terms and conditions of this Agreement. The costs of such services shall be included as part of MVO's total direct expenses pursuant to clause 2 and shall be invoiced to mBalance pursuant to the procedures set forth in clause 3.",
+    "category": "Management Services",
+    "sub_category": "Additional Services",
+    "jurisdiction": "",
+    "keywords": [
+      "Additional Services",
+      "Fees"
+    ],
+    "tags": [
+      "Additional Services"
+    ],
+    "definitions_used": [
+      "Clause 2",
+      "3"
+    ],
+    "related_clauses": [
+      "Clauses 1.1-1.4"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Additional services subject to acceptance and fees",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.1.6",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "1.6",
+    "full_text": "mBalance shall be under no obligation to obtain a service from MVO, but may contract independently to obtain any of the services from third parties or may elect not to receive such service at all, provided, however, that mBalance shall not in either case be relieved of its obligation to pay to MVO the full amount allocated to it for payment pursuant to this Agreement.",
+    "category": "Management Services",
+    "sub_category": "No Obligation to Purchase",
+    "jurisdiction": "",
+    "keywords": [
+      "Obligation to pay",
+      "Third party services"
+    ],
+    "tags": [
+      "Payment Obligation"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 1.5"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Payment obligation regardless of service receipt",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.1.7",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "1.7",
+    "full_text": "MVO may after consultation with mBalance engage other firms or persons to assist it in the performance of any of the services described above or to perform all or any part of such services. The costs of securing such services shall be included as part of MVO's total direct expenses pursuant to clause 2 hereof and shall be invoiced to mBalance pursuant to the procedures set forth in clause 3 hereof.",
+    "category": "Management Services",
+    "sub_category": "Subcontracting",
+    "jurisdiction": "",
+    "keywords": [
+      "Subcontracting",
+      "Expenses"
+    ],
+    "tags": [
+      "Subcontracting"
+    ],
+    "definitions_used": [
+      "Clause 2",
+      "3"
+    ],
+    "related_clauses": [
+      "Clauses 1.5-1.6"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Right to engage subcontractors with consultation",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.1.8",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "1.8",
+    "full_text": "MVO warrants and guarantees that all people hired by MVO (employees, contractors, otherwise) rendering the services under the Agreement have the necessary education, expertise, experience, permits that are required to perform the duties referred to in the Agreement, and that the employees of MVO are also otherwise suited.",
+    "category": "Management Services",
+    "sub_category": "Personnel Qualifications",
+    "jurisdiction": "",
+    "keywords": [
+      "Qualifications",
+      "Guarantees"
+    ],
+    "tags": [
+      "Personnel"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Personnel qualifications and guarantees",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.1.9",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "1.9",
+    "full_text": "MVO guarantees that in completion of the Agreement, or in any activities undertaken with that purpose, it shall abide by and comply with any relevant laws applicable in any of the territories involved.",
+    "category": "Management Services",
+    "sub_category": "Legal Compliance",
+    "jurisdiction": "",
+    "keywords": [
+      "Legal Compliance",
+      "Guarantees"
+    ],
+    "tags": [
+      "Compliance"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Compliance with relevant laws",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.1.10",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "1.1",
+    "full_text": "MVO shall perform its duties properly, diligently, faithfully and to the best of its knowledge and ability, in a manner which is in accordance with the best interests of mBalance, provided that MVO shall omit to do anything which MVO considers to be in conflict with relevant laws applicable in any of the territories involved as well as the lawful interests of mBalance. In the performance of its duties under this Agreement MVO shall comply with all procedures and policies applicable within mBalance and its group companies.",
+    "category": "Management Services",
+    "sub_category": "Duty of Care",
+    "jurisdiction": "",
+    "keywords": [
+      "Diligence",
+      "Compliance"
+    ],
+    "tags": [
+      "Performance"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Duty to perform diligently and lawfully",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.1.11",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "1.11",
+    "full_text": "In principle, MVO shall perform the services during four (4) days a week, up to 180 days per year. The Parties agree that MVO shall not perform management and coordination services during a period of eight (8) consecutive weeks in the second half of 2009 other than being reasonable available for communication by phone, email or otherwise.",
+    "category": "Management Services",
+    "sub_category": "Service Schedule",
+    "jurisdiction": "",
+    "keywords": [
+      "Service Schedule",
+      "Availability"
+    ],
+    "tags": [
+      "Service Schedule"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Management services scheduling and availability",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.2.1",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "2.1",
+    "full_text": "A fee is to be paid to MVO by mBalance in consideration for the management services to be performed (the \"Management Fee\"). Unless and until otherwise agreed, the Management Fee to be paid for the services provided under clause 1 shall be a fixed amount of [***] per day.",
+    "category": "Management Services",
+    "sub_category": "Management Fee",
+    "jurisdiction": "",
+    "keywords": [
+      "Management Fee",
+      "Fee Amount"
+    ],
+    "tags": [
+      "Fees"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Basis and amount of management fee",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.2.2",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "2.2",
+    "full_text": "MVO shall issue all invoices outlining the work performed, the periods in which the work was performed, and a detailed cost-breakdown for local payments and payments abroad on a per calendar month basis. All travelling by airplane as required under this Agreement shall be based on Tekelec's Travel Policy applicable to executive officers of Tekelec. All fees charged are exclusive of VAT and shall be added thereto, where applicable in accordance with the VAT legislation.",
+    "category": "Management Services",
+    "sub_category": "Invoicing and Expenses",
+    "jurisdiction": "",
+    "keywords": [
+      "Invoicing",
+      "Travel Policy"
+    ],
+    "tags": [
+      "Fees"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 2.1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Invoicing requirements and travel expenses",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.3.1",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "3.1",
+    "full_text": "mBalance shall pay to MVO the Management Fee within 30 days after receipt of the invoice.",
+    "category": "Management Services",
+    "sub_category": "Payment Terms",
+    "jurisdiction": "",
+    "keywords": [
+      "Payment Terms"
+    ],
+    "tags": [
+      "Fees"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 2"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Payment timeframe for management fee",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.3.2",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "3.2",
+    "full_text": "MVO shall at all times maintain at its offices complete records to substantiate all expenses attributable to its performance of services hereunder.",
+    "category": "Management Services",
+    "sub_category": "Record Keeping",
+    "jurisdiction": "",
+    "keywords": [
+      "Record Keeping"
+    ],
+    "tags": [
+      "Records"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Maintenance of expense records",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.4.1",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "4.1",
+    "full_text": "mBalance shall provide to MVO any and all reasonably relevant information relating to the operations of mBalance which in the opinion of MVO are relevant to the discharge of this Agreement by MVO.",
+    "category": "Management Services",
+    "sub_category": "Information Provision",
+    "jurisdiction": "",
+    "keywords": [
+      "Information Provision"
+    ],
+    "tags": [
+      "Cooperation"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Provision of relevant information by mBalance",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.4.2",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "4.2",
+    "full_text": "Also, mBalance shall provide to MVO any information or materials requested by MVO in order to carry out quality control over the implementation of the supplied services. MVO or its authorized nominee shall also have access at all reasonable times to the premises of mBalance for the purpose of inspecting the methods used so that mBalance observes the standard levels of the management procedures of MVO. All reasonable and customary costs associated with inspection and control procedures at mBalance's facilities shall be borne by the mBalance.",
+    "category": "Management Services",
+    "sub_category": "Quality Control & Access",
+    "jurisdiction": "",
+    "keywords": [
+      "Quality Control",
+      "Access"
+    ],
+    "tags": [
+      "Cooperation"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Quality control access and related costs",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.5.1",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "5.1",
+    "full_text": "The Agreement has been entered into for the fixed period of twenty-four (24) months and shall commence on the date hereof. It shall therefore end automatically on 16 December 2010. MVO will not be entitled to terminate the Agreement during this period, other than in the circumstances provided for in Clause 5.3.",
+    "category": "Management Services",
+    "sub_category": "Duration and Termination",
+    "jurisdiction": "",
+    "keywords": [
+      "Term",
+      "Duration",
+      "Termination"
+    ],
+    "tags": [
+      "Duration"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clauses 5.2-5.4"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Fixed term and limitation on MVO termination",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.5.2",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "5.2",
+    "full_text": "mBalance has the right to terminate the Agreement at any time at its discretion, upon six (6) months prior written notice.",
+    "category": "Management Services",
+    "sub_category": "Duration and Termination",
+    "jurisdiction": "",
+    "keywords": [
+      "Termination Rights"
+    ],
+    "tags": [
+      "Termination"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "mBalance's termination right with notice",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.5.3(a)",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "5.3(a)",
+    "full_text": "The Parties shall have the right to terminate this Agreement with immediate effect if the other Party is in material or persistent breach of its obligations and fails to take steps to remedy the same after receiving a written notice of the Party who is terminating the Agreement specifying the breach and requiring its remedy within fourteen (14) days from receipt of such notice;",
+    "category": "Management Services",
+    "sub_category": "Early Termination",
+    "jurisdiction": "",
+    "keywords": [
+      "Termination",
+      "Breach"
+    ],
+    "tags": [
+      "Termination"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clauses 5.3(b)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Immediate termination for material breach",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.5.3(b)",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "5.3(b)",
+    "full_text": "The Parties shall have the right to terminate this Agreement with immediate effect if the other Party applies for a suspension of payments (surseance van betaling) or files a petition for its own bankruptcy or if a third party files petition for the bankruptcy of the other Party, or if the other Party is dissolved.",
+    "category": "Management Services",
+    "sub_category": "Early Termination",
+    "jurisdiction": "",
+    "keywords": [
+      "Termination",
+      "Bankruptcy"
+    ],
+    "tags": [
+      "Termination"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 5.3(a)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Immediate termination for bankruptcy or dissolution",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.5.4",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "5.4",
+    "full_text": "Unless the Parties agree otherwise in writing, MVO shall be entitled to terminate this Agreement with one (1) month prior written notice if mBalance is requesting services from MVO less than forty (40) days per calendar quarter.",
+    "category": "Management Services",
+    "sub_category": "Termination Rights",
+    "jurisdiction": "",
+    "keywords": [
+      "Termination",
+      "Service Levels"
+    ],
+    "tags": [
+      "Termination"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clauses 5.1-5.3"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Termination right of MVO for low service volumes",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.6.1",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "6.1",
+    "full_text": "Each Party may not, either during the period beginning on the date hereof and ending on the third (3rd) anniversary of the term of this Agreement, use confidential information about the other party and its activities and products, including but not limited to information about business partners, suppliers, customers and any such information about entities affiliated with the other Party, for any other purpose than is necessary in connection with the performance of his duties under the Agreement. Both Parties shall maintain confidential such information and ensure that third parties do not become aware of it other than in accordance with this clause 6.",
+    "category": "Management Services",
+    "sub_category": "Confidentiality",
+    "jurisdiction": "",
+    "keywords": [
+      "Confidentiality",
+      "Information"
+    ],
+    "tags": [
+      "Confidentiality"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Obligation to maintain confidentiality",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.6.2",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "6.2",
+    "full_text": "Either during or after the term of this Agreement, MVO shall not use or disclose any confidential information related to intellectual property rights of the other party and its respective affiliates for any other purpose than is necessary in connection with the performance of his duties under the Agreement.",
+    "category": "Management Services",
+    "sub_category": "Confidentiality",
+    "jurisdiction": "",
+    "keywords": [
+      "Confidentiality",
+      "Intellectual Property"
+    ],
+    "tags": [
+      "Confidentiality"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 6.1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Confidentiality obligation concerning IP rights",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.6.3",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "6.3",
+    "full_text": "The provisions of this clause 6 do not apply if (one of) the Parties are required to use or disclose the information by law of pursuant to a court decision. Confidential information consists of all information that is not, otherwise, readily available to the public.",
+    "category": "Management Services",
+    "sub_category": "Confidentiality",
+    "jurisdiction": "",
+    "keywords": [
+      "Confidentiality Exceptions"
+    ],
+    "tags": [
+      "Confidentiality"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clauses 6.1-6.2"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Exceptions to confidentiality obligations",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.7(a)",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "7(a)",
+    "full_text": "MVO is not liable for damages caused to mBalance or a third party by an error of the employee of MVO, save damages caused by an intentional act or omission (opzet), conscious of default (bewuste nalatigheid) or gross negligence (grove schuld) of this employee.",
+    "category": "Management Services",
+    "sub_category": "Liability for Damages",
+    "jurisdiction": "",
+    "keywords": [
+      "Liability",
+      "Damages",
+      "Negligence"
+    ],
+    "tags": [
+      "Liability"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 7(b)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Limits on MVO liability for employee errors",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.7(b)",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "7(b)",
+    "full_text": "MVO indemnifies mBalance against all claims relating to income tax and social insurance contributions. This warranty also relates to all damages and costs that the other party suffers or makes in connection with such claim.",
+    "category": "Management Services",
+    "sub_category": "Indemnification",
+    "jurisdiction": "",
+    "keywords": [
+      "Indemnification",
+      "Tax Claims"
+    ],
+    "tags": [
+      "Indemnity"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 7(a)"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Indemnity against tax and social insurance claims",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.8",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "8",
+    "full_text": "If any provision in the Agreement should be void or otherwise invalid for any reason, the other provisions will retain their full effect. In these circumstances the Parties will replace any void or invalid provision by a valid provision in accordance with the object and purport of the Agreement, and in such a way that the new provision differs as little as possible from the void or invalid provision.",
+    "category": "Management Services",
+    "sub_category": "Severability",
+    "jurisdiction": "",
+    "keywords": [
+      "Severability"
+    ],
+    "tags": [
+      "General"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Severability clause",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.9.1",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "9.1",
+    "full_text": "The relationship established by the Agreement is that of an independent contractor of mBalance. As such, neither MVO nor any of MVO's employees or agents nor any of MVO's sub-contractors shall by reason of the Agreement be or be considered (an) agent(s) of mBalance for any purpose whatsoever nor shall it or they have or be deemed to have, by reason hereof, any power to bind mBalance. In particular, no agents or subcontracts of MVO shall, by reason of the Agreement, be considered as employees of mBalance. mBalance shall not be entitled to exercise any control or authority over any such agents or subcontractors, nor shall the latter receive any benefits regularly payable to or on behalf of mBalance's employees.",
+    "category": "Management Services",
+    "sub_category": "Relationship",
+    "jurisdiction": "",
+    "keywords": [
+      "Independent Contractor"
+    ],
+    "tags": [
+      "Relationship"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 9.2"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Nature of relationship between parties",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.9.2",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "9.2",
+    "full_text": "MVO shall maintain its own payroll compensation and other tax and accounting records, shall pay all individual withholding and/or corporate income taxes and any and all other regional or local taxes applicable to MVO's business operations, and shall hold mBalance harmless from any responsibility for said taxes and for any and all contributions required under any applicable social security systems.",
+    "category": "Management Services",
+    "sub_category": "Payroll and Tax",
+    "jurisdiction": "",
+    "keywords": [
+      "Taxes",
+      "Payroll",
+      "Records"
+    ],
+    "tags": [
+      "Records"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 9.1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Payroll and tax obligations and indemnification",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.10.1",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "10.1",
+    "full_text": "mBalance shall be fully entitled to all intellectual property rights, under Dutch or foreign law in respect of everything created wholly or partly by MVO, independently or in cooperation with others during the term of, this Agreement through or related to the provision of services specified in clauses 1.1 and 1.2 by MVO to mBalance, irrespective of whether the intellectual property rights have been created at the workplace or elsewhere and during or outside working hours. mBalance shall have sole discretion in deciding whether to apply for protection of such rights.",
+    "category": "Management Services",
+    "sub_category": "Intellectual Property Rights",
+    "jurisdiction": "",
+    "keywords": [
+      "Intellectual Property"
+    ],
+    "tags": [
+      "IP Ownership"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clauses 1.1",
+      "1.2"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Ownership of IP created under Agreement",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.10.2",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "10.2",
+    "full_text": "MVO shall not have the right to mention his name or have it mentioned in connection with the rights referred to in clause 10.1 with the exception of the provisions of section 14 subsection 1 of the 1995 Patent Act (Rijksoctrooiwet 1995). MVO hereby waives in respect of the rights referred to in sub clause 10.1 its moral rights as referred to in section 25 of the Copyright Act (Auteurswet) and any claims it may have to any financial compensation in addition to the compensation received under this Agreement.",
+    "category": "Management Services",
+    "sub_category": "Moral Rights Waiver",
+    "jurisdiction": "",
+    "keywords": [
+      "Moral Rights",
+      "Waiver"
+    ],
+    "tags": [
+      "IP Waiver"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 10.1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Waiver of moral and additional financial rights",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.10.3",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "10.3",
+    "full_text": "MVO shall inform mBalance immediately if it creates, alone or in cooperation with others, an object which is subject to a right as referred to in clause 10.1. Where necessary and possible, MVO shall hereby assign to mBalance with future effect the rights referred to in clause 10.1, and mBalance hereby accepts such assignment. MVO shall, both during and after the end of this Agreement, give all cooperation to enable mBalance to acquire the rights referred to in clause 10.1, to register the rights in mBalance’s name and to enforce the rights against third parties. MVO hereby gives mBalance an irrevocable power of attorney to perform the relevant actions in mBalance's name. The costs of the cooperation shall be borne by mBalance.",
+    "category": "Management Services",
+    "sub_category": "Assignment and Cooperation",
+    "jurisdiction": "",
+    "keywords": [
+      "Assignment",
+      "Cooperation"
+    ],
+    "tags": [
+      "IP Assignment"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clauses 10.1-10.2"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Assignment of rights and cooperation obligation",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.10.4",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "10.4",
+    "full_text": "MVO shall assign to mBalance all current and future intellectual property rights under Dutch or foreign law created under clause 10.1 or assigned to MVO during the term of this Agreement, as per the clauses referred to below, by Mr. Johannes Marinus van Ouwerkerk and/or other employees or persons fulfilling any of the tasks as described in this Agreement.",
+    "category": "Management Services",
+    "sub_category": "Intellectual Property Assignment",
+    "jurisdiction": "",
+    "keywords": [
+      "IP Assignment"
+    ],
+    "tags": [
+      "IP Assignment"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 10.1-10.3"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Assignment of all current and future IP rights",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.10.5(a)",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "10.5(a)",
+    "full_text": "The Employer shall be fully entitled to all intellectual property rights, under Dutch or foreign law in respect of everything created wholly or partly by the Employee independently or in cooperation with others during the term of this Agreement in the course of conducting its activities pursuant to this employment, irrespective of whether the intellectual property rights have been created at the workplace or elsewhere and during or outside working hours. The Employer shall have sole discretion in deciding whether to apply for protection of such rights.",
+    "category": "Management Services",
+    "sub_category": "Employee IP Rights",
+    "jurisdiction": "",
+    "keywords": [
+      "Intellectual Property",
+      "Employee IP"
+    ],
+    "tags": [
+      "Employee Agreements"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 10.1"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Employee IP rights assigned to Employer",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.10.5(b)",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "10.5(b)",
+    "full_text": "The Employee shall not have the right to mention his name or have it mentioned in connection with the rights referred to in sub clause (a), with the exception of the provisions of section 14 subsection 1 of the 1995 Patent Act (Rijksoctrooiwet 1995). The Employee hereby waives in respect of the rights referred to in sub clause 1 his moral rights as referred to in section 25 of the Copyright Act (Auteurswet) and any claims he may have to any financial compensation in addition to his salary, provided that the law permits such waiver.",
+    "category": "Management Services",
+    "sub_category": "Moral Rights Waiver",
+    "jurisdiction": "",
+    "keywords": [
+      "Moral Rights",
+      "Waiver"
+    ],
+    "tags": [
+      "Employee Agreements"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 10.2"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Employee waives moral rights",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.10.5(c)",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "10.5(c)",
+    "full_text": "The Employee shall inform the Employer immediately if he creates, alone or in cooperation with others, an object which is subject to a right as referred to in sub clause (a). Where necessary and possible, the Employee shall hereby assign to the Employer with future effect the rights referred to in sub clause (a), and the Employer hereby accepts such assignment. The Employee shall, both during and after the end of this agreement, give all cooperation to enable the Employer to acquire the rights referred to in sub clause (a), to register the rights in the Employer's name and to enforce the rights against third parties. The Employee hereby gives the Employer an irrevocable power of attorney to perform the relevant actions in the Employee's name. The costs of the cooperation shall be borne by the Employer.",
+    "category": "Management Services",
+    "sub_category": "IP Assignment and Cooperation",
+    "jurisdiction": "",
+    "keywords": [
+      "IP Assignment",
+      "Cooperation"
+    ],
+    "tags": [
+      "Employee Agreements"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 10.3"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Employee cooperation and power of attorney",
+    "hierarchy_depth": "3",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.11",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "11",
+    "full_text": "MVO may not assign its rights or obligations under the Agreement, in whole or in part, without the prior written consent of mBalance.",
+    "category": "Management Services",
+    "sub_category": "Assignment",
+    "jurisdiction": "",
+    "keywords": [
+      "Assignment of Rights"
+    ],
+    "tags": [
+      "Assignment"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Restriction on MVO’s assignment of agreement rights",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.12",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "12",
+    "full_text": "The Agreement may only be changed, amended, modified or extended if agreed by both Parties in writing.",
+    "category": "Management Services",
+    "sub_category": "Amendment",
+    "jurisdiction": "",
+    "keywords": [
+      "Amendment of Agreement"
+    ],
+    "tags": [
+      "Amendment"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Condition for amendments or changes",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.13.1",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "13.1",
+    "full_text": "The Agreement shall exclusively be governed by and construed in accordance with the laws of the Netherlands.",
+    "category": "Management Services",
+    "sub_category": "Governing Law",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Governing Law"
+    ],
+    "tags": [
+      "Governing Law"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Governing law of the Agreement",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.13.2",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "13.2",
+    "full_text": "The Agreement constitutes the entire agreement between the Parties with respect to the subject matter hereof and supersedes all proposals, negotiations and other communications between the Parties, whether written or oral, with respect to the subject matter hereof.",
+    "category": "Management Services",
+    "sub_category": "Entire Agreement",
+    "jurisdiction": "",
+    "keywords": [
+      "Entire Agreement"
+    ],
+    "tags": [
+      "Entirety"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Entire agreement clause",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.13.3",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "13.3",
+    "full_text": "The Parties irrevocably agree that all disputes which may arise out or in connection with this Agreement, including disputes concerning the existence and validity thereof, shall be referred to arbitration in accordance with the Arbitration Rules of the Netherlands Arbitration Institute (Nederlands Arbitrage Instituut, NAI). The arbitral tribunal shall be composed of three (3) arbitrators and shall make its decision in accordance with the rules of law (regelen des rechts). The place of arbitration shall be Amsterdam, the Netherlands. The arbitral proceeding shall be conducted in the English language.",
+    "category": "Management Services",
+    "sub_category": "Arbitration",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Arbitration",
+      "Disputes"
+    ],
+    "tags": [
+      "Dispute Resolution"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Arbitration clause",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.14",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "14",
+    "full_text": "Neither Party shall be liable for any delay or failure of performance caused by a force majeure condition or conditions. The Party which calls upon the case of force majeure will have to address immediately and in the eight (8) calendar days which follow the supervening of this one, to the other Party a notification by telephone or fax, confirmed by registered express letter with acknowledgement of delivery. This notification will have to be accompanied by all useful detailed information. In the event of case of force majeure, the Parties will act in concert in order to make all the provisions to cure the situation. In case the force majeure will last beyond thirty (30) calendar days, each Party will be able to terminate the Agreement immediately, without being obliged to any payment compensation.",
+    "category": "Management Services",
+    "sub_category": "Force Majeure",
+    "jurisdiction": "",
+    "keywords": [
+      "Force Majeure"
+    ],
+    "tags": [
+      "Force Majeure"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Force majeure and termination rights",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Tekelec-S11.15",
+    "spa_source": "Schedule 11",
+    "article": "11",
+    "clause": "15",
+    "full_text": "All necessary notices, demands and requests shall be in writing and shall be deemed given when delivered in person or mailed by registered or certified airmail, postage prepaid and return of receipt requested, [email?] addressed to the Parties at their respective addresses as listed hereunder, or at such other addresses as the Parties may have furnished one another in writing pursuant to this clause 16.",
+    "category": "Management Services",
+    "sub_category": "Notices",
+    "jurisdiction": "",
+    "keywords": [
+      "Notices",
+      "Communication"
+    ],
+    "tags": [
+      "Notices"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Requirements for notices and communications",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.11",
+    "spa_source": "Management Services Agreement",
+    "article": "11",
+    "clause": "11",
+    "full_text": "Nooren may not assign its rights or obligations under the Agreement, in whole or in part, without the prior written consent of mBalance.",
+    "category": "Management Services",
+    "sub_category": "Assignment",
+    "jurisdiction": "",
+    "keywords": [
+      "Assignment",
+      "Consent"
+    ],
+    "tags": [
+      "Assignment"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Restriction on assignment rights",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "PSA-Art11-11.1",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "11",
+    "clause": "11.1",
+    "full_text": "Organization and Good Standing: Buyer is a corporation duly organized and validly existing under Alberta law with requisite power and authority to own and operate the Properties.",
+    "category": "Representations",
+    "sub_category": "Corporate Status",
+    "jurisdiction": "Canada",
+    "keywords": [
+      "organization",
+      "corporate status"
+    ],
+    "tags": [
+      "Corporate"
+    ],
+    "definitions_used": [
+      "Buyer"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirms legal and corporate standing of Buyer as of Agreement and Closing dates.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Buyer Representations"
+  },
+  {
+    "clause_id": "PSA-Art11-11.2",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "11",
+    "clause": "11.2",
+    "full_text": "Authority; Authorization of Agreement: Buyer has full power and authority to execute, deliver, perform, and consummate the transactions in this Agreement. Buyer’s execution and performance are duly authorized and constitute a valid, binding obligation enforceable against Buyer, subject to bankruptcy/insolvency/legal limitations.",
+    "category": "Representations",
+    "sub_category": "Authority & Authorization",
+    "jurisdiction": "Canada",
+    "keywords": [
+      "authority",
+      "binding obligation"
+    ],
+    "tags": [
+      "Corporate"
+    ],
+    "definitions_used": [
+      "Buyer"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirms Buyer’s legal capacity and binding commitment to SPA terms and transactions.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Buyer Representations"
+  },
+  {
+    "clause_id": "PSA-Art11-11.1",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "11",
+    "clause": "11.1",
+    "full_text": "Organization and Good Standing: Buyer is a corporation duly organized and validly existing under Alberta law with requisite power and authority to own and operate the Properties.",
+    "category": "Representations",
+    "sub_category": "Corporate Status",
+    "jurisdiction": "Canada",
+    "keywords": [
+      "organization",
+      "corporate status"
+    ],
+    "tags": [
+      "Corporate"
+    ],
+    "definitions_used": [
+      "Buyer"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirms legal and corporate standing of Buyer as of Agreement and Closing dates.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Buyer Representations"
+  },
+  {
+    "clause_id": "PSA-Art11-11.2",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "11",
+    "clause": "11.2",
+    "full_text": "Authority; Authorization of Agreement: Buyer has full power and authority to execute, deliver, perform, and consummate the transactions in this Agreement. Buyer’s execution and performance are duly authorized and constitute a valid, binding obligation enforceable against Buyer, subject to bankruptcy/insolvency/legal limitations.",
+    "category": "Representations",
+    "sub_category": "Authority & Authorization",
+    "jurisdiction": "Canada",
+    "keywords": [
+      "authority",
+      "binding obligation"
+    ],
+    "tags": [
+      "Corporate"
+    ],
+    "definitions_used": [
+      "Buyer"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Confirms Buyer’s legal capacity and binding commitment to SPA terms and transactions.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Buyer Representations"
+  }
+]

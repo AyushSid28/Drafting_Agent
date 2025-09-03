@@ -1,0 +1,458 @@
+import os
+import asyncio
+import json
+from typing import Dict, Any, AsyncGenerator, Optional, List
+from datetime import datetime
+import logging
+
+from openai import OpenAI
+from models import AgentType, AgentActivity, LegalReference, AgentStatus, OpenAIReasoningStep
+
+logger = logging.getLogger(__name__)
+
+class OpenAIService:
+    def __init__(self):
+        # Initialize OpenAI client as per Deep Research API documentation
+        api_key = os.getenv("OPENAI_API_KEY")
+        if not api_key:
+            raise ValueError("OPENAI_API_KEY environment variable is required")
+        
+        self.client = OpenAI(api_key=api_key)
+        
+        # Try the full model first, fallback to mini if needed
+        self.models = [
+            "o3-deep-research-2025-06-26",     # Full model (requires org verification)
+            "o4-mini-deep-research-2025-06-26" # Lighter model (may be more accessible)
+        ]
+        self.current_model = self.models[0]
+        
+        # Agent type mapping for legal drafting
+        self.agent_mapping = {
+            "drafting": AgentType.DRAFTING,
+            "compliance": AgentType.COMPLIANCE,
+            "research": AgentType.RESEARCH,
+            "validation": AgentType.VALIDATION,
+            "risk": AgentType.RISK
+        }
+        
+        # Legal agent descriptions
+        self.legal_agents = {
+            AgentType.DRAFTING: {
+                "name": "Drafting Agent",
+                "avatar": "✍️",
+                "description": "Generates document structure and content",
+                "color": "bg-blue-500"
+            },
+            AgentType.COMPLIANCE: {
+                "name": "Compliance Agent", 
+                "avatar": "⚖️",
+                "description": "Ensures regulatory compliance",
+                "color": "bg-green-500"
+            },
+            AgentType.RESEARCH: {
+                "name": "Research Agent",
+                "avatar": "🔍", 
+                "description": "Finds relevant legal precedents",
+                "color": "bg-purple-500"
+            },
+            AgentType.VALIDATION: {
+                "name": "Validation Agent",
+                "avatar": "✅",
+                "description": "Validates legal accuracy",
+                "color": "bg-orange-500"
+            },
+            AgentType.RISK: {
+                "name": "Risk Agent",
+                "avatar": "⚠️",
+                "description": "Identifies potential risks",
+                "color": "bg-red-500"
+            }
+        }
+
+    def build_legal_drafting_prompt(self, session_data: Dict[str, Any], uploaded_document_text: Optional[str] = None) -> str:
+        """Build a comprehensive legal drafting prompt for the Deep Research API"""
+        
+        base_prompt = f"""
+You are a team of specialized legal AI agents working together to draft a comprehensive legal document. 
+Your task is to create a professional, legally sound document based on the following requirements:
+
+DOCUMENT REQUEST:
+{session_data.get('prompt', 'Draft a legal document')}
+
+DOCUMENT DETAILS:
+- Document Type: {session_data.get('document_type', 'Not specified')}
+- Party A: {session_data.get('party_a', '[PARTY A]')}
+- Party B: {session_data.get('party_b', '[PARTY B]')}
+- Jurisdiction: {session_data.get('jurisdiction', '[JURISDICTION]')}
+- Effective Date: {session_data.get('effective_date', '[DATE]')}
+
+"""
+
+        if uploaded_document_text:
+            base_prompt += f"""
+REFERENCE DOCUMENT:
+The following document has been provided as context and should be used to inform the drafting:
+
+{uploaded_document_text[:3000]}...
+
+Please analyze this document and incorporate relevant terms, structures, and provisions into the new draft.
+
+"""
+
+        base_prompt += """
+INSTRUCTIONS:
+1. STRUCTURE: Create a well-organized legal document with proper sections, subsections, and numbering
+2. LEGAL COMPLIANCE: Ensure all provisions comply with applicable laws and regulations
+3. RISK ANALYSIS: Identify and address potential legal risks and ambiguities
+4. PRECEDENTS: Research and incorporate relevant legal precedents and best practices
+5. VALIDATION: Cross-check all legal provisions for accuracy and enforceability
+
+SPECIALIZED AGENT ROLES:
+- Drafting Agent: Creates the main document structure and content
+- Compliance Agent: Ensures regulatory compliance and legal requirements
+- Research Agent: Finds relevant case law, statutes, and legal precedents
+- Validation Agent: Reviews for legal accuracy and enforceability
+- Risk Agent: Identifies potential risks and recommends protective clauses
+
+DELIVERABLES:
+1. A complete, professional legal document
+2. Legal references and citations supporting key provisions
+3. Risk analysis and recommendations
+4. Compliance verification for the specified jurisdiction
+
+Please work systematically through each section of the document, with each agent contributing their expertise.
+The final document should be production-ready and suitable for legal review.
+"""
+
+        return base_prompt
+
+    async def start_legal_drafting(self, session_data: Dict[str, Any], uploaded_document_text: Optional[str] = None) -> AsyncGenerator[Dict[str, Any], None]:
+        """Start the legal drafting process using OpenAI Deep Research API"""
+        
+        try:
+            # Build the comprehensive legal drafting prompt
+            prompt = self.build_legal_drafting_prompt(session_data, uploaded_document_text)
+            
+            logger.info(f"Starting legal drafting with Deep Research API for session: {session_data.get('session_id', 'unknown')}")
+            
+            # Send initial agent status
+            yield {
+                "type": "agent_status",
+                "data": {
+                    "message": "Initializing legal drafting agents...",
+                    "agents": [
+                        {
+                            "id": agent_type.value,
+                            "agent": self.legal_agents[agent_type]["name"],
+                            "agent_type": agent_type.value,
+                            "activity": "Initializing...",
+                            "status": AgentStatus.PENDING.value,
+                            "avatar": self.legal_agents[agent_type]["avatar"],
+                            "color": self.legal_agents[agent_type]["color"]
+                        }
+                        for agent_type in self.legal_agents.keys()
+                    ]
+                }
+            }
+            
+            # Make the Deep Research API call with fallback models
+            response = None
+            last_error = None
+            
+            for model in self.models:
+                try:
+                    logger.info(f"Attempting Deep Research API call with model: {model}")
+                    response = self.client.responses.create(
+                        model=model,
+                        input=[
+                            {
+                                "role": "developer",
+                                "content": [
+                                    {
+                                        "type": "input_text",
+                                        "text": "You are a specialized legal document drafting system. Work systematically and professionally to create comprehensive legal documents."
+                                    }
+                                ]
+                            },
+                            {
+                                "role": "user",
+                                "content": [
+                                    {
+                                        "type": "input_text",
+                                        "text": prompt
+                                    }
+                                ]
+                            }
+                        ],
+                        reasoning={
+                            "summary": "auto"
+                        },
+                        tools=[
+                            {
+                                "type": "web_search_preview"
+                            }
+                        ]
+                    )
+                    
+                    # If successful, update current model and break
+                    self.current_model = model
+                    logger.info(f"Successfully using model: {model}")
+                    break
+                    
+                except Exception as e:
+                    logger.warning(f"Failed to use model {model}: {str(e)}")
+                    last_error = e
+                    continue
+            
+            if response is None:
+                raise Exception(f"All Deep Research models failed. Last error: {last_error}")
+            
+            # Process the response and stream updates
+            current_agent_index = 0
+            agent_types = list(self.legal_agents.keys())
+            
+            # Process intermediate steps
+            for step in response.output:
+                if step.type == "reasoning":
+                    # Map reasoning steps to agent activities
+                    current_agent = agent_types[current_agent_index % len(agent_types)]
+                    
+                    # Extract reasoning content
+                    reasoning_content = ""
+                    if hasattr(step, 'summary') and step.summary:
+                        reasoning_content = "\n".join([s.text for s in step.summary if hasattr(s, 'text')])
+                    
+                    activity_text = self._extract_activity_from_reasoning(reasoning_content, current_agent)
+                    
+                    yield {
+                        "type": "agent_activity",
+                        "data": {
+                            "agent_id": current_agent.value,
+                            "agent": self.legal_agents[current_agent]["name"],
+                            "agent_type": current_agent.value,
+                            "activity": activity_text,
+                            "status": AgentStatus.ACTIVE.value,
+                            "avatar": self.legal_agents[current_agent]["avatar"],
+                            "color": self.legal_agents[current_agent]["color"],
+                            "reasoning": reasoning_content[:200] + "..." if len(reasoning_content) > 200 else reasoning_content
+                        }
+                    }
+                    
+                    current_agent_index += 1
+                    
+                elif step.type == "web_search_call":
+                    # Handle web search - map to Research Agent
+                    research_agent = AgentType.RESEARCH
+                    search_query = step.action.get("query", "Searching legal precedents...")
+                    
+                    yield {
+                        "type": "agent_activity",
+                        "data": {
+                            "agent_id": research_agent.value,
+                            "agent": self.legal_agents[research_agent]["name"],
+                            "agent_type": research_agent.value,
+                            "activity": f"Researching: {search_query}",
+                            "status": AgentStatus.ACTIVE.value,
+                            "avatar": self.legal_agents[research_agent]["avatar"],
+                            "color": self.legal_agents[research_agent]["color"],
+                            "search_query": search_query
+                        }
+                    }
+                    
+                elif step.type == "web_search_result":
+                    # Process search results and create legal references
+                    legal_references = self._process_search_results(step)
+                    
+                    if legal_references:
+                        yield {
+                            "type": "legal_references",
+                            "data": {
+                                "references": legal_references
+                            }
+                        }
+            
+            # Get the final document
+            final_content = response.output[-1].content[0].text if response.output else ""
+            
+            # Process citations/annotations
+            citations = []
+            if hasattr(response.output[-1], 'content') and response.output[-1].content:
+                if hasattr(response.output[-1].content[0], 'annotations'):
+                    citations = response.output[-1].content[0].annotations
+            
+            # Mark all agents as completed
+            yield {
+                "type": "agents_completed",
+                "data": {
+                    "agents": [
+                        {
+                            "id": agent_type.value,
+                            "agent": self.legal_agents[agent_type]["name"],
+                            "agent_type": agent_type.value,
+                            "activity": f"Completed {self.legal_agents[agent_type]['description'].lower()}",
+                            "status": AgentStatus.COMPLETED.value,
+                            "avatar": self.legal_agents[agent_type]["avatar"],
+                            "color": self.legal_agents[agent_type]["color"]
+                        }
+                        for agent_type in self.legal_agents.keys()
+                    ]
+                }
+            }
+            
+            # Send final document
+            yield {
+                "type": "document_complete",
+                "data": {
+                    "document": final_content,
+                    "citations": [
+                        {
+                            "title": c.title,
+                            "url": c.url,
+                            "start_index": c.start_index,
+                            "end_index": c.end_index
+                        }
+                        for c in citations
+                    ] if citations else [],
+                    "status": "completed"
+                }
+            }
+            
+        except Exception as e:
+            logger.error(f"Error in legal drafting: {str(e)}")
+            yield {
+                "type": "error",
+                "data": {
+                    "error": str(e),
+                    "message": "An error occurred during legal drafting"
+                }
+            }
+
+    def _extract_activity_from_reasoning(self, reasoning_content: str, agent_type: AgentType) -> str:
+        """Extract a meaningful activity description from reasoning content"""
+        
+        # Agent-specific activity extraction
+        if agent_type == AgentType.DRAFTING:
+            if "structure" in reasoning_content.lower():
+                return "Structuring document framework"
+            elif "section" in reasoning_content.lower():
+                return "Drafting document sections"
+            elif "provision" in reasoning_content.lower():
+                return "Writing legal provisions"
+            else:
+                return "Drafting document content"
+                
+        elif agent_type == AgentType.COMPLIANCE:
+            if "regulation" in reasoning_content.lower():
+                return "Checking regulatory requirements"
+            elif "law" in reasoning_content.lower():
+                return "Verifying legal compliance"
+            elif "jurisdiction" in reasoning_content.lower():
+                return "Analyzing jurisdictional requirements"
+            else:
+                return "Ensuring compliance"
+                
+        elif agent_type == AgentType.RESEARCH:
+            if "precedent" in reasoning_content.lower():
+                return "Finding legal precedents"
+            elif "case" in reasoning_content.lower():
+                return "Researching case law"
+            elif "statute" in reasoning_content.lower():
+                return "Analyzing statutes"
+            else:
+                return "Gathering legal research"
+                
+        elif agent_type == AgentType.VALIDATION:
+            if "accuracy" in reasoning_content.lower():
+                return "Validating legal accuracy"
+            elif "enforce" in reasoning_content.lower():
+                return "Checking enforceability"
+            elif "review" in reasoning_content.lower():
+                return "Reviewing document validity"
+            else:
+                return "Validating document"
+                
+        elif agent_type == AgentType.RISK:
+            if "risk" in reasoning_content.lower():
+                return "Analyzing potential risks"
+            elif "liability" in reasoning_content.lower():
+                return "Assessing liability exposure"
+            elif "protection" in reasoning_content.lower():
+                return "Reviewing protective clauses"
+            else:
+                return "Identifying risks"
+                
+        return f"Working on {agent_type.value} analysis"
+
+    def _process_search_results(self, search_result) -> List[Dict[str, Any]]:
+        """Process web search results into legal references"""
+        
+        references = []
+        
+        # This would need to be implemented based on the actual search result structure
+        # For now, return a basic structure
+        if hasattr(search_result, 'results'):
+            for result in search_result.results[:3]:  # Limit to top 3 results
+                reference = {
+                    "id": f"ref_{datetime.now().timestamp()}",
+                    "title": result.get("title", "Legal Reference"),
+                    "type": "Web Source",
+                    "relevance": "High",
+                    "summary": result.get("snippet", "Relevant legal information"),
+                    "citation": result.get("url", ""),
+                    "url": result.get("url", "")
+                }
+                references.append(reference)
+        
+        return references
+
+    async def add_clause_to_document(self, current_document: str, clause: str) -> str:
+        """Add a custom clause to an existing document"""
+        
+        try:
+            prompt = f"""
+Please add the following clause to the existing legal document in the most appropriate location:
+
+CLAUSE TO ADD:
+{clause}
+
+EXISTING DOCUMENT:
+{current_document}
+
+Instructions:
+1. Find the most appropriate section for this clause
+2. Integrate it seamlessly with proper formatting
+3. Ensure it doesn't conflict with existing provisions
+4. Maintain professional legal document structure
+5. Return the complete updated document
+
+Please provide only the complete updated document without additional commentary.
+"""
+
+            response = self.client.responses.create(
+                model=self.current_model,
+                input=[
+                    {
+                        "role": "user",
+                        "content": [
+                            {
+                                "type": "input_text",
+                                "text": prompt
+                            }
+                        ]
+                    }
+                ],
+                reasoning={
+                    "summary": "auto"
+                },
+                tools=[]
+            )
+            
+            # Extract the final document
+            updated_document = response.output[-1].content[0].text if response.output else current_document
+            
+            return updated_document
+            
+        except Exception as e:
+            logger.error(f"Error adding clause: {str(e)}")
+            # Fallback: simple append
+            return current_document + f"\n\nADDITIONAL CLAUSE:\n{clause}" 

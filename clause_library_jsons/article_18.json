@@ -1,0 +1,85 @@
+[
+  {
+    "clause_id": "MB-Tekelec-GoverningLaw-18.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "18",
+    "clause": "18.1",
+    "full_text": "\"This Agreement and the documents to be entered into pursuant to it, save as expressly otherwise provided therein, shall be governed by and construed in accordance with Netherlands law.\"",
+    "category": "Governing Law",
+    "sub_category": "Governing Law",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Governing law",
+      "Netherlands"
+    ],
+    "tags": [
+      "Jurisdiction"
+    ],
+    "definitions_used": [
+      "Governing Law"
+    ],
+    "related_clauses": [
+      "Clause 18.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Establishes that the Agreement is governed by Netherlands law.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Governing Law"
+  },
+  {
+    "clause_id": "MB-Tekelec-GoverningLaw-18.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "18",
+    "clause": "18.2",
+    "full_text": "\"For the purpose of this Agreement, including for the serving of litigation and arbitration documents such as a writ of summons, a statement of claim, a legal judgment or arbitration award, the Purchaser and the Purchaser Parent elect to have its domicile at the following address of mBalance Group B.V:\"",
+    "category": "Jurisdiction",
+    "sub_category": "Domicile for Service",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Domicile",
+      "service"
+    ],
+    "tags": [
+      "Jurisdiction"
+    ],
+    "definitions_used": [
+      "Purchaser",
+      "Purchaser Parent"
+    ],
+    "related_clauses": [
+      "Clause 18.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Purchaser and Purchaser Parent designate domicile for service of legal/arbitral documents.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Governing Law"
+  },
+  {
+    "clause_id": "MB-Tekelec-Jurisdiction-18.3",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "18",
+    "clause": "18.3",
+    "full_text": "\"The Parties irrevocably agree that all disputes which may arise out of or in connection with this Agreement and the documents to be entered into pursuant to it, including disputes concerning the existence and validity thereof shall be referred to arbitration in accordance with the Arbitration Rules of the Netherlands Arbitration Institute (Nederlands Arbitrage Instituut, NAI). The arbitral tribunal shall be composed of three (3) arbitrators and shall make its decision in accordance with the rules of law (regelen des rechts). The place of arbitration shall be Amsterdam, the Netherlands. The arbitral proceeding shall be conducted in the English language.\"",
+    "category": "Jurisdiction",
+    "sub_category": "Arbitration",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Arbitration",
+      "tribunal"
+    ],
+    "tags": [
+      "Jurisdiction"
+    ],
+    "definitions_used": [
+      "Arbitration Rules"
+    ],
+    "related_clauses": [
+      "Clauses 18.1",
+      "18.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Provides for arbitration under NAI rules with seat in Amsterdam and English language.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Governing Law"
+  }
+]

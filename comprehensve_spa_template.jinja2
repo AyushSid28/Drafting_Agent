@@ -1,0 +1,1251 @@
+# SHARE PURCHASE AGREEMENT
+
+**SHARE PURCHASE AGREEMENT**
+
+**FOR THE ACQUISITION OF {{ target_company_name }}**
+
+between
+
+**{{ seller_name }}**
+(as Seller)
+
+{% if seller_guarantor_name %}
+and
+
+**{{ seller_guarantor_name }}**
+(as Seller's Guarantor)
+{% endif %}
+
+and
+
+**{{ buyer_name }}**
+(as Buyer)
+
+{% if buyer_guarantor_name %}
+and
+
+**{{ buyer_guarantor_name }}**
+(as Buyer's Guarantor)
+{% endif %}
+
+regarding
+
+**The acquisition of {{ share_percentage|default('100') }}% of the issued share capital of {{ target_company_name }}**
+
+Date: {{ signing_date }}
+
+---
+
+## TABLE OF CONTENTS
+
+**MAIN AGREEMENT**
+
+1. [Definitions, Construction and Interpretation](#1-definitions-construction-and-interpretation)
+2. [Sale and Purchase](#2-sale-and-purchase)
+3. [Purchase Price and Adjustment Mechanism](#3-purchase-price-and-adjustment-mechanism)
+4. [Conditions Precedent](#4-conditions-precedent)
+5. [Pre-Closing Covenants](#5-pre-closing-covenants)
+6. [Closing](#6-closing)
+7. [Representations and Warranties](#7-representations-and-warranties)
+8. [Disclosure Against Warranties](#8-disclosure-against-warranties)
+9. [Indemnification](#9-indemnification)
+10. [Limitations on Liability](#10-limitations-on-liability)
+11. [Post-Closing Covenants](#11-post-closing-covenants)
+12. [Employee Matters](#12-employee-matters)
+13. [Tax Covenant](#13-tax-covenant)
+14. [Restrictive Covenants](#14-restrictive-covenants)
+15. [Data Privacy and IP](#15-data-privacy-and-ip)
+16. [Environmental Matters](#16-environmental-matters)
+17. [Compliance and Regulatory](#17-compliance-and-regulatory)
+18. [Insurance](#18-insurance)
+19. [Dispute Resolution](#19-dispute-resolution)
+20. [Confidentiality](#20-confidentiality)
+21. [Announcements](#21-announcements)
+22. [Termination](#22-termination)
+23. [Payments](#23-payments)
+24. [General Provisions](#24-general-provisions)
+
+**SCHEDULES**
+
+{% for schedule in schedules|default([]) %}
+- Schedule {{ schedule.number }}: {{ schedule.title }}
+{% endfor %}
+
+**ANNEXES**
+
+{% for annex in annexes|default([]) %}
+- Annex {{ annex.number }}: {{ annex.title }}
+{% endfor %}
+
+---
+
+This **SHARE PURCHASE AGREEMENT** (this "**Agreement**") is made on {{ signing_date }} (the "**Signing Date**") between:
+
+{% if seller_type == "individual" %}
+1. **{{ seller_name }}**, an individual {{ seller_address and "residing at " + seller_address or "" }} (the "**Seller**");
+{% else %}
+1. **{{ seller_name }}**, a {{ seller_jurisdiction|default("Delaware") }} {{ seller_entity_type|default("corporation") }} with its {{ seller_entity_type == "corporation" and "registered office" or "principal place of business" }} at {{ seller_address|default("[SELLER ADDRESS]") }} (the "**Seller**");
+{% endif %}
+
+{% if seller_guarantor_name %}
+2. **{{ seller_guarantor_name }}**, a {{ seller_guarantor_jurisdiction|default("Delaware") }} {{ seller_guarantor_entity_type|default("corporation") }} with its registered office at {{ seller_guarantor_address|default("[GUARANTOR ADDRESS]") }} (the "**Seller's Guarantor**");
+{% endif %}
+
+{% if buyer_type == "individual" %}
+{{ (seller_guarantor_name and "3") or "2" }}. **{{ buyer_name }}**, an individual {{ buyer_address and "residing at " + buyer_address or "" }} (the "**Buyer**"); and
+{% else %}
+{{ (seller_guarantor_name and "3") or "2" }}. **{{ buyer_name }}**, a {{ buyer_jurisdiction|default("Delaware") }} {{ buyer_entity_type|default("corporation") }} with its {{ buyer_entity_type == "corporation" and "registered office" or "principal place of business" }} at {{ buyer_address|default("[BUYER ADDRESS]") }} (the "**Buyer**"); and
+{% endif %}
+
+{% if buyer_guarantor_name %}
+{{ (seller_guarantor_name and "4") or "3" }}. **{{ buyer_guarantor_name }}**, a {{ buyer_guarantor_jurisdiction|default("Delaware") }} {{ buyer_guarantor_entity_type|default("corporation") }} with its registered office at {{ buyer_guarantor_address|default("[BUYER GUARANTOR ADDRESS]") }} (the "**Buyer's Guarantor**").
+{% endif %}
+
+Each a "**Party**" and together the "**Parties**".
+
+## RECITALS
+
+**WHEREAS**, the Seller {{ seller_ownership_type|default("directly and indirectly") }} owns {{ share_percentage|default("100") }}% of the issued and outstanding share capital of {{ target_company_name }}, a {{ target_company_jurisdiction|default("Delaware") }} {{ target_company_entity_type|default("corporation") }} (the "**Company**");
+
+**WHEREAS**, the Company {{ business_description|default("is engaged in [BUSINESS DESCRIPTION]") }};
+
+**WHEREAS**, the Seller desires to sell to the Buyer, and the Buyer desires to purchase from the Seller, {{ share_percentage|default("100") }}% of the issued and outstanding share capital of the Company, subject to the terms and conditions set forth herein;
+
+{% if involves_carve_out %}
+**WHEREAS**, in connection with the transaction contemplated herein, certain carve-out transactions will be completed to separate the Business (as defined below) from the Seller's other operations (the "**Carve-Out**");
+{% endif %}
+
+{% if seller_guarantor_name %}
+**WHEREAS**, {{ seller_guarantor_name }} has agreed to guarantee certain obligations of the Seller hereunder;
+{% endif %}
+
+{% if buyer_guarantor_name %}
+**WHEREAS**, {{ buyer_guarantor_name }} has agreed to guarantee certain obligations of the Buyer hereunder;
+{% endif %}
+
+{% if financing_condition %}
+**WHEREAS**, the Buyer's obligation to consummate the transactions contemplated hereby is subject to the Buyer obtaining the financing necessary to complete such transactions;
+{% endif %}
+
+**NOW, THEREFORE**, in consideration of the mutual covenants and agreements contained herein and for other good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, the Parties agree as follows:
+
+---
+
+# 1. DEFINITIONS, CONSTRUCTION AND INTERPRETATION
+
+## 1.1 Definitions
+
+Unless otherwise defined herein or the context otherwise requires, the following terms shall have the meanings set forth below:
+
+**"Accounts Date"** means {{ accounts_date|default("December 31, " + (current_year|int - 1)|string) }}.
+
+**"Affiliate"** means, with respect to any Person, any other Person that directly or indirectly controls, is controlled by, or is under common control with, such Person.
+
+**"Agreement"** means this Share Purchase Agreement, as it may be amended, modified or supplemented from time to time in accordance with the terms hereof.
+
+**"Applicable Law"** means all applicable laws, statutes, regulations, rules, ordinances, codes, decrees, judgments, injunctions, orders and other binding restrictions of any Governmental Authority.
+
+**"Business"** means {{ business_definition|default("the business of the Company as conducted on the Signing Date") }}.
+
+**"Business Day"** means any day that is not a Saturday, Sunday or public holiday in {{ business_day_jurisdiction|default("New York, New York") }}.
+
+**"Closing"** means the completion of the purchase and sale of the Shares in accordance with the terms and conditions of this Agreement.
+
+**"Closing Date"** means the date on which the Closing occurs.
+
+**"Closing Net Debt"** means the Net Debt of the Company as of the Effective Time.
+
+**"Closing Working Capital"** means the Working Capital of the Company as of the Effective Time.
+
+**"Code"** means the Internal Revenue Code of 1986, as amended.
+
+**"Company Material Adverse Effect"** means any change, event, development, condition, occurrence or effect that, individually or in the aggregate, has had or would reasonably be expected to have a material adverse effect on (a) the business, operations, results of operations, condition (financial or otherwise) or prospects of the Company, or (b) the ability of the Seller to consummate the transactions contemplated by this Agreement on a timely basis.
+
+**"Confidential Information"** means all non-public, proprietary or confidential information disclosed by one Party to another Party.
+
+**"Control"** means the possession, directly or indirectly, of the power to direct or cause the direction of the management and policies of a Person, whether through ownership of voting securities, by contract or otherwise.
+
+**"Data Room"** means the electronic data room established by or on behalf of the Seller for purposes of the transactions contemplated by this Agreement.
+
+**"Disclosure Schedule"** means the disclosure schedule delivered by the Seller to the Buyer concurrently with the execution and delivery of this Agreement.
+
+**"Effective Time"** means 12:01 a.m., local time, on the Closing Date.
+
+**"Employee Plans"** means all employee benefit plans, programs, policies, arrangements or agreements maintained, sponsored or contributed to by the Company.
+
+**"Encumbrance"** means any lien, pledge, hypothecation, charge, mortgage, easement, encroachment, title retention agreement, voting trust agreement, interest, option, right of first offer, negotiation or refusal, proxy, restriction on transfer, or other security interest or encumbrance of any kind.
+
+**"Environmental Laws"** means all Applicable Laws relating to pollution or protection of human health or the environment.
+
+**"ERISA"** means the Employee Retirement Income Security Act of 1974, as amended.
+
+**"Exchange Act"** means the Securities Exchange Act of 1934, as amended.
+
+**"Financial Statements"** means the audited consolidated financial statements of the Company for the fiscal years ended {{ financial_statements_years|default("December 31, " + (current_year|int - 1)|string + " and December 31, " + (current_year|int - 2)|string) }}, and the unaudited interim financial statements of the Company for the {{ interim_period|default("nine months ended September 30, " + current_year|string) }}.
+
+**"GAAP"** means United States generally accepted accounting principles.
+
+**"Governmental Authority"** means any federal, state, provincial, municipal, local or foreign government, governmental authority, regulatory or administrative agency, governmental commission, department, board, bureau, agency or instrumentality, or court, tribunal or arbitrator.
+
+**"Hazardous Substances"** means any pollutant, toxic substance, hazardous waste, hazardous material, hazardous substance, or related material regulated under Environmental Laws.
+
+**"Indebtedness"** means, with respect to any Person, without duplication: (a) all obligations for borrowed money; (b) all obligations evidenced by bonds, debentures, notes or similar instruments; (c) all obligations under conditional sale or other title retention agreements; (d) all obligations under leases that are required to be capitalized under GAAP; (e) all obligations, contingent or otherwise, under acceptance, letter of credit or similar facilities; (f) all guarantees of obligations of the type described in clauses (a) through (e); and (g) all obligations of the type described in clauses (a) through (f) of any partnership or joint venture in which such Person is a general partner or joint venturer.
+
+**"Intellectual Property"** means all intellectual property rights worldwide, including: (a) patents and patent applications; (b) trademarks, service marks, trade names, trade dress, logos and other source identifiers; (c) copyrights and copyrightable works; (d) trade secrets, know-how and other confidential information; (e) computer software, data and databases; and (f) all other intellectual property and proprietary rights.
+
+**"Interim Period"** means the period from the Signing Date through the Closing Date.
+
+**"Knowledge"** means, with respect to the Seller, the actual knowledge of {{ knowledge_persons|default("[KEY MANAGEMENT PERSONS]") }}, after reasonable inquiry.
+
+**"Material Adverse Effect"** means Company Material Adverse Effect.
+
+**"Material Contracts"** means the contracts, agreements and arrangements set forth in Schedule {{ material_contracts_schedule|default("1.1(a)") }}.
+
+**"Net Debt"** means, as of any date, the aggregate amount of Indebtedness of the Company, minus the amount of cash and cash equivalents of the Company.
+
+**"Normalized Working Capital"** means {{ normalized_working_capital|default("$[AMOUNT]") }}.
+
+**"Person"** means any individual, corporation, partnership, limited liability company, association, trust or other entity or organization.
+
+**"Proceeding"** means any action, suit, litigation, arbitration, proceeding, investigation, inquiry or other legal proceeding by or before any Governmental Authority.
+
+**"Purchase Price"** has the meaning set forth in Section 3.1.
+
+**"Records"** means all files, documents, instruments, papers, books, reports, records, tapes, microfilms, photographs, letters, budgets, forecasts, ledgers, journals, title policies, minute books, organizational documents, contracts, licenses, permits, filings with any Governmental Authority and other materials.
+
+**"Representatives"** means, with respect to any Person, such Person's directors, officers, employees, agents, attorneys, accountants, advisors and other representatives.
+
+**"Securities Act"** means the Securities Act of 1933, as amended.
+
+**"Shares"** means {{ share_description|default("all of the issued and outstanding shares of common stock of the Company") }}.
+
+**"Subsidiary"** means, with respect to any Person, any corporation, partnership, association or other business entity of which (a) if a corporation, a majority of the total voting power of shares entitled to vote is at the time owned or controlled, directly or indirectly, by that Person or one or more of the other Subsidiaries of that Person or a combination thereof, or (b) if a partnership, association or other business entity, a majority of the partnership or other similar ownership interests thereof is at the time owned or controlled, directly or indirectly, by that Person or one or more Subsidiaries of that Person or a combination thereof.
+
+**"Tax"** or **"Taxes"** means all federal, state, local, foreign and other income, gross receipts, sales, use, production, ad valorem, transfer, franchise, registration, stamp, premium, excise, occupancy, real property, personal property, windfall profit, severance, employment, social security, workers' compensation, unemployment compensation, employment, payroll and other taxes, assessments, duties, fees, levies and other governmental charges of any kind whatsoever, together with all interest, penalties and additions imposed with respect to such amounts.
+
+**"Tax Return"** means any return, declaration, report, claim for refund, information return or statement relating to Taxes, including any schedule or attachment thereto, and including any amendment thereof.
+
+**"Third Party"** means any Person other than the Parties and their respective Affiliates.
+
+**"Working Capital"** means, as of any date and calculated in accordance with GAAP applied on a basis consistent with the preparation of the Financial Statements, the current assets of the Company (excluding cash and cash equivalents) minus the current liabilities of the Company (excluding the current portion of Indebtedness).
+
+## 1.2 Construction and Interpretation
+
+(a) The headings in this Agreement are for convenience only and shall not affect the construction or interpretation of this Agreement.
+
+(b) References to "Sections," "subsections," "clauses," "Schedules" and "Annexes" are references to sections, subsections, clauses, schedules and annexes in or to this Agreement unless otherwise specified.
+
+(c) Words importing the singular include the plural and vice versa.
+
+(d) References to any agreement or contract are to that agreement or contract as amended, modified or supplemented from time to time.
+
+(e) References to any Person include the successors and permitted assigns of that Person.
+
+(f) References to any statute include all regulations made pursuant to that statute and any statute or regulation that supplements, amends or replaces that statute or regulation.
+
+(g) The word "including" means "including without limitation."
+
+(h) References to "dollars" or "$" are to United States dollars.
+
+---
+
+# 2. SALE AND PURCHASE
+
+## 2.1 Sale and Purchase of Shares
+
+Subject to the terms and conditions of this Agreement, at the Closing, the Seller shall sell, transfer and deliver to the Buyer, and the Buyer shall purchase from the Seller, the Shares, free and clear of all Encumbrances.
+
+## 2.2 Purchase Price
+
+The aggregate purchase price for the Shares shall be determined in accordance with Section 3 (the "**Purchase Price**").
+
+## 2.3 Closing Deliveries by Seller
+
+At the Closing, the Seller shall deliver to the Buyer:
+
+(a) certificates representing the Shares, duly endorsed in blank or accompanied by stock powers duly executed in blank;
+
+(b) a certificate of the Secretary or Assistant Secretary of the Company certifying: (i) resolutions of the board of directors of the Company approving this Agreement and the transactions contemplated hereby; and (ii) the incumbency and specimen signatures of the officers of the Company executing any documents delivered in connection with this Agreement;
+
+(c) resignations of the directors and officers of the Company listed in Schedule {{ resignations_schedule|default("2.3(c)") }};
+
+(d) a certificate of good standing for the Company from {{ company_jurisdiction|default("Delaware") }};
+
+(e) payoff letters and releases of Encumbrances with respect to any Indebtedness to be repaid at Closing;
+
+(f) evidence of the termination of the agreements listed in Schedule {{ termination_agreements_schedule|default("2.3(f)") }};
+
+{% if involves_carve_out %}
+(g) evidence of the completion of the Carve-Out in accordance with the Carve-Out Plan;
+{% endif %}
+
+(h) a certificate executed by an officer of the Seller certifying that the conditions set forth in Sections 4.2(a) and 4.2(b) have been satisfied; and
+
+(i) such other documents as may be reasonably requested by the Buyer.
+
+## 2.4 Closing Deliveries by Buyer
+
+At the Closing, the Buyer shall deliver to the Seller:
+
+(a) the Purchase Price in accordance with Section 3;
+
+(b) a certificate executed by an officer of the Buyer certifying that the conditions set forth in Sections 4.1(a) and 4.1(b) have been satisfied; and
+
+(c) such other documents as may be reasonably requested by the Seller.
+
+---
+
+# 3. PURCHASE PRICE AND ADJUSTMENT MECHANISM
+
+## 3.1 Purchase Price
+
+The Purchase Price shall be equal to:
+
+**Base Purchase Price**: {{ base_purchase_price|default("$[AMOUNT]") }}
+
+**Plus**: the amount, if any, by which the Closing Net Debt is less than the Target Net Debt
+
+**Minus**: the amount, if any, by which the Closing Net Debt is greater than the Target Net Debt
+
+**Plus**: the amount, if any, by which the Closing Working Capital is greater than the Normalized Working Capital
+
+**Minus**: the amount, if any, by which the Closing Working Capital is less than the Normalized Working Capital
+
+{% if earn_out_provisions %}
+**Plus**: any Earn-Out Payments that become payable in accordance with Section 3.6
+{% endif %}
+
+where "**Target Net Debt**" means {{ target_net_debt|default("$[AMOUNT]") }}.
+
+## 3.2 Estimated Purchase Price
+
+Not less than five (5) Business Days prior to the anticipated Closing Date, the Seller shall prepare and deliver to the Buyer a statement (the "**Estimated Closing Statement**") setting forth the Seller's good faith estimate of: (a) the Closing Net Debt; and (b) the Closing Working Capital. The Purchase Price payable at Closing (the "**Estimated Purchase Price**") shall be calculated using such estimates.
+
+## 3.3 Post-Closing Adjustment
+
+(a) Within ninety (90) days after the Closing Date, the Buyer shall prepare and deliver to the Seller a statement (the "**Closing Statement**") setting forth the Buyer's calculation of: (i) the Closing Net Debt; and (ii) the Closing Working Capital.
+
+(b) The Closing Statement shall be prepared in accordance with GAAP applied on a basis consistent with the preparation of the Financial Statements.
+
+(c) If the Seller disputes the Closing Statement, the Seller may, within thirty (30) days after receipt thereof, deliver a written notice to the Buyer setting forth the Seller's objections in reasonable detail.
+
+(d) If no such notice is delivered within such thirty (30) day period, the Closing Statement shall be final and binding upon the Parties.
+
+(e) If such notice is delivered, the Parties shall attempt to resolve the disputed items in good faith for a period of thirty (30) days.
+
+(f) If the Parties are unable to resolve all disputed items within such thirty (30) day period, any remaining disputed items shall be submitted to a nationally recognized independent accounting firm selected by mutual agreement of the Parties (the "**Accounting Firm**").
+
+(g) The determination of the Accounting Firm shall be final and binding upon the Parties.
+
+## 3.4 Payment of Adjustment
+
+(a) If the Purchase Price as finally determined pursuant to Section 3.3 exceeds the Estimated Purchase Price, the Buyer shall pay such excess to the Seller within five (5) Business Days after such final determination.
+
+(b) If the Estimated Purchase Price exceeds the Purchase Price as finally determined pursuant to Section 3.3, the Seller shall pay such excess to the Buyer within five (5) Business Days after such final determination.
+
+## 3.5 Payment Terms
+
+The Estimated Purchase Price shall be paid by the Buyer to the Seller at the Closing by wire transfer of immediately available funds to an account designated by the Seller.
+
+{% if earn_out_provisions %}
+## 3.6 Earn-Out Provisions
+
+(a) **Earn-Out Period**: The earn-out period shall commence on the Closing Date and end on {{ earn_out_end_date|default("[DATE]") }} (the "**Earn-Out Period**").
+
+(b) **Earn-Out Targets**: The Buyer shall pay additional consideration to the Seller based on the achievement of the following targets during the Earn-Out Period:
+
+{{ earn_out_targets|default("- [TARGET 1]: $[AMOUNT]\n- [TARGET 2]: $[AMOUNT]") }}
+
+(c) **Calculation and Payment**: Earn-out payments shall be calculated and paid in accordance with the provisions set forth in Schedule {{ earn_out_schedule|default("3.6") }}.
+{% endif %}
+
+---
+
+# 4. CONDITIONS PRECEDENT
+
+## 4.1 Conditions to Obligations of Seller
+
+The obligation of the Seller to consummate the transactions contemplated by this Agreement shall be subject to the satisfaction or waiver by the Seller at or prior to the Closing of the following conditions:
+
+(a) **Representations and Warranties**: The representations and warranties of the Buyer contained in this Agreement shall be true and correct in all material respects as of the Closing Date (except for representations and warranties that speak as of a specific date, which shall be true and correct as of such date).
+
+(b) **Performance of Obligations**: The Buyer shall have performed in all material respects all obligations required to be performed by it under this Agreement at or prior to the Closing Date.
+
+(c) **Officer's Certificate**: The Buyer shall have delivered to the Seller a certificate executed by an officer of the Buyer to the effect that the conditions set forth in paragraphs (a) and (b) of this Section 4.1 have been satisfied.
+
+{% if buyer_financing_condition %}
+(d) **Financing**: The Buyer shall have obtained the financing necessary to consummate the transactions contemplated hereby on terms acceptable to the Buyer in its sole discretion.
+{% endif %}
+
+## 4.2 Conditions to Obligations of Buyer
+
+The obligation of the Buyer to consummate the transactions contemplated by this Agreement shall be subject to the satisfaction or waiver by the Buyer at or prior to the Closing of the following conditions:
+
+(a) **Representations and Warranties**: The representations and warranties of the Seller contained in this Agreement shall be true and correct in all material respects as of the Closing Date (except for representations and warranties that speak as of a specific date, which shall be true and correct as of such date).
+
+(b) **Performance of Obligations**: The Seller shall have performed in all material respects all obligations required to be performed by it under this Agreement at or prior to the Closing Date.
+
+(c) **No Material Adverse Effect**: Since the Signing Date, there shall not have occurred any Company Material Adverse Effect.
+
+(d) **Officer's Certificate**: The Seller shall have delivered to the Buyer a certificate executed by an officer of the Seller to the effect that the conditions set forth in paragraphs (a), (b) and (c) of this Section 4.2 have been satisfied.
+
+(e) **Resignations**: The Seller shall have delivered the resignations referred to in Section 2.3(c).
+
+{% if regulatory_approvals_required %}
+(f) **Regulatory Approvals**: All regulatory approvals required for the consummation of the transactions contemplated hereby shall have been obtained, including:
+{{ regulatory_approvals|default("- [APPROVAL 1]\n- [APPROVAL 2]") }}
+{% endif %}
+
+{% if third_party_consents_required %}
+(g) **Third Party Consents**: All material third party consents required for the consummation of the transactions contemplated hereby shall have been obtained.
+{% endif %}
+
+## 4.3 Mutual Conditions
+
+The respective obligations of each Party to consummate the transactions contemplated by this Agreement shall be subject to the satisfaction at or prior to the Closing of the following conditions:
+
+(a) **No Injunctions**: No Governmental Authority shall have enacted, issued, promulgated, enforced or entered any law, rule, regulation, judgment, decree, executive order or award which is in effect and prohibits the consummation of the transactions contemplated by this Agreement.
+
+(b) **Litigation**: There shall be no Proceeding pending or threatened by any Governmental Authority seeking to prohibit the consummation of the transactions contemplated by this Agreement.
+
+---
+
+# 5. PRE-CLOSING COVENANTS
+
+## 5.1 Conduct of Business
+
+During the Interim Period, except as otherwise contemplated by this Agreement or consented to in writing by the Buyer, the Seller shall cause the Company to:
+
+(a) conduct its business in the ordinary course consistent with past practice;
+
+(b) use commercially reasonable efforts to maintain and preserve intact its business organization, employees and relationships with customers, suppliers, licensors, licensees and others having business dealings with it;
+
+(c) maintain its corporate books and records in accordance with past practice;
+
+(d) maintain in effect all material insurance policies or suitable replacements thereof;
+
+(e) comply in all material respects with all Applicable Laws;
+
+(f) timely file all Tax Returns required to be filed and pay all Taxes when due; and
+
+(g) provide the Buyer and its Representatives with reasonable access to the Company's personnel, properties, contracts, books and records.
+
+## 5.2 Negative Covenants
+
+During the Interim Period, except as otherwise contemplated by this Agreement or consented to in writing by the Buyer, the Seller shall not permit the Company to:
+
+(a) amend its certificate of incorporation, bylaws or other organizational documents;
+
+(b) issue, sell, pledge, dispose of or encumber any shares of its capital stock or other securities;
+
+(c) declare, set aside or pay any dividend or other distribution;
+
+(d) enter into, modify or terminate any Material Contract;
+
+(e) acquire any business or assets material to the Company;
+
+(f) dispose of any material assets;
+
+(g) incur any Indebtedness in excess of {{ material_indebtedness_threshold|default("$[AMOUNT]") }};
+
+(h) make any capital expenditures in excess of {{ capital_expenditure_threshold|default("$[AMOUNT]") }} individually or {{ capital_expenditure_aggregate_threshold|default("$[AMOUNT]") }} in the aggregate;
+
+(i) increase the compensation or benefits of any employee;
+
+(j) hire any employee with annual compensation in excess of {{ new_hire_threshold|default("$[AMOUNT]") }};
+
+(k) terminate any employee other than for cause;
+
+(l) adopt, establish, enter into or amend any Employee Plan;
+
+(m) change any method of accounting or accounting practice;
+
+(n) settle any material Proceeding;
+
+(o) make any Tax election or change any Tax accounting method;
+
+(p) enter into any transaction with any Affiliate; or
+
+(q) agree to take any of the foregoing actions.
+
+## 5.3 Efforts to Complete
+
+Each Party shall use its commercially reasonable efforts to take all actions and to do all things necessary to consummate the transactions contemplated by this Agreement, including:
+
+(a) obtaining all necessary consents, approvals and authorizations of all Governmental Authorities and other Persons;
+
+(b) making all necessary filings with Governmental Authorities; and
+
+(c) defending any Proceedings challenging this Agreement or the transactions contemplated hereby.
+
+## 5.4 Notification
+
+During the Interim Period, each Party shall promptly notify the other Party of:
+
+(a) any Material Adverse Effect;
+
+(b) any material breach of any representation, warranty or covenant contained in this Agreement;
+
+(c) any material Proceeding commenced or threatened against such Party or the Company; and
+
+(d) any other development that could reasonably be expected to prevent or materially delay the consummation of the transactions contemplated by this Agreement.
+
+---
+
+# 6. CLOSING
+
+## 6.1 Time and Place
+
+The Closing shall take place at {{ closing_location|default("the offices of [LAW FIRM], [ADDRESS]") }} on a date to be mutually agreed upon by the Parties, which date shall be no later than {{ closing_deadline|default("ten (10) Business Days") }} after the satisfaction or waiver of the last to be satisfied or waived of the conditions set forth in Section 4 (other than those conditions that by their nature are to be satisfied at the Closing).
+
+## 6.2 Deliveries at Closing
+
+At the Closing:
+
+(a) the Seller shall deliver to the Buyer the items referred to in Section 2.3; and
+
+(b) the Buyer shall deliver to the Seller the items referred to in Section 2.4.
+
+---
+
+# 7. REPRESENTATIONS AND WARRANTIES
+
+## 7.1 Representations and Warranties of Seller
+
+The Seller hereby represents and warrants to the Buyer that, except as set forth in the Disclosure Schedule:
+
+### 7.1.1 Organization and Authority
+
+(a) The Seller has full corporate power and authority to execute and deliver this Agreement and to perform its obligations hereunder.
+
+(b) The execution and delivery of this Agreement and the performance of the Seller's obligations hereunder have been duly authorized by all necessary corporate action.
+
+(c) This Agreement has been duly executed and delivered by the Seller and constitutes a legal, valid and binding obligation of the Seller, enforceable against the Seller in accordance with its terms.
+
+### 7.1.2 No Conflicts
+
+The execution and delivery of this Agreement and the performance of the Seller's obligations hereunder do not and will not:
+
+(a) conflict with or violate the organizational documents of the Seller;
+
+(b) conflict with or violate any Applicable Law to which the Seller is subject;
+
+(c) require any consent, approval, authorization or permit of any Governmental Authority; or
+
+(d) conflict with, result in a breach of, constitute a default under, or accelerate the performance required by any contract to which the Seller is a party.
+
+### 7.1.3 Ownership of Shares
+
+(a) The Seller is the record and beneficial owner of the Shares, free and clear of all Encumbrances.
+
+(b) The Seller has good and marketable title to the Shares.
+
+(c) Upon delivery of the certificates representing the Shares and payment of the Purchase Price, the Buyer will acquire good and marketable title to the Shares, free and clear of all Encumbrances.
+
+## 7.2 Representations and Warranties of the Company
+
+The Seller hereby represents and warrants to the Buyer that, except as set forth in the Disclosure Schedule:
+
+### 7.2.1 Organization and Authority
+
+(a) The Company is a corporation duly organized, validly existing and in good standing under the laws of {{ company_jurisdiction|default("Delaware") }}.
+
+(b) The Company has full corporate power and authority to own, lease and operate its properties and to carry on its business as it is now being conducted.
+
+(c) The Company is duly qualified or licensed to do business in each jurisdiction where the character of its properties or the nature of its business requires such qualification or licensing.
+
+### 7.2.2 Capitalization
+
+(a) The authorized capital stock of the Company consists of {{ authorized_shares|default("[NUMBER]") }} shares of common stock, par value {{ par_value|default("$0.01") }} per share.
+
+(b) {{ outstanding_shares|default("[NUMBER]") }} shares of common stock are issued and outstanding.
+
+(c) All outstanding shares have been duly authorized, validly issued, fully paid and nonassessable.
+
+(d) There are no outstanding options, warrants, purchase rights, subscription rights, conversion rights, exchange rights or other contracts or commitments that could require the Company to issue, sell or otherwise cause to become outstanding any of its capital stock.
+
+### 7.2.3 Financial Statements
+
+(a) The Financial Statements have been prepared in accordance with GAAP applied on a consistent basis.
+
+(b) The Financial Statements fairly present the financial position and results of operations of the Company as of the dates and for the periods indicated.
+
+(c) Since the date of the most recent balance sheet included in the Financial Statements, there has not been any Material Adverse Effect.
+
+### 7.2.4 No Undisclosed Liabilities
+
+The Company has no liabilities, obligations or commitments of any nature whatsoever, asserted or unasserted, known or unknown, absolute or contingent, accrued or unaccrued, matured or unmatured or otherwise, except:
+
+(a) those which are adequately reflected or reserved against in the Financial Statements;
+
+(b) those which have been incurred in the ordinary course of business since the date of the most recent balance sheet included in the Financial Statements; and
+
+(c) those which are not material in nature or amount.
+
+### 7.2.5 Absence of Certain Changes
+
+Since the date of the most recent balance sheet included in the Financial Statements, except as disclosed in the Disclosure Schedule, the Company has not:
+
+(a) amended its certificate of incorporation or bylaws;
+
+(b) issued any capital stock or other securities;
+
+(c) declared or paid any dividend or distribution;
+
+(d) incurred any Indebtedness;
+
+(e) made any capital expenditures;
+
+(f) entered into any Material Contract;
+
+(g) acquired or disposed of any material assets;
+
+(h) increased the compensation of any employee;
+
+(i) adopted any Employee Plan; or
+
+(j) taken any other action that would constitute a breach of Section 5.2 if taken after the Signing Date.
+
+### 7.2.6 Material Contracts
+
+(a) Schedule {{ material_contracts_schedule|default("7.2.6") }} contains a complete and accurate list of all Material Contracts.
+
+(b) Each Material Contract is legal, valid, binding and enforceable against the Company and, to the Knowledge of the Seller, against the other parties thereto.
+
+(c) The Company is not in material breach or default under any Material Contract.
+
+(d) No other party to any Material Contract is in material breach or default thereunder.
+
+### 7.2.7 Real Property
+
+(a) Schedule {{ real_property_schedule|default("7.2.7") }} contains a complete and accurate list of all real property owned or leased by the Company.
+
+(b) The Company has good and marketable title to all owned real property, free and clear of all Encumbrances except for Permitted Encumbrances.
+
+(c) All leases of real property are legal, valid, binding and enforceable against the Company and, to the Knowledge of the Seller, against the other parties thereto.
+
+### 7.2.8 Personal Property
+
+The Company has good title to, or valid leasehold interests in, all personal property and assets reflected in the Financial Statements or acquired after the date thereof, free and clear of all Encumbrances except for Permitted Encumbrances.
+
+### 7.2.9 Intellectual Property
+
+(a) Schedule {{ intellectual_property_schedule|default("7.2.9") }} contains a complete and accurate list of all material Intellectual Property owned by the Company.
+
+(b) The Company owns or has valid licenses to use all Intellectual Property necessary for the conduct of its business.
+
+(c) The conduct of the Company's business does not infringe upon or violate any Intellectual Property rights of any Third Party.
+
+(d) No Third Party is infringing upon any Intellectual Property owned by the Company.
+
+### 7.2.10 Litigation
+
+Except as disclosed in the Disclosure Schedule, there is no Proceeding pending or, to the Knowledge of the Seller, threatened against or by the Company.
+
+### 7.2.11 Compliance with Laws
+
+(a) The Company is in compliance in all material respects with all Applicable Laws.
+
+(b) The Company has obtained all permits, licenses, approvals and authorizations required for the conduct of its business.
+
+(c) All such permits, licenses, approvals and authorizations are in full force and effect.
+
+### 7.2.12 Tax Matters
+
+(a) The Company has filed all Tax Returns required to be filed.
+
+(b) All such Tax Returns are complete and accurate in all material respects.
+
+(c) The Company has paid all Taxes when due.
+
+(d) There are no liens for Taxes upon any of the Company's assets.
+
+(e) No audit or other Proceeding by any Governmental Authority is pending or threatened with respect to Taxes of the Company.
+
+### 7.2.13 Employee Matters
+
+(a) Schedule {{ employee_schedule|default("7.2.13") }} contains a complete and accurate list of all employees of the Company.
+
+(b) The Company is in compliance in all material respects with all Applicable Laws relating to employment and employment practices.
+
+(c) There are no pending or threatened labor disputes, strikes, slowdowns or work stoppages.
+
+### 7.2.14 Employee Plans
+
+(a) Schedule {{ employee_plans_schedule|default("7.2.14") }} contains a complete and accurate list of all Employee Plans.
+
+(b) Each Employee Plan has been maintained in compliance in all material respects with its terms and with Applicable Laws.
+
+(c) No Employee Plan is subject to Title IV of ERISA.
+
+### 7.2.15 Environmental Matters
+
+(a) The Company is in compliance in all material respects with all Environmental Laws.
+
+(b) The Company has obtained all permits required under Environmental Laws.
+
+(c) There are no pending or threatened Proceedings against the Company under Environmental Laws.
+
+(d) To the Knowledge of the Seller, there are no Hazardous Substances at any property owned, leased or operated by the Company.
+
+### 7.2.16 Insurance
+
+(a) Schedule {{ insurance_schedule|default("7.2.16") }} contains a complete and accurate list of all insurance policies maintained by the Company.
+
+(b) All such insurance policies are in full force and effect.
+
+(c) The Company is not in material breach or default under any insurance policy.
+
+(d) No insurance company has denied coverage or reserved rights with respect to any claim under any insurance policy.
+
+### 7.2.17 Customers and Suppliers
+
+(a) Schedule {{ customers_schedule|default("7.2.17(a)") }} contains a complete and accurate list of the Company's top {{ top_customers_number|default("10") }} customers by revenue for the most recent fiscal year.
+
+(b) Schedule {{ suppliers_schedule|default("7.2.17(b)") }} contains a complete and accurate list of the Company's top {{ top_suppliers_number|default("10") }} suppliers by amount paid for the most recent fiscal year.
+
+(c) No customer or supplier listed in such schedules has indicated an intention to terminate or materially reduce its business relationship with the Company.
+
+### 7.2.18 Brokers
+
+No broker, finder or investment banker is entitled to any brokerage, finder's or other fee or commission in connection with the transactions contemplated by this Agreement based upon arrangements made by or on behalf of the Company.
+
+## 7.3 Representations and Warranties of Buyer
+
+The Buyer hereby represents and warrants to the Seller that:
+
+### 7.3.1 Organization and Authority
+
+(a) The Buyer has full corporate power and authority to execute and deliver this Agreement and to perform its obligations hereunder.
+
+(b) The execution and delivery of this Agreement and the performance of the Buyer's obligations hereunder have been duly authorized by all necessary corporate action.
+
+(c) This Agreement has been duly executed and delivered by the Buyer and constitutes a legal, valid and binding obligation of the Buyer, enforceable against the Buyer in accordance with its terms.
+
+### 7.3.2 No Conflicts
+
+The execution and delivery of this Agreement and the performance of the Buyer's obligations hereunder do not and will not:
+
+(a) conflict with or violate the organizational documents of the Buyer;
+
+(b) conflict with or violate any Applicable Law to which the Buyer is subject;
+
+(c) require any consent, approval, authorization or permit of any Governmental Authority; or
+
+(d) conflict with, result in a breach of, constitute a default under, or accelerate the performance required by any contract to which the Buyer is a party.
+
+### 7.3.3 Financial Capability
+
+The Buyer has sufficient funds available to pay the Purchase Price and to consummate the transactions contemplated by this Agreement.
+
+### 7.3.4 Investment Intent
+
+The Buyer is acquiring the Shares for investment purposes and not with a view to any public distribution thereof.
+
+### 7.3.5 Brokers
+
+No broker, finder or investment banker is entitled to any brokerage, finder's or other fee or commission in connection with the transactions contemplated by this Agreement based upon arrangements made by or on behalf of the Buyer.
+
+---
+
+# 8. DISCLOSURE AGAINST WARRANTIES
+
+The representations and warranties of the Seller and the Company set forth in Section 7.2 are qualified in their entirety by reference to the exceptions set forth in the Disclosure Schedule. The Disclosure Schedule shall be arranged in sections corresponding to the sections of this Agreement, and the disclosures in any section shall qualify only the corresponding section of this Agreement, except to the extent that it is reasonably apparent from the face of such disclosure that such disclosure is intended to qualify another section of this Agreement.
+
+---
+
+# 9. INDEMNIFICATION
+
+## 9.1 Survival
+
+The representations and warranties contained herein shall survive the Closing as follows:
+
+(a) **Fundamental Representations**: The representations and warranties set forth in Sections 7.1.1, 7.1.2, 7.1.3, 7.2.1, 7.2.2 and 7.2.18 shall survive indefinitely.
+
+(b) **Tax Representations**: The representations and warranties set forth in Section 7.2.12 shall survive until sixty (60) days after the expiration of the applicable statute of limitations.
+
+(c) **Other Representations**: All other representations and warranties shall survive for {{ general_survival_period|default("eighteen (18) months") }} after the Closing Date.
+
+## 9.2 Indemnification by Seller
+
+Subject to the limitations set forth in this Section 9, the Seller shall indemnify and hold harmless the Buyer and its Affiliates from and against any and all losses, damages, liabilities, deficiencies, actions, judgments, interest, awards, penalties, fines, costs or expenses of whatever kind (including reasonable attorneys' fees) (collectively, "**Losses**") incurred by them arising out of or resulting from:
+
+(a) any inaccuracy in or breach of any representation or warranty of the Seller or the Company contained in this Agreement;
+
+(b) any breach or non-fulfillment of any covenant or agreement on the part of the Seller contained in this Agreement;
+
+(c) any liability of the Company arising out of or relating to the operation of the business prior to the Closing;
+
+(d) any Transaction Expenses not paid by the Company prior to Closing; and
+
+(e) any liability arising out of or relating to the Excluded Assets or Excluded Liabilities.
+
+## 9.3 Indemnification by Buyer
+
+Subject to the limitations set forth in this Section 9, the Buyer shall indemnify and hold harmless the Seller and its Affiliates from and against any and all Losses incurred by them arising out of or resulting from:
+
+(a) any inaccuracy in or breach of any representation or warranty of the Buyer contained in this Agreement;
+
+(b) any breach or non-fulfillment of any covenant or agreement on the part of the Buyer contained in this Agreement; and
+
+(c) any liability of the Company arising out of or relating to the operation of the business after the Closing.
+
+## 9.4 Limitations on Indemnification
+
+(a) **Materiality Threshold**: No indemnification shall be due under Section 9.2(a) unless the aggregate amount of all Losses exceeds {{ indemnity_threshold|default("$[AMOUNT]") }} (the "**Threshold**"), in which case the indemnifying party shall be liable for all such Losses from the first dollar.
+
+(b) **Individual Claim Threshold**: No indemnification shall be due under Section 9.2(a) for any individual claim unless such claim exceeds {{ individual_claim_threshold|default("$[AMOUNT]") }}.
+
+(c) **Cap on Indemnification**: The maximum aggregate liability of the Seller under Section 9.2(a) shall not exceed {{ indemnity_cap|default("$[AMOUNT]") }}.
+
+(d) **Fundamental Representations**: The limitations set forth in paragraphs (a), (b) and (c) shall not apply to Losses arising out of or resulting from any inaccuracy in or breach of the Fundamental Representations.
+
+## 9.5 Indemnification Procedures
+
+(a) **Notice**: A Party seeking indemnification hereunder shall promptly notify the indemnifying party in writing of any claim or demand that may give rise to a right of indemnification.
+
+(b) **Defense**: The indemnifying party shall have the right to defend against any Third Party claim with counsel of its choice.
+
+(c) **Settlement**: No settlement shall be made without the consent of both the indemnifying party and the indemnified party.
+
+## 9.6 Exclusive Remedy
+
+Except with respect to claims for fraud or intentional misrepresentation, the indemnification provisions set forth in this Section 9 shall be the exclusive remedy for any breach of the representations, warranties, covenants or agreements contained in this Agreement.
+
+---
+
+# 10. LIMITATIONS ON LIABILITY
+
+## 10.1 No Consequential Damages
+
+In no event shall any Party be liable for any punitive, exemplary, consequential, special or indirect damages, including loss of future revenue or income, loss of business reputation or opportunity, or diminution of value or loss of profits.
+
+## 10.2 Mitigation
+
+Each Party shall take commercially reasonable steps to mitigate any damages upon becoming aware of any event that would reasonably be expected to give rise to any damages that are indemnifiable hereunder.
+
+---
+
+# 11. POST-CLOSING COVENANTS
+
+## 11.1 Non-Competition
+
+For a period of {{ non_compete_period|default("three (3) years") }} following the Closing Date, the Seller shall not, directly or indirectly:
+
+(a) engage in or have any interest in any business that competes with the Business;
+
+(b) solicit any employees of the Company; or
+
+(c) solicit any customers of the Company.
+
+## 11.2 Non-Solicitation
+
+For a period of {{ non_solicitation_period|default("two (2) years") }} following the Closing Date, the Seller shall not, directly or indirectly, solicit or encourage any employee of the Company to terminate employment with the Company.
+
+## 11.3 Confidentiality
+
+The Seller shall maintain in confidence all Confidential Information of the Company and shall not use such information for any purpose other than as necessary to perform its obligations under this Agreement.
+
+## 11.4 Cooperation
+
+Following the Closing, each Party shall cooperate with the other Party in connection with any audit, investigation or other proceeding relating to the Company or the transactions contemplated by this Agreement.
+
+---
+
+# 12. EMPLOYEE MATTERS
+
+## 12.1 Employee Retention
+
+The Buyer shall offer employment to all employees of the Company on terms substantially similar to their current terms of employment.
+
+## 12.2 Employee Benefits
+
+For a period of {{ employee_benefits_period|default("twelve (12) months") }} following the Closing Date, the Buyer shall provide employee benefits to the employees of the Company that are substantially similar to those provided immediately prior to the Closing Date.
+
+## 12.3 COBRA
+
+The Buyer shall assume all obligations under COBRA with respect to the employees of the Company.
+
+---
+
+# 13. TAX COVENANT
+
+## 13.1 Tax Indemnification
+
+The Seller shall indemnify and hold harmless the Buyer and the Company from and against any Taxes of the Company for all periods ending on or before the Closing Date.
+
+## 13.2 Tax Returns
+
+(a) The Seller shall prepare and file all Tax Returns of the Company for all periods ending on or before the Closing Date.
+
+(b) The Buyer shall prepare and file all Tax Returns of the Company for all periods beginning after the Closing Date.
+
+## 13.3 Tax Audits
+
+The Parties shall cooperate in the defense of any Tax audit or proceeding relating to the Company.
+
+---
+
+# 14. RESTRICTIVE COVENANTS
+
+## 14.1 Non-Competition Covenant
+
+During the Restricted Period, the Seller covenants and agrees that it will not, and will cause its Affiliates not to, directly or indirectly:
+
+(a) engage in, participate in, assist, invest in, or be connected as an officer, employee, partner, principal, agent, representative, consultant, advisor, director, stockholder, member, lender or in any other capacity with, any Competing Business;
+
+(b) influence or attempt to influence customers or suppliers of the Company to divert or redirect their business to any Competing Business;
+
+(c) interfere with, disrupt or attempt to disrupt the business relationships between the Company and any of its customers, suppliers, distributors, joint venture partners or other business associates; or
+
+(d) take any other action intended to injure the reputation or business of the Company.
+
+where "**Competing Business**" means {{ competing_business_definition|default("any business that competes with the Business") }} and "**Restricted Period**" means the period commencing on the Closing Date and ending {{ restriction_period|default("three (3) years") }} thereafter.
+
+## 14.2 Non-Solicitation of Employees
+
+During the period commencing on the Closing Date and ending {{ employee_restriction_period|default("two (2) years") }} thereafter, the Seller covenants and agrees that it will not, and will cause its Affiliates not to, directly or indirectly:
+
+(a) solicit for employment any person who is employed by the Company on the Closing Date or becomes employed by the Company thereafter;
+
+(b) induce or attempt to induce any such employee to leave the employ of the Company; or
+
+(c) hire any such employee who has left the employ of the Company within {{ hiring_restriction_period|default("six (6) months") }} of such employee's termination.
+
+## 14.3 Non-Solicitation of Customers
+
+During the period commencing on the Closing Date and ending {{ customer_restriction_period|default("two (2) years") }} thereafter, the Seller covenants and agrees that it will not, and will cause its Affiliates not to, directly or indirectly solicit any Person who was a customer of the Company during the {{ customer_definition_period|default("twelve (12) months") }} immediately preceding the Closing Date for the purpose of selling, licensing or providing any products or services that compete with the products or services of the Company.
+
+## 14.4 Enforceability
+
+If any court determines that any provision of this Section 14 is unenforceable because of the duration or geographic scope of such provision, such court shall have the power to reduce the duration or scope of such provision and enforce such provision as so reduced.
+
+---
+
+# 15. DATA PRIVACY AND INTELLECTUAL PROPERTY
+
+## 15.1 Data Privacy Compliance
+
+(a) The Company has complied in all material respects with all Applicable Laws relating to data privacy and protection, including {{ privacy_laws|default("the General Data Protection Regulation (GDPR), the California Consumer Privacy Act (CCPA), and other applicable privacy laws") }}.
+
+(b) The Company has implemented appropriate technical and organizational measures to ensure the security of personal data.
+
+(c) Schedule {{ data_privacy_schedule|default("15.1") }} sets forth all material data processing agreements, privacy policies, and notices maintained by the Company.
+
+## 15.2 Intellectual Property Transfer
+
+(a) All Intellectual Property owned by the Company immediately prior to Closing shall be owned by the Company immediately following Closing, free and clear of all Encumbrances.
+
+(b) The Seller shall execute such documents and take such actions as may be necessary to perfect the Company's ownership of all Intellectual Property.
+
+## 15.3 IP Indemnification
+
+The Seller shall indemnify the Buyer against any Losses arising from any claim that the Company's use of any Intellectual Property infringes the rights of any Third Party, except to the extent such infringement arises from modifications made after the Closing Date.
+
+---
+
+# 16. ENVIRONMENTAL MATTERS
+
+## 16.1 Environmental Compliance
+
+(a) Except as disclosed in the Disclosure Schedule, the Company is and has been in compliance in all material respects with all Environmental Laws.
+
+(b) The Company has obtained and is in compliance with all permits, licenses and approvals required under Environmental Laws.
+
+## 16.2 Environmental Liabilities
+
+(a) There are no pending or threatened claims against the Company under Environmental Laws.
+
+(b) The Company has not received any notice of violation of Environmental Laws.
+
+(c) To the Knowledge of the Seller, there has been no Release of Hazardous Substances at any property owned, leased or operated by the Company.
+
+## 16.3 Environmental Indemnification
+
+The Seller shall indemnify the Buyer against any Losses arising from:
+
+(a) any violation of Environmental Laws by the Company prior to Closing;
+
+(b) any Release of Hazardous Substances at any property owned, leased or operated by the Company prior to Closing; and
+
+(c) any environmental cleanup obligations relating to the Company's operations prior to Closing.
+
+---
+
+# 17. COMPLIANCE AND REGULATORY
+
+## 17.1 Regulatory Compliance
+
+(a) The Company is in compliance in all material respects with all Applicable Laws relating to its business operations.
+
+(b) Schedule {{ regulatory_schedule|default("17.1") }} sets forth all material licenses, permits, approvals and authorizations held by the Company.
+
+## 17.2 Anti-Corruption Compliance
+
+(a) Neither the Company nor any of its Representatives has violated any anti-corruption laws, including the Foreign Corrupt Practices Act and the UK Bribery Act.
+
+(b) The Company has implemented policies and procedures designed to ensure compliance with anti-corruption laws.
+
+## 17.3 Export Control Compliance
+
+(a) The Company is in compliance in all material respects with all export control and sanctions laws.
+
+(b) The Company has obtained all necessary licenses and approvals for its export activities.
+
+---
+
+# 18. INSURANCE
+
+## 18.1 Insurance Coverage
+
+(a) Schedule {{ insurance_schedule|default("18.1") }} sets forth all insurance policies maintained by the Company.
+
+(b) All insurance premiums have been paid when due and all policies are in full force and effect.
+
+## 18.2 Claims History
+
+Schedule {{ insurance_claims_schedule|default("18.2") }} sets forth all material insurance claims made by the Company during the {{ claims_period|default("three (3) years") }} preceding the Signing Date.
+
+## 18.3 Post-Closing Insurance
+
+The Buyer shall maintain insurance coverage for the Company that is substantially similar to the coverage in effect immediately prior to Closing for a period of at least {{ post_closing_insurance_period|default("twelve (12) months") }} following the Closing Date.
+
+---
+
+# 19. DISPUTE RESOLUTION
+
+## 19.1 Governing Law
+
+This Agreement shall be governed by and construed in accordance with the laws of {{ governing_law|default("the State of Delaware") }}, without regard to conflict of law principles.
+
+## 19.2 Jurisdiction
+
+(a) Any Proceeding arising out of or relating to this Agreement shall be brought exclusively in {{ jurisdiction_courts|default("the courts of the State of Delaware or the federal courts located in Delaware") }}.
+
+(b) Each Party irrevocably submits to the jurisdiction of such courts and waives any objection to venue.
+
+## 19.3 Arbitration
+
+{% if arbitration_required %}
+(a) Any dispute arising out of or relating to this Agreement shall be resolved by binding arbitration administered by {{ arbitration_organization|default("the American Arbitration Association") }} in accordance with its Commercial Arbitration Rules.
+
+(b) The arbitration shall be conducted in {{ arbitration_location|default("[CITY, STATE]") }} before {{ arbitrator_number|default("three (3)") }} arbitrators.
+
+(c) The decision of the arbitrators shall be final and binding and may be entered as a judgment in any court of competent jurisdiction.
+{% endif %}
+
+## 19.4 Waiver of Jury Trial
+
+Each Party hereby waives its right to a trial by jury in any Proceeding arising out of or relating to this Agreement.
+
+---
+
+# 20. CONFIDENTIALITY
+
+## 20.1 Confidentiality Obligations
+
+Each Party acknowledges that it may have access to Confidential Information of the other Party. Each Party agrees to:
+
+(a) maintain the confidentiality of all Confidential Information;
+
+(b) not use Confidential Information except as necessary to perform its obligations under this Agreement; and
+
+(c) not disclose Confidential Information to any Third Party without prior written consent.
+
+## 20.2 Exceptions
+
+The obligations set forth in Section 20.1 shall not apply to information that:
+
+(a) is generally available to the public;
+
+(b) becomes generally available to the public through no breach of this Agreement;
+
+(c) was known to the receiving Party prior to disclosure; or
+
+(d) is required to be disclosed by Applicable Law or court order.
+
+## 20.3 Return of Information
+
+Upon termination of this Agreement or upon request, each Party shall return or destroy all Confidential Information in its possession.
+
+---
+
+# 21. ANNOUNCEMENTS
+
+## 21.1 Public Announcements
+
+No Party shall make any public announcement or disclosure regarding this Agreement or the transactions contemplated hereby without the prior written consent of the other Parties, except as may be required by Applicable Law or stock exchange requirements.
+
+## 21.2 Required Disclosures
+
+If a Party is required by Applicable Law to make a disclosure, such Party shall provide the other Parties with advance notice and an opportunity to review and comment on such disclosure.
+
+---
+
+# 22. TERMINATION
+
+## 22.1 Termination Events
+
+This Agreement may be terminated:
+
+(a) by mutual written consent of the Parties;
+
+(b) by either Party if the Closing has not occurred by {{ termination_deadline|default("[DATE]") }};
+
+(c) by either Party if a condition to Closing becomes incapable of fulfillment and such condition has not been waived;
+
+(d) by the Buyer if there has been a material breach by the Seller of any representation, warranty or covenant contained herein;
+
+(e) by the Seller if there has been a material breach by the Buyer of any representation, warranty or covenant contained herein; or
+
+(f) by either Party if a Governmental Authority has issued a final, non-appealable order prohibiting the transactions contemplated hereby.
+
+## 22.2 Effect of Termination
+
+If this Agreement is terminated, all obligations of the Parties shall cease, except for the obligations set forth in Sections 20, 21, 23 and 24, which shall survive termination.
+
+---
+
+# 23. PAYMENTS
+
+## 23.1 Currency
+
+All payments hereunder shall be made in United States dollars.
+
+## 23.2 Wire Transfer
+
+All payments shall be made by wire transfer of immediately available funds to accounts designated by the recipient Party.
+
+## 23.3 Interest
+
+Any amount not paid when due shall bear interest at the rate of {{ interest_rate|default("prime rate plus 2%") }} per annum.
+
+---
+
+# 24. GENERAL PROVISIONS
+
+## 24.1 Notices
+
+All notices required or permitted hereunder shall be in writing and shall be deemed given when:
+
+(a) delivered personally;
+
+(b) sent by confirmed facsimile or email;
+
+(c) sent by certified or registered mail, return receipt requested; or
+
+(d) sent by overnight courier service.
+
+Notices shall be sent to the addresses set forth below or such other address as a Party may designate by notice:
+
+**If to Seller:**
+{{ seller_notice_address|default("[SELLER ADDRESS]") }}
+Attention: {{ seller_notice_person|default("[NAME]") }}
+Email: {{ seller_notice_email|default("[EMAIL]") }}
+
+**If to Buyer:**
+{{ buyer_notice_address|default("[BUYER ADDRESS]") }}
+Attention: {{ buyer_notice_person|default("[NAME]") }}
+Email: {{ buyer_notice_email|default("[EMAIL]") }}
+
+## 24.2 Entire Agreement
+
+This Agreement, together with the Disclosure Schedule and the Annexes hereto, constitutes the entire agreement among the Parties and supersedes all prior agreements and understandings.
+
+## 24.3 Amendment and Waiver
+
+This Agreement may be amended or modified only by a written instrument executed by all Parties. No waiver shall be effective unless in writing and signed by the Party against whom such waiver is sought to be enforced.
+
+## 24.4 Assignment
+
+This Agreement shall be binding upon and inure to the benefit of the Parties and their respective successors and assigns; provided, however, that no Party may assign this Agreement without the prior written consent of the other Parties.
+
+## 24.5 Severability
+
+If any provision of this Agreement is held to be invalid or unenforceable, the remaining provisions shall remain in full force and effect.
+
+## 24.6 Counterparts
+
+This Agreement may be executed in counterparts, each of which shall be deemed an original and all of which together shall constitute one and the same instrument.
+
+## 24.7 Third Party Beneficiaries
+
+This Agreement is intended for the benefit of the Parties hereto and their respective successors and assigns and is not for the benefit of, nor may any provision hereof be enforced by, any other Person.
+
+## 24.8 Legal Representation
+
+Each Party acknowledges that it has been represented by independent legal counsel in connection with this Agreement and the transactions contemplated hereby.
+
+## 24.9 Time of Essence
+
+Time is of the essence with respect to all dates and time periods set forth or referred to in this Agreement.
+
+## 24.10 Further Assurances
+
+Each Party shall execute and deliver such additional documents and take such additional actions as may be necessary or appropriate to effectuate the purposes of this Agreement.
+
+---
+
+**IN WITNESS WHEREOF**, the Parties have executed this Agreement as of the date first written above.
+
+**SELLER:**
+
+{{ seller_name }}
+
+By: _________________________
+Name: {{ seller_signatory_name|default("[NAME]") }}
+Title: {{ seller_signatory_title|default("[TITLE]") }}
+
+{% if seller_guarantor_name %}
+**SELLER'S GUARANTOR:**
+
+{{ seller_guarantor_name }}
+
+By: _________________________
+Name: {{ seller_guarantor_signatory_name|default("[NAME]") }}
+Title: {{ seller_guarantor_signatory_title|default("[TITLE]") }}
+{% endif %}
+
+**BUYER:**
+
+{{ buyer_name }}
+
+By: _________________________
+Name: {{ buyer_signatory_name|default("[NAME]") }}
+Title: {{ buyer_signatory_title|default("[TITLE]") }}
+
+{% if buyer_guarantor_name %}
+**BUYER'S GUARANTOR:**
+
+{{ buyer_guarantor_name }}
+
+By: _________________________
+Name: {{ buyer_guarantor_signatory_name|default("[NAME]") }}
+Title: {{ buyer_guarantor_signatory_title|default("[TITLE]") }}
+{% endif %}
+
+---
+
+## SCHEDULES
+
+{% for schedule in schedules|default([]) %}
+### Schedule {{ schedule.number }}: {{ schedule.title }}
+
+{{ schedule.content|default("[TO BE COMPLETED]") }}
+
+{% endfor %}
+
+---
+
+## ANNEXES
+
+{% for annex in annexes|default([]) %}
+### Annex {{ annex.number }}: {{ annex.title }}
+
+{{ annex.content|default("[TO BE COMPLETED]") }}
+
+{% endfor %}
+
+---
+
+*[This Share Purchase Agreement contains approximately {{ estimated_pages|default("100") }} pages when fully populated with all schedules and annexes.]* 

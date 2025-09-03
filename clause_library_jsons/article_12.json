@@ -1,0 +1,698 @@
+[
+  {
+    "clause_id": "MB-Tekelec-Restriction-12.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "12",
+    "clause": "12.1",
+    "full_text": "\"None of the Individual Shareholders will, and the Individual Shareholders shall procure that none of their respective Affiliates will, during the period beginning on the date hereof and ending on the [] anniversary thereof (plus [] if such longer period of time is recognized by Law as being binding on the Individual Shareholders or any of their respective Affiliates, as applicable), carry on, or be engaged in, any Restricted Activity, provided that the foregoing obligation shall not prohibit any of the Individual Shareholders or any of their respective Affiliates from:\"",
+    "category": "Restrictions",
+    "sub_category": "Non-competition",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Non-competition",
+      "Affiliates"
+    ],
+    "tags": [
+      "Restrictions"
+    ],
+    "definitions_used": [
+      "Individual Shareholders"
+    ],
+    "related_clauses": [
+      "Subclauses 12.1.1–12.1.4"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Sets non-compete obligation period for Individual Shareholders and Affiliates, with exceptions.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Restrictions"
+  },
+  {
+    "clause_id": "MB-Tekelec-Restriction-12.1.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "12",
+    "clause": "12.1.1",
+    "full_text": "\"acquiring control over any business (whether by merger or share purchase, the acquisition of all or substantially all of the assets of a business or otherwise) engaged in the Restricted Activity (an “Acquired Competing Business”), if the Restricted Activity does not represent the principal activity of such Acquired Competing Business at the time of acquisition (“principal activity” meaning activities representing more than 10% (ten per cent) of the aggregate annual turnover of such Acquired Competing Business in the financial year preceding the date of acquiring control over such Acquired Competing Business) and the annual turnover derived from the Restricted Activity at any time is not more than EUR 250,000 (two hundred fifty thousand euro);\"",
+    "category": "Restrictions",
+    "sub_category": "Non-competition Exception",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Acquisition",
+      "principal activity"
+    ],
+    "tags": [
+      "Restrictions"
+    ],
+    "definitions_used": [
+      "Acquired Competing Business"
+    ],
+    "related_clauses": [
+      "Clause 12.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Permits acquisition of control if Restricted Activity is not principal (>10% turnover) and turnover ≤ EUR 250K.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Restrictions"
+  },
+  {
+    "clause_id": "MB-Tekelec-Restriction-12.1.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "12",
+    "clause": "12.1.2",
+    "full_text": "\"acquiring an interest in a business entity engaged in the Restricted Activity, provided that such interest shall not exceed (a) 5% (five per cent) of the voting stock ordinarily entitled to vote in the election of directors of such business entity or (b) 5% (five per cent) of the economic interest in such business entity;\"",
+    "category": "Restrictions",
+    "sub_category": "Non-competition Exception",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Minority interest limit"
+    ],
+    "tags": [
+      "Restrictions"
+    ],
+    "definitions_used": [
+      "Restricted Activity"
+    ],
+    "related_clauses": [
+      "Clause 12.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Permits minority holdings of up to 5% in voting or economic interests in Restricted Activity entities.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Restrictions"
+  },
+  {
+    "clause_id": "MB-Tekelec-Restriction-12.1.3",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "12",
+    "clause": "12.1.3",
+    "full_text": "\"holding for investment purposes any securities or any other interest in any business entity the main activity of which is to make, select, hold and/or manage investments in start-up or other businesses, or having any interest in any investment made, selected, held or managed by such entity, provided that: (a) none of the Individual Shareholders or any of their respective Affiliates is able to control or direct such business entity in any manner with respect to such investments; and (b) none of the Individual Shareholders or any of their respective Affiliates is able to control the management or direct the activities of any such entity in which such investment has been made;\"",
+    "category": "Restrictions",
+    "sub_category": "Investment Exception",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Investment holding",
+      "control"
+    ],
+    "tags": [
+      "Restrictions"
+    ],
+    "definitions_used": [
+      "Individual Shareholders"
+    ],
+    "related_clauses": [
+      "Clause 12.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Permits holding investment interests without control over business or management activities.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Restrictions"
+  },
+  {
+    "clause_id": "MB-Tekelec-Restriction-12.1.4",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "12",
+    "clause": "12.1.4",
+    "full_text": "\"acquiring and holding a direct or indirect interest in the Purchaser.\"",
+    "category": "Restrictions",
+    "sub_category": "Non-competition Exception",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Interest in Purchaser"
+    ],
+    "tags": [
+      "Restrictions"
+    ],
+    "definitions_used": [
+      "Purchaser"
+    ],
+    "related_clauses": [
+      "Clause 12.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Permits acquisition and holding of direct or indirect interest in the Purchaser.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Restrictions"
+  },
+  {
+    "clause_id": "MB-Tekelec-Restriction-12.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "12",
+    "clause": "12.2",
+    "full_text": "\"None of the Individual Shareholders will, and the Individual Shareholders shall procure that none of their respective Affiliates will, during the period beginning on the date hereof and ending on the third (3rd) anniversary thereof (or such shorter period of time recognized by Law as being binding on the Individual Shareholders or any of their respective Affiliates, as applicable) solicit or entice away, or endeavour to solicit or entice away, from the Group or the Purchaser any person who is at the date hereof or was during the six (6) months prior to the date hereof, an employee of any of the Group Companies (including but not limited to people working on the basis of a temporary employment agreement (uitzendovereenkomst), an instruction agreement (overeenkomst van opdracht) or a management agreement), whether or not such person would commit a breach of such person’s employment contract by reason of leaving service, provided that the foregoing obligation (a) shall not restrict the engagement in general recruiting or general solicitation efforts not specifically targeting any such employee and (b) shall not apply with respect to any such employee whose employment is terminated on or after the date hereof by any of the Group Companies or whose employment is terminated upon mutual agreement between such employee and any Group Company (the exceptions under (a) and/or (b), as the case may be, shall apply only to the extent that the Individual Shareholders evidence that the conditions of such exceptions are satisfied).\"",
+    "category": "Restrictions",
+    "sub_category": "Non-solicitation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Non-solicitation",
+      "employees"
+    ],
+    "tags": [
+      "Restrictions"
+    ],
+    "definitions_used": [
+      "Employee",
+      "Individual Shareholders"
+    ],
+    "related_clauses": [
+      "Clause 12"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Restricts soliciting or enticing employees of Group Companies for 3 years, with specific limited exceptions.",
+    "hierarchy_depth": "",
+    "clause_family_name": ""
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-12",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "12",
+    "clause": "12",
+    "full_text": "GOVERNING LAW; SUBMISSION TO JURISDICTION",
+    "category": "Governing Law",
+    "sub_category": "Section Header",
+    "jurisdiction": "",
+    "keywords": [
+      "Governing Law",
+      "Jurisdiction"
+    ],
+    "tags": [
+      "Header"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Section header",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Governing Law and Jurisdiction"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-12.1",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "12",
+    "clause": "12.1",
+    "full_text": "This Agreement shall be governed exclusively by Dutch law.",
+    "category": "Governing Law",
+    "sub_category": "Governing Law",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Dutch Law",
+      "Governing Law"
+    ],
+    "tags": [
+      "Governing Law"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Governing law provision",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Governing Law and Jurisdiction"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-12.2",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "12",
+    "clause": "12.2",
+    "full_text": "For the purpose of this Agreement, including for the serving of litigation and arbitration documents such as a writ of summons, a statement of claim, a legal judgment or arbitration award, the Purchaser elect to have its domicile at the following address of mBalance Group B.V.: mBalance Group B.V. Paasheuvelweg 22b 1105 BJ Amsterdam Zuidoost The Netherlands Fax: 001 (919) 461 6845 Email: stuart.kupinsky@tekelec.com Attention: Stuart Kupinsky",
+    "category": "Jurisdiction",
+    "sub_category": "Domicile of Purchaser",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Domicile",
+      "Purchaser",
+      "Litigation"
+    ],
+    "tags": [
+      "Contact Details"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Domicile address of Purchaser",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Governing Law and Jurisdiction"
+  },
+  {
+    "clause_id": "MB-Tekelec-Escrow-12.3",
+    "spa_source": "Schedule 3 Escrow",
+    "article": "12",
+    "clause": "12.3",
+    "full_text": "The Parties irrevocably agree that all disputes which may arise out of or in connection with this Agreement and the documents to be entered into pursuant to it, including disputes concerning the existence and validity thereof shall be referred to arbitration in accordance with the Arbitration Rules of the Netherlands Arbitration Institute (Nederlands Arbitrage Instituut, NAI). The arbitral tribunal shall be composed of 3 (three) arbitrators and shall make its decision in accordance with the rules of law (regelen des rechts). The place of arbitration shall be Amsterdam, the Netherlands. The arbitral proceeding shall be conducted in the English language.",
+    "category": "Jurisdiction",
+    "sub_category": "Arbitration",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Arbitration",
+      "Netherlands",
+      "Jurisdiction"
+    ],
+    "tags": [
+      "Arbitration"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Arbitration agreement",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Governing Law and Jurisdiction"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.12",
+    "spa_source": "Management Services Agreement",
+    "article": "12",
+    "clause": "12",
+    "full_text": "The Agreement may only be changed, amended, modified or extended if agreed by both Parties in writing.",
+    "category": "Management Services",
+    "sub_category": "Amendment",
+    "jurisdiction": "",
+    "keywords": [
+      "Amendment",
+      "Modification"
+    ],
+    "tags": [
+      "Amendment"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Conditions for amendments",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "PSA-Art12-12.1(a)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "12",
+    "clause": "12.1(a)",
+    "full_text": "Seller Covenants — Operations and Insurance: From Agreement date to Closing, Seller shall operate the Properties reasonably and prudently consistent with past practices; maintain insurance as per Schedule 10.8 through Closing; and keep Buyer informed of proposed activities, expenditures, and material developments or changes affecting Properties.",
+    "category": "Covenants",
+    "sub_category": "Operations & Insurance",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "operation",
+      "insurance",
+      "notification"
+    ],
+    "tags": [
+      "Operations"
+    ],
+    "definitions_used": [
+      "Properties",
+      "Schedule 10.8"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures business-as-usual operations and required insurance maintained pre-Closing.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Seller Covenants"
+  },
+  {
+    "clause_id": "PSA-Art12-12.1(b)(1)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "12",
+    "clause": "12.1(b)(1)",
+    "full_text": "Seller Restrictions — No Waiver: Seller will not waive any material rights related to the Properties without Buyer’s consent prior to Closing.",
+    "category": "Covenants",
+    "sub_category": "Restrictions",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "waiver",
+      "rights",
+      "consent"
+    ],
+    "tags": [
+      "Restrictions"
+    ],
+    "definitions_used": [
+      "Properties"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Protects Buyer’s interests from Seller conceding material rights prematurely.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Covenants"
+  },
+  {
+    "clause_id": "PSA-Art12-12.1(b)(2)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "12",
+    "clause": "12.1(b)(2)",
+    "full_text": "Seller Restrictions — No Disposition or Encumbrance: Seller will not convey, encumber, mortgage, pledge, or dispose of any Properties without Buyer’s consent prior to Closing.",
+    "category": "Covenants",
+    "sub_category": "Restrictions",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "conveyance",
+      "encumbrance",
+      "consent"
+    ],
+    "tags": [
+      "Restrictions"
+    ],
+    "definitions_used": [
+      "Properties"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Prevents Seller from transferring or encumbering properties pre-Closing without approval.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Covenants"
+  },
+  {
+    "clause_id": "PSA-Art12-12.1(b)(3)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "12",
+    "clause": "12.1(b)(3)",
+    "full_text": "Seller Restrictions — No Contract Modification: Seller will not enter into, modify, or terminate any contracts related to the Properties prior to Closing without Buyer’s consent.",
+    "category": "Covenants",
+    "sub_category": "Restrictions",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "contract modification",
+      "consent"
+    ],
+    "tags": [
+      "Restrictions"
+    ],
+    "definitions_used": [
+      "Contracts",
+      "Properties"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Prevents unilateral contract changes that could affect Buyer.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Covenants"
+  },
+  {
+    "clause_id": "PSA-Art12-12.1(b)(4)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "12",
+    "clause": "12.1(b)(4)",
+    "full_text": "Seller Restrictions — No Commitments: Seller will not contract or commit itself to do any of the restricted acts (waive rights, convey, modify contracts) without Buyer’s consent prior to Closing.",
+    "category": "Covenants",
+    "sub_category": "Restrictions",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "contractual commitments",
+      "consent"
+    ],
+    "tags": [
+      "Restrictions"
+    ],
+    "definitions_used": [
+      "Properties",
+      "Contracts"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Prevents Seller from binding itself to adverse actions before Closing.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Covenants"
+  },
+  {
+    "clause_id": "PSA-Art12-12.1(c)(i)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "12",
+    "clause": "12.1(c)(i)",
+    "full_text": "Seller’s Corporate Organization Obligation: Prior to Closing, Seller will arrange for all current owners of SAGO to incorporate Altex II, a new Texas corporation, incorporating relevant assets as specified.",
+    "category": "Covenants",
+    "sub_category": "Corporate Organization",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "incorporation",
+      "Altex II"
+    ],
+    "tags": [
+      "Corporate"
+    ],
+    "definitions_used": [
+      "SAGO",
+      "Altex II"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Establishes corporate entity formation required for transaction.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Covenants"
+  },
+  {
+    "clause_id": "PSA-Art12-12.1(c)(ii)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "12",
+    "clause": "12.1(c)(ii)",
+    "full_text": "Asset Transfer to Altex II: Seller will arrange transfer of certain SAGO assets and all Altex assets to Altex II using lawful forms and terms acceptable to Buyer.",
+    "category": "Covenants",
+    "sub_category": "Corporate Organization",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "asset transfer",
+      "Altex II"
+    ],
+    "tags": [
+      "Corporate"
+    ],
+    "definitions_used": [
+      "SAGO",
+      "Altex II"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Facilitates required asset transfers for Buyer acquisition.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Covenants"
+  },
+  {
+    "clause_id": "PSA-Art12-12.1(c)(iii)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "12",
+    "clause": "12.1(c)(iii)",
+    "full_text": "Lien-Free Assets Transfer: Without Buyer’s consent, Seller must keep the assets transferred to Altex II free and clear of liens or encumbrances except as expressly allowed in the Agreement.",
+    "category": "Covenants",
+    "sub_category": "Encumbrances",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "lien free",
+      "encumbrances"
+    ],
+    "tags": [
+      "Encumbrance"
+    ],
+    "definitions_used": [
+      "Properties",
+      "Permitted Encumbrances"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Protects Buyer’s interest in receiving unencumbered assets at Closing.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Covenants"
+  },
+  {
+    "clause_id": "PSA-Art12-12.1(a)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "12",
+    "clause": "12.1(a)",
+    "full_text": "Seller Covenants — Operations and Insurance: From Agreement date to Closing, Seller shall operate the Properties reasonably and prudently consistent with past practices; maintain insurance as per Schedule 10.8 through Closing; and keep Buyer informed of proposed activities, expenditures, and material developments or changes affecting Properties.",
+    "category": "Covenants",
+    "sub_category": "Operations & Insurance",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "operation",
+      "insurance",
+      "notification"
+    ],
+    "tags": [
+      "Operations"
+    ],
+    "definitions_used": [
+      "Properties",
+      "Schedule 10.8"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Ensures business-as-usual operations and required insurance maintained pre-Closing.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Seller Covenants"
+  },
+  {
+    "clause_id": "PSA-Art12-12.1(b)(1)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "12",
+    "clause": "12.1(b)(1)",
+    "full_text": "Seller Restrictions — No Waiver: Seller will not waive any material rights related to the Properties without Buyer’s consent prior to Closing.",
+    "category": "Covenants",
+    "sub_category": "Restrictions",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "waiver",
+      "rights",
+      "consent"
+    ],
+    "tags": [
+      "Restrictions"
+    ],
+    "definitions_used": [
+      "Properties"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Protects Buyer’s interests from Seller conceding material rights prematurely.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Covenants"
+  },
+  {
+    "clause_id": "PSA-Art12-12.1(b)(2)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "12",
+    "clause": "12.1(b)(2)",
+    "full_text": "Seller Restrictions — No Disposition or Encumbrance: Seller will not convey, encumber, mortgage, pledge, or dispose of any Properties without Buyer’s consent prior to Closing.",
+    "category": "Covenants",
+    "sub_category": "Restrictions",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "conveyance",
+      "encumbrance",
+      "consent"
+    ],
+    "tags": [
+      "Restrictions"
+    ],
+    "definitions_used": [
+      "Properties"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Prevents Seller from transferring or encumbering properties pre-Closing without approval.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Covenants"
+  },
+  {
+    "clause_id": "PSA-Art12-12.1(b)(3)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "12",
+    "clause": "12.1(b)(3)",
+    "full_text": "Seller Restrictions — No Contract Modification: Seller will not enter into, modify, or terminate any contracts related to the Properties prior to Closing without Buyer’s consent.",
+    "category": "Covenants",
+    "sub_category": "Restrictions",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "contract modification",
+      "consent"
+    ],
+    "tags": [
+      "Restrictions"
+    ],
+    "definitions_used": [
+      "Contracts",
+      "Properties"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Prevents unilateral contract changes that could affect Buyer.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Covenants"
+  },
+  {
+    "clause_id": "PSA-Art12-12.1(b)(4)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "12",
+    "clause": "12.1(b)(4)",
+    "full_text": "Seller Restrictions — No Commitments: Seller will not contract or commit itself to do any of the restricted acts (waive rights, convey, modify contracts) without Buyer’s consent prior to Closing.",
+    "category": "Covenants",
+    "sub_category": "Restrictions",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "contractual commitments",
+      "consent"
+    ],
+    "tags": [
+      "Restrictions"
+    ],
+    "definitions_used": [
+      "Properties",
+      "Contracts"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Prevents Seller from binding itself to adverse actions before Closing.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Covenants"
+  },
+  {
+    "clause_id": "PSA-Art12-12.1(c)(i)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "12",
+    "clause": "12.1(c)(i)",
+    "full_text": "Seller’s Corporate Organization Obligation: Prior to Closing, Seller will arrange for all current owners of SAGO to incorporate Altex II, a new Texas corporation, incorporating relevant assets as specified.",
+    "category": "Covenants",
+    "sub_category": "Corporate Organization",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "incorporation",
+      "Altex II"
+    ],
+    "tags": [
+      "Corporate"
+    ],
+    "definitions_used": [
+      "SAGO",
+      "Altex II"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Establishes corporate entity formation required for transaction.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Covenants"
+  },
+  {
+    "clause_id": "PSA-Art12-12.1(c)(ii)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "12",
+    "clause": "12.1(c)(ii)",
+    "full_text": "Asset Transfer to Altex II: Seller will arrange transfer of certain SAGO assets and all Altex assets to Altex II using lawful forms and terms acceptable to Buyer.",
+    "category": "Covenants",
+    "sub_category": "Corporate Organization",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "asset transfer",
+      "Altex II"
+    ],
+    "tags": [
+      "Corporate"
+    ],
+    "definitions_used": [
+      "SAGO",
+      "Altex II"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Facilitates required asset transfers for Buyer acquisition.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Covenants"
+  },
+  {
+    "clause_id": "PSA-Art12-12.1(c)(iii)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "12",
+    "clause": "12.1(c)(iii)",
+    "full_text": "Lien-Free Assets Transfer: Without Buyer’s consent, Seller must keep the assets transferred to Altex II free and clear of liens or encumbrances except as expressly allowed in the Agreement.",
+    "category": "Covenants",
+    "sub_category": "Encumbrances",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "lien free",
+      "encumbrances"
+    ],
+    "tags": [
+      "Encumbrance"
+    ],
+    "definitions_used": [
+      "Properties",
+      "Permitted Encumbrances"
+    ],
+    "related_clauses": [],
+    "cross_refs_inline": false,
+    "notes": "Protects Buyer’s interest in receiving unencumbered assets at Closing.",
+    "hierarchy_depth": "2.0",
+    "clause_family_name": "Seller Covenants"
+  }
+]

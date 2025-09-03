@@ -1,0 +1,809 @@
+[
+  {
+    "clause_id": "MB-Tekelec-Confidentiality-14.1",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "14",
+    "clause": "14.1",
+    "full_text": "\"No announcement or circular in connection with the existence or the subject matter of this Agreement shall be made or issued by or on behalf of any member of the Purchaser's Group, the Seller's Group, the Seller Shareholders or the Individual Shareholders without the prior written approval of the Purchaser and the Seller. This shall not affect (i) any announcement or circular required by Law or the rules of any recognised stock exchange on which the shares of any Party are listed, provided that the Party with an obligation to make an announcement or issue a circular shall consult with the other Party insofar as is reasonably practicable before complying with such an obligation, or (ii) any information that is or becomes publicly available (other than by breach of this Agreement).\"",
+    "category": "Confidentiality",
+    "sub_category": "Announcements",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "announcement",
+      "circular"
+    ],
+    "tags": [
+      "Confidentiality"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Clause 14.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Sets restrictions on announcements without prior approval, with legal and public info exceptions.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Confidentiality"
+  },
+  {
+    "clause_id": "MB-Tekelec-Confidentiality-14.2.1(a)",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "14",
+    "clause": "14.2.1(a)",
+    "full_text": "\"Subject to Clause 14.1 and Clause 14.2.2, each of the Parties shall treat as strictly confidential and not disclose or use any information contained in or received or obtained as a result of entering into this Agreement (or any agreement entered into pursuant to this Agreement) which relates to: (a) the provisions of this Agreement or any agreement entered into pursuant to this Agreement;\"",
+    "category": "Confidentiality",
+    "sub_category": "Confidentiality Undertaking",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "confidentiality",
+      "agreement"
+    ],
+    "tags": [
+      "Confidentiality"
+    ],
+    "definitions_used": [
+      "Agreement"
+    ],
+    "related_clauses": [
+      "Clause 14.2.1(b)",
+      "(c)"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Parties must keep Agreement provisions confidential unless exceptions apply.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Confidentiality"
+  },
+  {
+    "clause_id": "MB-Tekelec-Confidentiality-14.2.1(b)",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "14",
+    "clause": "14.2.1(b)",
+    "full_text": "\"(b) the negotiations relating to this Agreement (or any such other agreement);\"",
+    "category": "Confidentiality",
+    "sub_category": "Confidentiality Undertaking",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "confidentiality",
+      "negotiations"
+    ],
+    "tags": [
+      "Confidentiality"
+    ],
+    "definitions_used": [
+      "Agreement"
+    ],
+    "related_clauses": [
+      "Clause 14.2.1(a)",
+      "(c)"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Negotiations related information to remain confidential.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Confidentiality"
+  },
+  {
+    "clause_id": "MB-Tekelec-Confidentiality-14.2.1(c)",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "14",
+    "clause": "14.2.1(c)",
+    "full_text": "\"(c) a Party to this Agreement or the business activities carried on by it or any member of its group of companies.\"",
+    "category": "Confidentiality",
+    "sub_category": "Confidentiality Undertaking",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "confidentiality",
+      "business activities"
+    ],
+    "tags": [
+      "Confidentiality"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Clause 14.2.1(a)",
+      "(b)"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Business activities and related party info confidential.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Confidentiality"
+  },
+  {
+    "clause_id": "MB-Tekelec-Confidentiality-14.2.2",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "14",
+    "clause": "14.2.2",
+    "full_text": "\"Clause 14.2.1 shall not prohibit disclosure or use of any information if and to the extent:\"",
+    "category": "Confidentiality",
+    "sub_category": "Exceptions to Confidentiality",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Disclosure exceptions"
+    ],
+    "tags": [
+      "Confidentiality"
+    ],
+    "definitions_used": [
+      "Clause 14.2.1"
+    ],
+    "related_clauses": [
+      "Clauses 14.1",
+      "14.2.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Introduces exceptions where disclosure or use is permitted despite confidentiality clause.",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Confidentiality"
+  },
+  {
+    "clause_id": "MB-Tekelec-Confidentiality-14.2.2(a)",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "14",
+    "clause": "14.2.2(a)",
+    "full_text": "\"the disclosure or use is required by Law or any recognised stock exchange on which the shares of any Party are listed;\"",
+    "category": "Confidentiality",
+    "sub_category": "Legal obligation",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Legal requirement"
+    ],
+    "tags": [
+      "Confidentiality"
+    ],
+    "definitions_used": [
+      "Law",
+      "Stock exchange"
+    ],
+    "related_clauses": [
+      "Clause 14.2.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Disclosure compelled by law or stock exchange rules permitted.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Confidentiality"
+  },
+  {
+    "clause_id": "MB-Tekelec-Confidentiality-14.2.2(b)",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "14",
+    "clause": "14.2.2(b)",
+    "full_text": "\"the disclosure or use is required to vest the full benefit of this Agreement in any Party;\"",
+    "category": "Confidentiality",
+    "sub_category": "Agreement performance",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Agreement enforcement"
+    ],
+    "tags": [
+      "Confidentiality"
+    ],
+    "definitions_used": [
+      "Agreement"
+    ],
+    "related_clauses": [
+      "Clause 14.2.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Disclosure necessary to effectuate rights or benefits under Agreement permitted.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Confidentiality"
+  },
+  {
+    "clause_id": "MB-Tekelec-Confidentiality-14.2.2(c)",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "14",
+    "clause": "14.2.2(c)",
+    "full_text": "\"the disclosure or use is required for the purpose of any legal proceedings arising out of this Agreement or any other agreement entered into under or pursuant to this Agreement or the disclosure is made to a Tax Authority in connection with the Tax affairs of the disclosing Party;\"",
+    "category": "Confidentiality",
+    "sub_category": "Legal proceedings",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Legal proceedings",
+      "Tax"
+    ],
+    "tags": [
+      "Confidentiality"
+    ],
+    "definitions_used": [
+      "Tax Authority",
+      "Agreement"
+    ],
+    "related_clauses": [
+      "Clause 14.2.2"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Disclosure for legal or tax proceedings permitted.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Confidentiality"
+  },
+  {
+    "clause_id": "MB-Tekelec-Confidentiality-14.2.2(d)",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "14",
+    "clause": "14.2.2(d)",
+    "full_text": "\"the disclosure is made to professional advisors of any Party on terms that such professional advisors undertake to comply with the provisions of Clause 14.2.1 in respect of such information as if they were a party to this Agreement;\"",
+    "category": "Confidentiality",
+    "sub_category": "Professional advisors",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Professional advisors"
+    ],
+    "tags": [
+      "Confidentiality"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Clause 14.2.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Allows disclosure to professional advisors bound by confidentiality.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Confidentiality"
+  },
+  {
+    "clause_id": "MB-Tekelec-Confidentiality-14.2.2(e)",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "14",
+    "clause": "14.2.2(e)",
+    "full_text": "\"the information is or becomes publicly available (other than by breach of this Agreement);\"",
+    "category": "Confidentiality",
+    "sub_category": "Public information",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Public information"
+    ],
+    "tags": [
+      "Confidentiality"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 14.2.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Disclosure permitted if information becomes public lawfully.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Confidentiality"
+  },
+  {
+    "clause_id": "MB-Tekelec-Confidentiality-14.2.2(f)",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "14",
+    "clause": "14.2.2(f)",
+    "full_text": "\"the other Party has given prior written approval to the disclosure or use;\"",
+    "category": "Confidentiality",
+    "sub_category": "Consent disclosure",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Prior approval"
+    ],
+    "tags": [
+      "Confidentiality"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Clause 14.2.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Disclosure allowed if prior written consent from the other Party granted.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Confidentiality"
+  },
+  {
+    "clause_id": "MB-Tekelec-Confidentiality-14.2.2(g)",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "14",
+    "clause": "14.2.2(g)",
+    "full_text": "\"the information is independently developed after the date hereof;\"",
+    "category": "Confidentiality",
+    "sub_category": "Independent development",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Independent development"
+    ],
+    "tags": [
+      "Confidentiality"
+    ],
+    "definitions_used": [],
+    "related_clauses": [
+      "Clause 14.2.1"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Independent post-Agreement development of information not restricted.",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Confidentiality"
+  },
+  {
+    "clause_id": "MB-Tekelec-Confidentiality-14.2.2-Note",
+    "spa_source": "mBalance-Tekelec SPA",
+    "article": "14",
+    "clause": "14.2.2 Note",
+    "full_text": "\"provided that prior to disclosure or use of any information pursuant to Clause 14.2.2(a), 14.2.2(b), or 14.2.2(c), the Party concerned promptly notifies the other Party of such requirement with a view to providing the other Party with the opportunity to contest such disclosure or use or otherwise to agree the timing and content of such disclosure or use.\"",
+    "category": "Confidentiality",
+    "sub_category": "Notice requirement",
+    "jurisdiction": "Netherlands",
+    "keywords": [
+      "Notice",
+      "consultation"
+    ],
+    "tags": [
+      "Confidentiality"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Clause 14.2.2(a-c)"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Imposes obligation to notify other Party prior to permitted disclosures under clauses (a)-(c).",
+    "hierarchy_depth": "2",
+    "clause_family_name": "Confidentiality"
+  },
+  {
+    "clause_id": "MB-Nooren-MSA.14",
+    "spa_source": "Management Services Agreement",
+    "article": "14",
+    "clause": "14",
+    "full_text": "Neither Party shall be liable for any delay or failure caused by force majeure. The invoking party must notify the other within 8 calendar days by telephone or fax, confirmed by registered letter, with all pertinent details. Parties shall cooperate to remedy the situation. If the force majeure lasts more than 30 calendar days, either party may terminate immediately without compensation.",
+    "category": "Management Services",
+    "sub_category": "Force Majeure",
+    "jurisdiction": "",
+    "keywords": [
+      "Force Majeure",
+      "Liability"
+    ],
+    "tags": [
+      "Force Majeure"
+    ],
+    "definitions_used": [],
+    "related_clauses": [],
+    "cross_refs_inline": true,
+    "notes": "Force majeure notification and termination rights",
+    "hierarchy_depth": "1",
+    "clause_family_name": "Management Services"
+  },
+  {
+    "clause_id": "PSA-Art14-14.1(a)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "14",
+    "clause": "14.1(a)",
+    "full_text": "Termination by Mutual Agreement: Parties may terminate this Agreement at any time before Closing by mutual written agreement.",
+    "category": "Termination",
+    "sub_category": "Mutual Termination",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "termination",
+      "mutual agreement"
+    ],
+    "tags": [
+      "Termination"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Article 14"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Enables consensual termination prior to Closing.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Termination"
+  },
+  {
+    "clause_id": "PSA-Art14-14.1(b)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "14",
+    "clause": "14.1(b)",
+    "full_text": "Termination by either Party if consummation would violate any governmental order, judgment, or decree enjoining or awarding damages connected to this transaction.",
+    "category": "Termination",
+    "sub_category": "Termination for Legal Reasons",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "governmental order",
+      "injunction",
+      "termination"
+    ],
+    "tags": [
+      "Termination"
+    ],
+    "definitions_used": [
+      "Legal Orders"
+    ],
+    "related_clauses": [
+      "Article 14"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Protects Parties from executing transactions violating binding government actions.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Termination"
+  },
+  {
+    "clause_id": "PSA-Art14-14.1(c)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "14",
+    "clause": "14.1(c)",
+    "full_text": "Termination by either Party pursuant to any express termination rights set forth in the Agreement.",
+    "category": "Termination",
+    "sub_category": "Contractual Termination",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "termination rights"
+    ],
+    "tags": [
+      "Termination"
+    ],
+    "definitions_used": [
+      "Contractual Rights"
+    ],
+    "related_clauses": [
+      "Article 14"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Enforces contractual rights allowing Parties to terminate pre-Closing.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Termination"
+  },
+  {
+    "clause_id": "PSA-Art14-14.1(d)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "14",
+    "clause": "14.1(d)",
+    "full_text": "Termination by either Party if Closing has not occurred by March 31, 2006, provided Party seeking termination is not in default or responsible for delay.",
+    "category": "Termination",
+    "sub_category": "Termination for Delay",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "termination",
+      "Closing delay"
+    ],
+    "tags": [
+      "Termination"
+    ],
+    "definitions_used": [
+      "Closing Date"
+    ],
+    "related_clauses": [
+      "Article 14"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Provides automatic termination right tied to Closing deadline and fault exemption.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Termination"
+  },
+  {
+    "clause_id": "PSA-Art14-14.2",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "14",
+    "clause": "14.2",
+    "full_text": "Effect of Termination: Termination under Section 14.1 does not relieve any Party from liability for breach of Agreement.",
+    "category": "Termination",
+    "sub_category": "Liability Upon Termination",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "termination effect",
+      "liability"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Article 14"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Ensures termination does not absolve breach liabilities.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Termination"
+  },
+  {
+    "clause_id": "PSA-Art14-14.3",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "14",
+    "clause": "14.3",
+    "full_text": "Dispute over Right to Terminate: If dispute arises over Party’s right to terminate, Closing is postponed. Disputing Party must initiate arbitration within 30 days to resolve dispute; failure to timely initiate arbitration waives objection to termination.",
+    "category": "Dispute Resolution",
+    "sub_category": "Termination Dispute",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "dispute",
+      "termination right",
+      "arbitration"
+    ],
+    "tags": [
+      "Dispute"
+    ],
+    "definitions_used": [
+      "Termination"
+    ],
+    "related_clauses": [
+      "Section 16.11"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Specification of arbitration procedure to resolve termination disputes pre-Closing.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Termination"
+  },
+  {
+    "clause_id": "PSA-Art14-14.4",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "14",
+    "clause": "14.4",
+    "full_text": "Return of Documents: Upon termination before Closing, each Party must return all documents, records, maps, files, and property related to the transaction owned or entitled to the other Party.",
+    "category": "Termination",
+    "sub_category": "Post-Termination Return",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "document return",
+      "termination"
+    ],
+    "tags": [
+      "Post-Termination"
+    ],
+    "definitions_used": [
+      "Documents"
+    ],
+    "related_clauses": [
+      "Article 14"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Protects confidentiality and property rights on termination.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Termination"
+  },
+  {
+    "clause_id": "PSA-Art14-14.5",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "14",
+    "clause": "14.5",
+    "full_text": "Confidentiality: Both Parties agree to maintain strict confidentiality of this Agreement as proprietary and confidential; bound by Section 15 of the October 26, 2005 Letter of Agreement. Confidentiality obligation terminates if Closing occurs.",
+    "category": "Confidentiality",
+    "sub_category": "Confidentiality",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "confidentiality",
+      "proprietary",
+      "agreement"
+    ],
+    "tags": [
+      "Confidentiality"
+    ],
+    "definitions_used": [
+      "Section 15",
+      "Letter of Agreement"
+    ],
+    "related_clauses": [
+      "Article 14"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Ensures protection of proprietary transaction information before Closing.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Confidentiality"
+  },
+  {
+    "clause_id": "PSA-Art14-14.1(a)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "14",
+    "clause": "14.1(a)",
+    "full_text": "Termination by Mutual Agreement: Parties may terminate this Agreement at any time before Closing by mutual written agreement.",
+    "category": "Termination",
+    "sub_category": "Mutual Termination",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "termination",
+      "mutual agreement"
+    ],
+    "tags": [
+      "Termination"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Article 14"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Enables consensual termination prior to Closing.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Termination"
+  },
+  {
+    "clause_id": "PSA-Art14-14.1(b)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "14",
+    "clause": "14.1(b)",
+    "full_text": "Termination by either Party if consummation would violate any governmental order, judgment, or decree enjoining or awarding damages connected to this transaction.",
+    "category": "Termination",
+    "sub_category": "Termination for Legal Reasons",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "governmental order",
+      "injunction",
+      "termination"
+    ],
+    "tags": [
+      "Termination"
+    ],
+    "definitions_used": [
+      "Legal Orders"
+    ],
+    "related_clauses": [
+      "Article 14"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Protects Parties from executing transactions violating binding government actions.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Termination"
+  },
+  {
+    "clause_id": "PSA-Art14-14.1(c)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "14",
+    "clause": "14.1(c)",
+    "full_text": "Termination by either Party pursuant to any express termination rights set forth in the Agreement.",
+    "category": "Termination",
+    "sub_category": "Contractual Termination",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "termination rights"
+    ],
+    "tags": [
+      "Termination"
+    ],
+    "definitions_used": [
+      "Contractual Rights"
+    ],
+    "related_clauses": [
+      "Article 14"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Enforces contractual rights allowing Parties to terminate pre-Closing.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Termination"
+  },
+  {
+    "clause_id": "PSA-Art14-14.1(d)",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "14",
+    "clause": "14.1(d)",
+    "full_text": "Termination by either Party if Closing has not occurred by March 31, 2006, provided Party seeking termination is not in default or responsible for delay.",
+    "category": "Termination",
+    "sub_category": "Termination for Delay",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "termination",
+      "Closing delay"
+    ],
+    "tags": [
+      "Termination"
+    ],
+    "definitions_used": [
+      "Closing Date"
+    ],
+    "related_clauses": [
+      "Article 14"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Provides automatic termination right tied to Closing deadline and fault exemption.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Termination"
+  },
+  {
+    "clause_id": "PSA-Art14-14.2",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "14",
+    "clause": "14.2",
+    "full_text": "Effect of Termination: Termination under Section 14.1 does not relieve any Party from liability for breach of Agreement.",
+    "category": "Termination",
+    "sub_category": "Liability Upon Termination",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "termination effect",
+      "liability"
+    ],
+    "tags": [
+      "Remedies"
+    ],
+    "definitions_used": [
+      "Parties"
+    ],
+    "related_clauses": [
+      "Article 14"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Ensures termination does not absolve breach liabilities.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Termination"
+  },
+  {
+    "clause_id": "PSA-Art14-14.3",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "14",
+    "clause": "14.3",
+    "full_text": "Dispute over Right to Terminate: If dispute arises over Party’s right to terminate, Closing is postponed. Disputing Party must initiate arbitration within 30 days to resolve dispute; failure to timely initiate arbitration waives objection to termination.",
+    "category": "Dispute Resolution",
+    "sub_category": "Termination Dispute",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "dispute",
+      "termination right",
+      "arbitration"
+    ],
+    "tags": [
+      "Dispute"
+    ],
+    "definitions_used": [
+      "Termination"
+    ],
+    "related_clauses": [
+      "Section 16.11"
+    ],
+    "cross_refs_inline": true,
+    "notes": "Specification of arbitration procedure to resolve termination disputes pre-Closing.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Termination"
+  },
+  {
+    "clause_id": "PSA-Art14-14.4",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "14",
+    "clause": "14.4",
+    "full_text": "Return of Documents: Upon termination before Closing, each Party must return all documents, records, maps, files, and property related to the transaction owned or entitled to the other Party.",
+    "category": "Termination",
+    "sub_category": "Post-Termination Return",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "document return",
+      "termination"
+    ],
+    "tags": [
+      "Post-Termination"
+    ],
+    "definitions_used": [
+      "Documents"
+    ],
+    "related_clauses": [
+      "Article 14"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Protects confidentiality and property rights on termination.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Termination"
+  },
+  {
+    "clause_id": "PSA-Art14-14.5",
+    "spa_source": "Purchase and Sale Agmt",
+    "article": "14",
+    "clause": "14.5",
+    "full_text": "Confidentiality: Both Parties agree to maintain strict confidentiality of this Agreement as proprietary and confidential; bound by Section 15 of the October 26, 2005 Letter of Agreement. Confidentiality obligation terminates if Closing occurs.",
+    "category": "Confidentiality",
+    "sub_category": "Confidentiality",
+    "jurisdiction": "USA/Canada",
+    "keywords": [
+      "confidentiality",
+      "proprietary",
+      "agreement"
+    ],
+    "tags": [
+      "Confidentiality"
+    ],
+    "definitions_used": [
+      "Section 15",
+      "Letter of Agreement"
+    ],
+    "related_clauses": [
+      "Article 14"
+    ],
+    "cross_refs_inline": false,
+    "notes": "Ensures protection of proprietary transaction information before Closing.",
+    "hierarchy_depth": "1.0",
+    "clause_family_name": "Confidentiality"
+  }
+]
